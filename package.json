@@ -1,0 +1,19 @@
+{
+  "name": "oposiciones-aux",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Plataforma de estudio tipo test para oposiciones con repetición espaciada.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate": "node tools/validate-banks.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
