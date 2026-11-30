@@ -5,6 +5,7 @@ import {
   MAX_BOX,
   REVIEW_INTERVALS,
 } from "./config.js";
+import { upgrade } from "./migrations.js";
 
 export const Status = Object.freeze({
   NEW: "new",
@@ -25,15 +26,32 @@ const emptyState = () => ({
  * lista de falladas, historial de simulacros y preferencias.
  */
 export class Progress extends EventTarget {
-  constructor(storage) {
+  constructor(storage, { legacy = null } = {}) {
     super();
     this.storage = storage;
-    this.state = this.#hydrate(storage.load());
+    const saved = storage.load();
+    this.state = this.#hydrate(saved ?? legacy);
+    if (legacy && !this.state.legacyMerged) {
+      if (saved) this.#mergeLegacy(upgrade(legacy));
+      this.state.legacyMerged = true;
+      storage.save(this.state);
+    }
   }
 
-  #hydrate(raw) {
+  /** Añade el progreso de una versión anterior sin pisar lo ya hecho en esta. */
+  #mergeLegacy(legacy) {
+    for (const [id, card] of Object.entries(legacy.cards)) {
+      if (this.state.cards[id]) continue;
+      this.state.cards[id] = card;
+      if (id in legacy.failed) this.state.failed[id] = legacy.failed[id];
+    }
+    this.state.exams = [...legacy.exams, ...this.state.exams].sort((a, b) => a.date - b.date);
+  }
+
+  #hydrate(input) {
     const base = emptyState();
-    if (!raw || typeof raw !== "object" || !raw.cards) return base;
+    const raw = upgrade(input);
+    if (!raw) return base;
     return {
       ...base,
       ...raw,
@@ -129,15 +147,13 @@ export class Progress extends EventTarget {
 
   import(json) {
     const parsed = JSON.parse(json);
-    if (!parsed || typeof parsed !== "object" || !parsed.cards || !parsed.failed) {
-      throw new Error("Formato de progreso no válido");
-    }
+    if (!upgrade(parsed)) throw new Error("Formato de progreso no válido");
     this.state = this.#hydrate(parsed);
     this.#commit();
   }
 
   reset() {
-    this.state = emptyState();
+    this.state = { ...emptyState(), legacyMerged: true };
     this.#commit();
   }
 }

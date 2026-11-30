@@ -1,5 +1,6 @@
 import "./styles/main.css";
 import { getBank } from "./core/bank.js";
+import { findLegacyProgress } from "./core/migrations.js";
 import { Progress } from "./core/progress.js";
 import { createStorage } from "./core/storage.js";
 import { createRouter } from "./router.js";
@@ -11,7 +12,7 @@ import { homeView } from "./views/home.js";
 import { learnView } from "./views/learn.js";
 
 const bank = getBank(import.meta.env.VITE_BANK);
-const progress = new Progress(createStorage(bank.id));
+const progress = new Progress(createStorage(bank.id), { legacy: findLegacyProgress(bank.id) });
 const app = { bank, progress };
 
 document.title = `${bank.title} · Tests`;
