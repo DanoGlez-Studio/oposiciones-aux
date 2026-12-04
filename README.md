@@ -12,6 +12,11 @@ repertorio definitivo, estabilización 2022) con una explicación para cada resp
 | **Test** | Simulacro de examen: número de preguntas y temas configurables, corrección al final y nota con o sin penalización de −1/3. |
 | **Falladas** | Solo las preguntas falladas. Salen de la lista al acertarlas dos veces seguidas. |
 | **Preguntas** | Buscador del banco completo con respuesta y explicación. |
+| **Leyes** | Todas las normas que citan las preguntas, con el texto de cada artículo que se pregunta, sus preguntas y un botón para practicarlas. |
+
+En **Aprender** y **Falladas**, al responder una pregunta de ley aparece el artículo que la
+respalda («Lee la ley»), con el apartado citado marcado, la frase de la respuesta resaltada y
+una lista «Ojo a las palabras» que señala qué palabra cambia cada opción respecto a la ley.
 
 El progreso se guarda en el navegador (`localStorage`) y se puede exportar e importar como JSON.
 
@@ -32,10 +37,13 @@ src/
   ui/          plantillas HTML, componentes y atajos de teclado
   views/       pantallas (inicio, aprender, test, falladas, preguntas)
   data/banks/  bancos de preguntas en JSON
+  data/laws/   texto oficial de las normas citadas (generado con npm run laws)
   styles/
 tools/
   parse_pdf.py         extrae preguntas de un repertorio oficial en PDF
   validate-banks.mjs   validación que se ejecuta antes de cada build
+  laws.catalog.mjs     normas que pueden citar las preguntas (BOE / BOC)
+  fetch-laws.mjs       descarga su texto: npm run laws
 ```
 
 ## Añadir otra oposición
@@ -56,8 +64,19 @@ tools/
    }
    ```
 
-3. Ejecuta `npm run validate`. Para publicar ese banco, define `VITE_BANK=<id>` en el
+3. Para enlazar una pregunta con su ley, añade `"refs": [{ "law": "ley-39-2015", "art": "21", "apt": "2" }]`
+   (`apt`, el apartado, es opcional; sin `art` se busca el artículo en el que aparece la respuesta).
+   La norma tiene que estar en `tools/laws.catalog.mjs`. Después ejecuta `npm run laws`.
+4. Ejecuta `npm run validate`. Para publicar ese banco, define `VITE_BANK=<id>` en el
    entorno de compilación; sin esa variable se usa el primer banco que encuentre.
+
+## Texto de las leyes
+
+`npm run laws` descarga de la API de datos abiertos del BOE el texto consolidado de cada
+artículo citado, en la versión vigente en la fecha del repertorio (`lawsDate` del banco), y
+guarda también la redacción actual si cambió después. Las normas canarias se toman del texto
+publicado en el BOC. El resultado queda en `src/data/laws/` y se sube al repositorio: la
+compilación no necesita red.
 
 Los parámetros de aprendizaje (intervalos de repaso, aciertos para salir de falladas,
 penalización…) están en `src/core/config.js`.

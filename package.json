@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "validate": "node tools/validate-banks.mjs"
+    "validate": "node tools/validate-banks.mjs",
+    "laws": "node tools/fetch-laws.mjs"
   },
   "devDependencies": {
     "vite": "^8.4.0"

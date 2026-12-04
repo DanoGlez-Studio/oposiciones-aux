@@ -1,5 +1,16 @@
+import { refLabel } from "../core/laws.js";
 import { LETTERS, percent } from "../core/utils.js";
 import { html } from "./dom.js";
+import { updateBadge } from "./law.js";
+
+const lawLink = (ref) => `#/laws?${ref.law}${ref.art ? `/${ref.art}` : ""}`;
+
+/** Enlaces a los artículos que cita la pregunta. */
+export function lawRefs(question) {
+  const refs = [...(question.refs ?? []), ...(question.update?.refs ?? [])];
+  if (!refs.length) return "";
+  return html`<p class="law-refs">${refs.map((r) => html`<a class="law-ref" href="${lawLink(r)}">§ ${refLabel(r)}</a>`)}</p>`;
+}
 
 export function progressBar(value, total) {
   return html`<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${value}">
@@ -58,6 +69,8 @@ export function reviewItem(question, { picked = null, number } = {}) {
     ${wrong ? html`<p class="review__a is-wrong">${LETTERS[picked]}) ${question.options[picked]}</p>` : ""}
     <p class="review__a is-correct">${LETTERS[question.answer]}) ${question.options[question.answer]}</p>
     <p class="review__why">${question.explanation}</p>
+    ${updateBadge(question)}
+    ${lawRefs(question)}
   </li>`;
 }
 

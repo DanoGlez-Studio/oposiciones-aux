@@ -1,0 +1,20 @@
+{
+ "id": "rdleg-5-2015",
+ "short": "RDLeg 5/2015 (TREBEP)",
+ "title": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+ "source": "BOE",
+ "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+ "textDate": "2023-12-22",
+ "articles": [
+  {
+   "n": "23",
+   "title": "Retribuciones básicas",
+   "text": [
+    "Las retribuciones básicas, que se fijan en la Ley de Presupuestos Generales del Estado, estarán integradas única y exclusivamente por:",
+    "a) El sueldo asignado a cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo.",
+    "b) Los trienios, que consisten en una cantidad, que será igual para cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, por cada tres años de servicio."
+   ],
+   "since": "20151101"
+  }
+ ]
+}

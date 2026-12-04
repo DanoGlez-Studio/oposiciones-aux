@@ -1,8 +1,10 @@
 import { FAILED_STREAK_TO_CLEAR } from "../core/config.js";
 import { ItemKind } from "../core/scheduler.js";
 import { percent } from "../core/utils.js";
+import { readingFor, updateFor } from "../core/laws.js";
 import { explanation, questionCard, reviewItem, sessionHeader } from "../ui/components.js";
 import { $, html, onAction, render } from "../ui/dom.js";
+import { lawReading } from "../ui/law.js";
 import { bindAnswerKeys } from "../ui/keyboard.js";
 
 const KIND_LABEL = {
@@ -21,6 +23,17 @@ export function runDrill(ctx, app, session, { title, onRestart }) {
   const { bank, progress } = app;
 
   ctx.guard(() => session.finished || session.index === 0 && !session.answered || confirm("¿Salir de la sesión?"));
+
+  // Texto de la ley de cada pregunta: se pide al mostrarla para tenerlo listo al responder.
+  const readings = new Map();
+  const readingOf = (question) => {
+    if (!question.refs?.length) return null;
+    if (!readings.has(question.id)) {
+      const reading = Promise.all([readingFor(question), updateFor(question)]).catch(() => [[], []]);
+      readings.set(question.id, reading);
+    }
+    return readings.get(question.id);
+  };
 
   function feedbackText(question, correct) {
     if (!correct || session.mode !== "failed") return null;
@@ -50,6 +63,7 @@ export function runDrill(ctx, app, session, { title, onRestart }) {
         })}
         ${answered && explanation(question, { correct, collapsed: correct })}
         ${note && html`<p class="note">${note}</p>`}
+        ${answered && question.refs?.length > 0 && html`<div data-law aria-live="polite"></div>`}
         <footer class="session-foot">
           ${answered
             ? html`<button class="btn btn--primary btn--block" data-action="next" autofocus>Continuar</button>`
@@ -58,6 +72,15 @@ export function runDrill(ctx, app, session, { title, onRestart }) {
       </div>`,
     );
     if (answered) $("[data-action=next]", outlet)?.focus({ preventScroll: true });
+
+    const reading = readingOf(question);
+    if (answered && reading) {
+      const shownIndex = session.index;
+      reading.then(([r, updates]) => {
+        const slot = $("[data-law]", outlet);
+        if (slot && session.index === shownIndex && session.answered) slot.outerHTML = String(lawReading(question, r, updates));
+      });
+    }
   }
 
   function drawSummary() {

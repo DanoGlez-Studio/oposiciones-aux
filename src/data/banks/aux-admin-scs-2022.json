@@ -3,6 +3,7 @@
   "title": "Auxiliar Administrativo · SCS",
   "subtitle": "Repertorio definitivo · Estabilización 2022",
   "source": "Certificación del repertorio definitivo GAAFA (Estatutario), Servicio Canario de la Salud, 22/12/2023",
+  "lawsDate": "2023-12-22",
   "topics": [
     {
       "id": "prevencion-de-riesgos-laborales",
@@ -85,7 +86,8 @@
         "El concierto con entidades especializadas para el desarrollo de actividades de prevención eximen al empresario del cumplimiento del deber de protección de los trabajadores."
       ],
       "answer": 2,
-      "explanation": "El art. 14 LPRL dice que este deber de protección también lo tienen las Administraciones públicas respecto de su personal. Las demás fallan: el seguimiento de la actividad preventiva es «permanente» (no temporal), el coste de la prevención NO puede recaer sobre los trabajadores (sí sobre el empresario) y concertar con entidades especializadas NO exime al empresario de su deber."
+      "explanation": "El art. 14 LPRL dice que este deber de protección también lo tienen las Administraciones públicas respecto de su personal. Las demás fallan: el seguimiento de la actividad preventiva es «permanente» (no temporal), el coste de la prevención NO puede recaer sobre los trabajadores (sí sobre el empresario) y concertar con entidades especializadas NO exime al empresario de su deber.",
+      "refs": [{ "law": "ley-31-1995", "art": "14" }]
     },
     {
       "id": 2,
@@ -98,7 +100,8 @@
         "Adoptar medidas que antepongan la protección individual a la colectiva."
       ],
       "answer": 3,
-      "explanation": "El art. 15 LPRL ordena lo contrario: «adoptar medidas que antepongan la protección COLECTIVA a la individual». Evolución de la técnica, combatir los riesgos en su origen y evaluar los que no se puedan evitar sí son principios de la acción preventiva."
+      "explanation": "El art. 15 LPRL ordena lo contrario: «adoptar medidas que antepongan la protección COLECTIVA a la individual». Evolución de la técnica, combatir los riesgos en su origen y evaluar los que no se puedan evitar sí son principios de la acción preventiva.",
+      "refs": [{ "law": "ley-31-1995", "art": "15" }]
     },
     {
       "id": 3,
@@ -111,7 +114,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Según el art. 16.2 LPRL, la evaluación inicial tiene en cuenta la naturaleza de la actividad, las características de los puestos y de los trabajadores, y también la elección de equipos, sustancias o preparados químicos y el acondicionamiento de los lugares de trabajo. Por eso todas son correctas."
+      "explanation": "Según el art. 16.2 LPRL, la evaluación inicial tiene en cuenta la naturaleza de la actividad, las características de los puestos y de los trabajadores, y también la elección de equipos, sustancias o preparados químicos y el acondicionamiento de los lugares de trabajo. Por eso todas son correctas.",
+      "refs": [{ "law": "ley-31-1995", "art": "16", "apt": "2" }]
     },
     {
       "id": 4,
@@ -124,7 +128,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 17 LPRL: si un equipo tiene un riesgo específico, su uso queda reservado a los encargados de dicha utilización, y la reparación o mantenimiento los hacen trabajadores específicamente capacitados para ello (no «todos los trabajadores» ni el coordinador de seguridad)."
+      "explanation": "El art. 17 LPRL: si un equipo tiene un riesgo específico, su uso queda reservado a los encargados de dicha utilización, y la reparación o mantenimiento los hacen trabajadores específicamente capacitados para ello (no «todos los trabajadores» ni el coordinador de seguridad).",
+      "refs": [{ "law": "ley-31-1995", "art": "17" }]
     },
     {
       "id": 5,
@@ -137,7 +142,8 @@
         "El empresario deberá consultar a los trabajadores, y permitir su participación, en el marco de todas las cuestiones que afecten a la seguridad y a la salud en el trabajo."
       ],
       "answer": 3,
-      "explanation": "El art. 18.2 LPRL obliga al empresario a consultar a los trabajadores y permitir su participación en todas las cuestiones de seguridad y salud. Los trabajadores tienen DERECHO (no obligación) a hacer propuestas, el empresario no tiene que asumirlas todas y la información directa a cada trabajador sobre los riesgos de su puesto es obligatoria aunque haya representantes."
+      "explanation": "El art. 18.2 LPRL obliga al empresario a consultar a los trabajadores y permitir su participación en todas las cuestiones de seguridad y salud. Los trabajadores tienen DERECHO (no obligación) a hacer propuestas, el empresario no tiene que asumirlas todas y la información directa a cada trabajador sobre los riesgos de su puesto es obligatoria aunque haya representantes.",
+      "refs": [{ "law": "ley-31-1995", "art": "18", "apt": "2" }]
     },
     {
       "id": 6,
@@ -150,7 +156,8 @@
         "Su coste no recaerá en ningún caso sobre los trabajadores."
       ],
       "answer": 3,
-      "explanation": "El art. 19 LPRL: el coste de la formación no recae en ningún caso sobre los trabajadores. Se imparte siempre que sea posible dentro de la jornada (no «siempre»); si no, fuera de ella pero descontando ese tiempo. Además es para todos los trabajadores, no solo los indefinidos."
+      "explanation": "El art. 19 LPRL: el coste de la formación no recae en ningún caso sobre los trabajadores. Se imparte siempre que sea posible dentro de la jornada (no «siempre»); si no, fuera de ella pero descontando ese tiempo. Además es para todos los trabajadores, no solo los indefinidos.",
+      "refs": [{ "law": "ley-31-1995", "art": "19" }]
     },
     {
       "id": 7,
@@ -163,7 +170,8 @@
         "Exigir a los trabajadores que reanuden su actividad, aún persistiendo el peligro, salvo excepción debidamente justificada por razones de seguridad y determinada reglamentariamente."
       ],
       "answer": 1,
-      "explanation": "El art. 21 LPRL obliga a informar lo antes posible a los trabajadores afectados del riesgo y de las medidas. Las otras opciones invierten la ley: debe permitir que abandonen el lugar de trabajo, no puede sancionarlos si actuaron de buena fe y no puede exigirles volver mientras persista el peligro."
+      "explanation": "El art. 21 LPRL obliga a informar lo antes posible a los trabajadores afectados del riesgo y de las medidas. Las otras opciones invierten la ley: debe permitir que abandonen el lugar de trabajo, no puede sancionarlos si actuaron de buena fe y no puede exigirles volver mientras persista el peligro.",
+      "refs": [{ "law": "ley-31-1995", "art": "21" }]
     },
     {
       "id": 8,
@@ -176,7 +184,8 @@
         "Los trabajadores afectados deberán presentar demanda por el incumplimiento del empresario ante el Juzgado de los contencioso-administrativo."
       ],
       "answer": 2,
-      "explanation": "El art. 21.3 LPRL: los representantes legales de los trabajadores pueden acordar, por MAYORÍA de sus miembros, paralizar la actividad. No basta un solo representante. Además, la autoridad laboral anula o ratifica la paralización en 24 horas (no 48)."
+      "explanation": "El art. 21.3 LPRL: los representantes legales de los trabajadores pueden acordar, por MAYORÍA de sus miembros, paralizar la actividad. No basta un solo representante. Además, la autoridad laboral anula o ratifica la paralización en 24 horas (no 48).",
+      "refs": [{ "law": "ley-31-1995", "art": "21", "apt": "3" }]
     },
     {
       "id": 9,
@@ -189,7 +198,8 @@
         "Los datos relativos a la vigilancia de la salud de los trabajadores no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador."
       ],
       "answer": 3,
-      "explanation": "El art. 22.4 LPRL prohíbe usar los datos de la vigilancia de la salud con fines discriminatorios o en perjuicio del trabajador. Las demás son falsas: la vigilancia es «en función de los riesgos inherentes al trabajo», el consentimiento tiene excepciones y los resultados se comunican al propio trabajador."
+      "explanation": "El art. 22.4 LPRL prohíbe usar los datos de la vigilancia de la salud con fines discriminatorios o en perjuicio del trabajador. Las demás son falsas: la vigilancia es «en función de los riesgos inherentes al trabajo», el consentimiento tiene excepciones y los resultados se comunican al propio trabajador.",
+      "refs": [{ "law": "ley-31-1995", "art": "22", "apt": "4" }]
     },
     {
       "id": 10,
@@ -202,7 +212,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 23 LPRL incluye en la documentación el plan de prevención (art. 16.1). La evaluación de riesgos SÍ incluye el resultado de los controles periódicos, y la relación es de accidentes de trabajo y enfermedades PROFESIONALES (no comunes) con incapacidad superior a un día."
+      "explanation": "El art. 23 LPRL incluye en la documentación el plan de prevención (art. 16.1). La evaluación de riesgos SÍ incluye el resultado de los controles periódicos, y la relación es de accidentes de trabajo y enfermedades PROFESIONALES (no comunes) con incapacidad superior a un día.",
+      "refs": [{ "law": "ley-31-1995", "art": "23" }, { "law": "ley-31-1995", "art": "16", "apt": "1" }]
     },
     {
       "id": 11,
@@ -215,7 +226,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Las tres afirmaciones vienen de la LPRL: trabajadores especialmente sensibles (art. 25), riesgos para la procreación (art. 25.2) y evaluación previa del puesto de los menores de 18 años (art. 27). Por eso todas son correctas."
+      "explanation": "Las tres afirmaciones vienen de la LPRL: trabajadores especialmente sensibles (art. 25), riesgos para la procreación (art. 25.2) y evaluación previa del puesto de los menores de 18 años (art. 27). Por eso todas son correctas.",
+      "refs": [{ "law": "ley-31-1995", "art": "25", "apt": "2" }, { "law": "ley-31-1995", "art": "27" }]
     },
     {
       "id": 12,
@@ -228,7 +240,8 @@
         "Podrá ser destinada a un puesto no correspondiente a su grupo o categoría equivalente. No conservará el derecho al conjunto de retribuciones de su puesto de origen."
       ],
       "answer": 1,
-      "explanation": "El art. 26.5 LPRL reconoce a la embarazada el derecho a ausentarse con remuneración para exámenes prenatales y preparación al parto, avisando y justificando que deben hacerse en jornada. El cambio de puesto no es «en cualquier caso» (solo si no se puede adaptar el actual) y, si cambia a otro grupo, conserva sus retribuciones de origen."
+      "explanation": "El art. 26.5 LPRL reconoce a la embarazada el derecho a ausentarse con remuneración para exámenes prenatales y preparación al parto, avisando y justificando que deben hacerse en jornada. El cambio de puesto no es «en cualquier caso» (solo si no se puede adaptar el actual) y, si cambia a otro grupo, conserva sus retribuciones de origen.",
+      "refs": [{ "law": "ley-31-1995", "art": "26", "apt": "5" }]
     },
     {
       "id": 13,
@@ -241,7 +254,8 @@
         "Ninguna es correcta."
       ],
       "answer": 3,
-      "explanation": "Ninguna es correcta. El art. 28 LPRL garantiza a los temporales y de ETT el MISMO nivel de protección (no «diferencia de trato»), la vigilancia de la salud es la del art. 22 de la Ley 31/1995 (no de la Ley 55/2003) y la información sobre riesgos se da con carácter PREVIO al inicio de la actividad."
+      "explanation": "Ninguna es correcta. El art. 28 LPRL garantiza a los temporales y de ETT el MISMO nivel de protección (no «diferencia de trato»), la vigilancia de la salud es la del art. 22 de la Ley 31/1995 (no de la Ley 55/2003) y la información sobre riesgos se da con carácter PREVIO al inicio de la actividad.",
+      "refs": [{ "law": "ley-31-1995", "art": "28" }, { "law": "ley-31-1995", "art": "22" }]
     },
     {
       "id": 14,
@@ -254,7 +268,8 @@
         "Contribuir al cumplimiento de las obligaciones establecidas por la autoridad competente con el fin de proteger la seguridad y la salud de los trabajadores en el trabajo."
       ],
       "answer": 1,
-      "explanation": "Adquirir los equipos de protección es obligación del EMPRESARIO (art. 17.2), no del trabajador. El art. 29 obliga al trabajador a velar por su seguridad y por la de quienes pueda afectar su actividad, y a contribuir al cumplimiento de las obligaciones establecidas."
+      "explanation": "Adquirir los equipos de protección es obligación del EMPRESARIO (art. 17.2), no del trabajador. El art. 29 obliga al trabajador a velar por su seguridad y por la de quienes pueda afectar su actividad, y a contribuir al cumplimiento de las obligaciones establecidas.",
+      "refs": [{ "law": "ley-31-1995", "art": "29" }, { "law": "ley-31-1995", "art": "17", "apt": "2" }]
     },
     {
       "id": 15,
@@ -267,7 +282,8 @@
         "El listado de actuaciones posibles a practicar"
       ],
       "answer": 1,
-      "explanation": "El art. 4.1 de la Ley 41/2002: la información comprende, como mínimo, la finalidad y la naturaleza de cada intervención, sus riesgos y sus consecuencias."
+      "explanation": "El art. 4.1 de la Ley 41/2002: la información comprende, como mínimo, la finalidad y la naturaleza de cada intervención, sus riesgos y sus consecuencias.",
+      "refs": [{ "law": "ley-41-2002", "art": "4", "apt": "1" }]
     },
     {
       "id": 16,
@@ -280,7 +296,8 @@
         "No se podrá respetar su voluntad, puesto que es una obligación, además de un derecho."
       ],
       "answer": 2,
-      "explanation": "El art. 4.1 de la Ley 41/2002 dice que debe respetarse la voluntad de una persona de no ser informada. El art. 9.1 recoge algunos límites (interés de su salud, de terceros o de la colectividad)."
+      "explanation": "El art. 4.1 de la Ley 41/2002 dice que debe respetarse la voluntad de una persona de no ser informada. El art. 9.1 recoge algunos límites (interés de su salud, de terceros o de la colectividad).",
+      "refs": [{ "law": "ley-41-2002", "art": "4", "apt": "1" }, { "law": "ley-41-2002", "art": "9", "apt": "1" }]
     },
     {
       "id": 17,
@@ -293,7 +310,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Según el art. 4.3 de la Ley 41/2002, el médico responsable garantiza el derecho a la información, y los profesionales que le atienden o le aplican una técnica concreta también son responsables de informarle. Por eso todas son correctas."
+      "explanation": "Según el art. 4.3 de la Ley 41/2002, el médico responsable garantiza el derecho a la información, y los profesionales que le atienden o le aplican una técnica concreta también son responsables de informarle. Por eso todas son correctas.",
+      "refs": [{ "law": "ley-41-2002", "art": "4", "apt": "3" }]
     },
     {
       "id": 18,
@@ -306,7 +324,8 @@
         "Como regla general, se proporcionará por escrito al paciente dejando constancia en su historia."
       ],
       "answer": 2,
-      "explanation": "El art. 4.2 de la Ley 41/2002: la información clínica forma parte de TODAS las actuaciones asistenciales, es verdadera, se comunica de forma comprensible y adecuada a sus necesidades, y le ayuda a decidir de acuerdo con SU PROPIA voluntad (no con la del médico). Como regla general es verbal, no escrita."
+      "explanation": "El art. 4.2 de la Ley 41/2002: la información clínica forma parte de TODAS las actuaciones asistenciales, es verdadera, se comunica de forma comprensible y adecuada a sus necesidades, y le ayuda a decidir de acuerdo con SU PROPIA voluntad (no con la del médico). Como regla general es verbal, no escrita.",
+      "refs": [{ "law": "ley-41-2002", "art": "4", "apt": "2" }]
     },
     {
       "id": 19,
@@ -319,7 +338,8 @@
         "Se proporcionará verbalmente dejando constancia en la historia clínica ."
       ],
       "answer": 3,
-      "explanation": "El art. 4.1 de la Ley 41/2002: como regla general, la información se da verbalmente y se deja constancia en la historia clínica. La forma escrita es la excepción, por ejemplo en algunos consentimientos informados."
+      "explanation": "El art. 4.1 de la Ley 41/2002: como regla general, la información se da verbalmente y se deja constancia en la historia clínica. La forma escrita es la excepción, por ejemplo en algunos consentimientos informados.",
+      "refs": [{ "law": "ley-41-2002", "art": "4", "apt": "1" }]
     },
     {
       "id": 20,
@@ -332,7 +352,8 @@
         "El paciente y aunque no lo permita, de manera expresa o tácita, también serán informadas, las personas vinculadas a él, por razones familiares o de hecho."
       ],
       "answer": 1,
-      "explanation": "El art. 5.1 de la Ley 41/2002: el titular es el paciente. Las personas vinculadas a él se informan solo en la medida en que el paciente lo permita, de manera expresa o tácita."
+      "explanation": "El art. 5.1 de la Ley 41/2002: el titular es el paciente. Las personas vinculadas a él se informan solo en la medida en que el paciente lo permita, de manera expresa o tácita.",
+      "refs": [{ "law": "ley-41-2002", "art": "5", "apt": "1" }]
     },
     {
       "id": 21,
@@ -345,7 +366,8 @@
         "Las personas vinculadas a él por razones familiares o de hecho."
       ],
       "answer": 3,
-      "explanation": "El art. 5.3 de la Ley 41/2002: si el paciente no puede entender la información por su estado físico o psíquico, esta se pone en conocimiento de las personas vinculadas a él por razones familiares o de hecho."
+      "explanation": "El art. 5.3 de la Ley 41/2002: si el paciente no puede entender la información por su estado físico o psíquico, esta se pone en conocimiento de las personas vinculadas a él por razones familiares o de hecho.",
+      "refs": [{ "law": "ley-41-2002", "art": "5", "apt": "3" }]
     },
     {
       "id": 22,
@@ -358,7 +380,8 @@
         "En momentos de necesidad del personal en el centro asistencial en el que se encuentre el paciente."
       ],
       "answer": 0,
-      "explanation": "El art. 5.4 de la Ley 41/2002 permite limitar el derecho a la información solo por la existencia ACREDITADA de un estado de necesidad terapéutica. No basta un criterio subjetivo ni las necesidades de personal del centro."
+      "explanation": "El art. 5.4 de la Ley 41/2002 permite limitar el derecho a la información solo por la existencia ACREDITADA de un estado de necesidad terapéutica. No basta un criterio subjetivo ni las necesidades de personal del centro.",
+      "refs": [{ "law": "ley-41-2002", "art": "5", "apt": "4" }]
     },
     {
       "id": 23,
@@ -371,7 +394,8 @@
         "La facultad del médico para actuar profesionalmente sin informar antes al paciente, cuando por razones objetivas el conocimiento de su propia situación pueda perjudicar su salud de manera grave."
       ],
       "answer": 3,
-      "explanation": "El art. 5.4 de la Ley 41/2002 define la necesidad terapéutica como la facultad del médico de actuar sin informar antes al paciente cuando, por razones OBJETIVAS, conocer su situación pueda perjudicar gravemente su salud. Ojo a la trampa «subjetivas». La opción A es la definición de «libre elección»."
+      "explanation": "El art. 5.4 de la Ley 41/2002 define la necesidad terapéutica como la facultad del médico de actuar sin informar antes al paciente cuando, por razones OBJETIVAS, conocer su situación pueda perjudicar gravemente su salud. Ojo a la trampa «subjetivas». La opción A es la definición de «libre elección».",
+      "refs": [{ "law": "ley-41-2002", "art": "5", "apt": "4" }]
     },
     {
       "id": 24,
@@ -384,7 +408,8 @@
         "Será informado de un modo adecuado a sus posibilidades de comprensión, cumpliendo con el deber de informar a los familiares del incapacitado."
       ],
       "answer": 1,
-      "explanation": "El art. 5.2 de la Ley 41/2002: el paciente con capacidad modificada judicialmente también es informado, de modo adecuado a sus posibilidades de comprensión, y se informa además a su representante legal."
+      "explanation": "El art. 5.2 de la Ley 41/2002: el paciente con capacidad modificada judicialmente también es informado, de modo adecuado a sus posibilidades de comprensión, y se informa además a su representante legal.",
+      "refs": [{ "law": "ley-41-2002", "art": "5", "apt": "2" }]
     },
     {
       "id": 25,
@@ -397,7 +422,8 @@
         "Información confidencial."
       ],
       "answer": 1,
-      "explanation": "El art. 6 de la Ley 41/2002 se titula «Derecho a la información epidemiológica»: conocer los problemas sanitarios de la colectividad que impliquen un riesgo para la salud pública o individual."
+      "explanation": "El art. 6 de la Ley 41/2002 se titula «Derecho a la información epidemiológica»: conocer los problemas sanitarios de la colectividad que impliquen un riesgo para la salud pública o individual.",
+      "refs": [{ "law": "ley-41-2002", "art": "6" }]
     },
     {
       "id": 26,
@@ -410,7 +436,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Todo el contenido está en el art. 6 de la Ley 41/2002: riesgo para la salud pública o para la salud individual, e información en términos verdaderos, comprensibles y adecuados. Todas son correctas."
+      "explanation": "Todo el contenido está en el art. 6 de la Ley 41/2002: riesgo para la salud pública o para la salud individual, e información en términos verdaderos, comprensibles y adecuados. Todas son correctas.",
+      "refs": [{ "law": "ley-41-2002", "art": "6" }]
     },
     {
       "id": 27,
@@ -423,7 +450,8 @@
         "Derecho de confidencialidad."
       ],
       "answer": 2,
-      "explanation": "Ese texto literal es el art. 7.1 de la Ley 41/2002, cuyo título es «El derecho a la intimidad»."
+      "explanation": "Ese texto literal es el art. 7.1 de la Ley 41/2002, cuyo título es «El derecho a la intimidad».",
+      "refs": [{ "law": "ley-41-2002", "art": "7", "apt": "1" }]
     },
     {
       "id": 28,
@@ -436,7 +464,8 @@
         "La Secretaría General Técnica de la Dirección General de Programas Asistenciales."
       ],
       "answer": 2,
-      "explanation": "El art. 7.2 de la Ley 41/2002: los CENTROS SANITARIOS adoptan las medidas oportunas para garantizar la confidencialidad y elaboran las normas y procedimientos para el acceso a los datos."
+      "explanation": "El art. 7.2 de la Ley 41/2002: los CENTROS SANITARIOS adoptan las medidas oportunas para garantizar la confidencialidad y elaboran las normas y procedimientos para el acceso a los datos.",
+      "refs": [{ "law": "ley-41-2002", "art": "7", "apt": "2" }]
     },
     {
       "id": 29,
@@ -449,7 +478,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Los arts. 1 y 2 del Estatuto Marco: su objeto es la relación funcionarial especial del personal estatutario, y se aplica tanto a los servicios de salud de las CC. AA. como a los centros y servicios sanitarios de la Administración General del Estado. Todas son correctas."
+      "explanation": "Los arts. 1 y 2 del Estatuto Marco: su objeto es la relación funcionarial especial del personal estatutario, y se aplica tanto a los servicios de salud de las CC. AA. como a los centros y servicios sanitarios de la Administración General del Estado. Todas son correctas.",
+      "refs": [{ "law": "ley-55-2003", "art": "1" }, { "law": "ley-55-2003", "art": "2" }]
     },
     {
       "id": 30,
@@ -462,7 +492,8 @@
         "Responsabilidad en el ejercicio profesional y objetividad como garantías de la competencia e imparcialidad en el desempeño de las funciones."
       ],
       "answer": 2,
-      "explanation": "La incorrecta es la C: el art. 4 habla de igualdad, mérito, capacidad y publicidad en el acceso a la condición de personal ESTATUTARIO, no laboral. Las demás son principios recogidos literalmente."
+      "explanation": "La incorrecta es la C: el art. 4 habla de igualdad, mérito, capacidad y publicidad en el acceso a la condición de personal ESTATUTARIO, no laboral. Las demás son principios recogidos literalmente.",
+      "refs": [{ "law": "ley-55-2003", "art": "4" }]
     },
     {
       "id": 31,
@@ -475,7 +506,8 @@
         "Limitación en la circulación del personal estatutario en el conjunto del Sistema Nacional de Salud."
       ],
       "answer": 3,
-      "explanation": "El art. 4 del Estatuto Marco habla de la LIBRE circulación del personal estatutario en el conjunto del Sistema Nacional de Salud, no de su «limitación». Las demás sí son principios del artículo."
+      "explanation": "El art. 4 del Estatuto Marco habla de la LIBRE circulación del personal estatutario en el conjunto del Sistema Nacional de Salud, no de su «limitación». Las demás sí son principios del artículo.",
+      "refs": [{ "law": "ley-55-2003", "art": "4" }]
     },
     {
       "id": 32,
@@ -488,7 +520,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Los arts. 5 a 8 del Estatuto Marco clasifican al personal estatutario según la función que desarrolla (sanitario o de gestión y servicios), el nivel del título exigido y el tipo de nombramiento (fijo o temporal). Todas son correctas."
+      "explanation": "Los arts. 5 a 8 del Estatuto Marco clasifican al personal estatutario según la función que desarrolla (sanitario o de gestión y servicios), el nivel del título exigido y el tipo de nombramiento (fijo o temporal). Todas son correctas.",
+      "refs": [{ "law": "ley-55-2003", "art": "5" }, { "law": "ley-55-2003", "art": "6" }, { "law": "ley-55-2003", "art": "7" }, { "law": "ley-55-2003", "art": "8" }]
     },
     {
       "id": 33,
@@ -501,7 +534,8 @@
         "Personal estatutario sanitario y personal estatutario de gestión y servicios."
       ],
       "answer": 0,
-      "explanation": "El art. 6.2 del Estatuto Marco divide al personal estatutario SANITARIO en personal de formación universitaria y de formación profesional. El grupo «otro personal» solo existe en el personal de gestión y servicios (art. 7)."
+      "explanation": "El art. 6.2 del Estatuto Marco divide al personal estatutario SANITARIO en personal de formación universitaria y de formación profesional. El grupo «otro personal» solo existe en el personal de gestión y servicios (art. 7).",
+      "refs": [{ "law": "ley-55-2003", "art": "6", "apt": "2" }, { "law": "ley-55-2003", "art": "7" }]
     },
     {
       "id": 34,
@@ -514,7 +548,8 @@
         "Ninguna es correcta."
       ],
       "answer": 3,
-      "explanation": "Ninguna es correcta: A, B y C son causas de cese del personal TEMPORAL (art. 9), no del fijo. El personal fijo pierde su condición por las causas del art. 21 (renuncia, jubilación, separación del servicio, etc.)."
+      "explanation": "Ninguna es correcta: A, B y C son causas de cese del personal TEMPORAL (art. 9), no del fijo. El personal fijo pierde su condición por las causas del art. 21 (renuncia, jubilación, separación del servicio, etc.).",
+      "refs": [{ "law": "ley-55-2003", "art": "9" }, { "law": "ley-55-2003", "art": "21" }]
     },
     {
       "id": 35,
@@ -527,7 +562,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "Tal como lo recoge este repertorio, la correcta es la B: la ejecución de programas temporales con fecha de inicio y fin, sin superar tres años. La A y la C cambian los plazos o el supuesto respecto a lo que establece la ley."
+      "explanation": "Tal como lo recoge este repertorio, la correcta es la B: la ejecución de programas temporales con fecha de inicio y fin, sin superar tres años. La A y la C cambian los plazos o el supuesto respecto a lo que establece la ley.",
+      "refs": [{ "law": "ley-55-2003", "art": "9" }]
     },
     {
       "id": 36,
@@ -540,7 +576,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 9.4 del Estatuto Marco: el nombramiento de sustitución se acaba cuando se reincorpora la persona sustituida o, en general, por la finalización de la causa que lo originó. Las opciones A y B son causas de cese del interino."
+      "explanation": "El art. 9.4 del Estatuto Marco: el nombramiento de sustitución se acaba cuando se reincorpora la persona sustituida o, en general, por la finalización de la causa que lo originó. Las opciones A y B son causas de cese del interino.",
+      "refs": [{ "law": "ley-55-2003", "art": "9", "apt": "4" }]
     },
     {
       "id": 37,
@@ -553,7 +590,8 @@
         "Para la cobertura de vacaciones y demás ausencias se contrata personal laboral."
       ],
       "answer": 2,
-      "explanation": "El art. 9.4 del Estatuto Marco: el nombramiento de SUSTITUCIÓN es el que cubre vacaciones, permisos y demás ausencias temporales con reserva de plaza."
+      "explanation": "El art. 9.4 del Estatuto Marco: el nombramiento de SUSTITUCIÓN es el que cubre vacaciones, permisos y demás ausencias temporales con reserva de plaza.",
+      "refs": [{ "law": "ley-55-2003", "art": "9", "apt": "4" }]
     },
     {
       "id": 38,
@@ -566,7 +604,8 @@
         "Todas son correctas."
       ],
       "answer": 1,
-      "explanation": "El art. 9 bis (control de la temporalidad) dice que las administraciones sanitarias velarán por evitar cualquier irregularidad en los nombramientos temporales. Las actuaciones irregulares SÍ generan responsabilidades. La compensación por superar el plazo máximo es de 20 días por año de servicio, no 35."
+      "explanation": "El art. 9 bis (control de la temporalidad) dice que las administraciones sanitarias velarán por evitar cualquier irregularidad en los nombramientos temporales. Las actuaciones irregulares SÍ generan responsabilidades. La compensación por superar el plazo máximo es de 20 días por año de servicio, no 35.",
+      "refs": [{ "law": "ley-55-2003", "art": "9" }]
     },
     {
       "id": 39,
@@ -579,7 +618,8 @@
         "La acción social en los términos y ámbitos subjetivos que se determinen en las normas, acuerdos o convenios aplicables."
       ],
       "answer": 1,
-      "explanation": "La libre sindicación es un derecho COLECTIVO (art. 18), no individual. La formación continuada, ser informado de las funciones y la acción social son derechos individuales (art. 17)."
+      "explanation": "La libre sindicación es un derecho COLECTIVO (art. 18), no individual. La formación continuada, ser informado de las funciones y la acción social son derechos individuales (art. 17).",
+      "refs": [{ "law": "ley-55-2003", "art": "18" }, { "law": "ley-55-2003", "art": "17" }]
     },
     {
       "id": 40,
@@ -592,7 +632,8 @@
         "A la jubilación obligatoria al cumplir los setenta y cinco años de edad."
       ],
       "answer": 0,
-      "explanation": "La no discriminación está en el art. 17 como derecho individual. El encuadramiento es en el Régimen GENERAL de la Seguridad Social, la movilidad es VOLUNTARIA y la jubilación forzosa es a los 65 años, no a los 75."
+      "explanation": "La no discriminación está en el art. 17 como derecho individual. El encuadramiento es en el Régimen GENERAL de la Seguridad Social, la movilidad es VOLUNTARIA y la jubilación forzosa es a los 65 años, no a los 75.",
+      "refs": [{ "law": "ley-55-2003", "art": "17" }]
     },
     {
       "id": 41,
@@ -605,7 +646,8 @@
         "A la movilidad voluntaria, promoción interna y desarrollo profesional, en la forma en que prevean las disposiciones en cada caso aplicables."
       ],
       "answer": 3,
-      "explanation": "La movilidad voluntaria, la promoción interna y el desarrollo profesional son derechos individuales (art. 17). Los servicios de prevención y la huelga son derechos COLECTIVOS (art. 18), y usar bien los medios del servicio es un DEBER (art. 19)."
+      "explanation": "La movilidad voluntaria, la promoción interna y el desarrollo profesional son derechos individuales (art. 17). Los servicios de prevención y la huelga son derechos COLECTIVOS (art. 18), y usar bien los medios del servicio es un DEBER (art. 19).",
+      "refs": [{ "law": "ley-55-2003", "art": "17" }, { "law": "ley-55-2003", "art": "18" }, { "law": "ley-55-2003", "art": "19" }]
     },
     {
       "id": 42,
@@ -618,7 +660,8 @@
         "Reunión."
       ],
       "answer": 0,
-      "explanation": "Recibir protección eficaz en seguridad y salud es un derecho INDIVIDUAL (art. 17). La libre sindicación, la reunión y disponer de servicios de prevención y órganos representativos son derechos colectivos (art. 18)."
+      "explanation": "Recibir protección eficaz en seguridad y salud es un derecho INDIVIDUAL (art. 17). La libre sindicación, la reunión y disponer de servicios de prevención y órganos representativos son derechos colectivos (art. 18).",
+      "refs": [{ "law": "ley-55-2003", "art": "17" }, { "law": "ley-55-2003", "art": "18" }]
     },
     {
       "id": 43,
@@ -631,7 +674,8 @@
         "El que realiza en periodo nocturno una cuarta parte de su tiempo de trabajo anual."
       ],
       "answer": 2,
-      "explanation": "El art. 46 del Estatuto Marco considera personal nocturno al que trabaja normalmente en periodo nocturno al menos 3 horas de su jornada diaria, o un tercio de su tiempo de trabajo ANUAL."
+      "explanation": "El art. 46 del Estatuto Marco considera personal nocturno al que trabaja normalmente en periodo nocturno al menos 3 horas de su jornada diaria, o un tercio de su tiempo de trabajo ANUAL.",
+      "refs": [{ "law": "ley-55-2003", "art": "46" }]
     },
     {
       "id": 44,
@@ -644,7 +688,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Según el art. 46 del Estatuto Marco, el periodo nocturno dura como mínimo siete horas, incluye siempre de las 0 a las 5 horas y, si no está definido, va de las 23 a las 6 horas. Todas son correctas."
+      "explanation": "Según el art. 46 del Estatuto Marco, el periodo nocturno dura como mínimo siete horas, incluye siempre de las 0 a las 5 horas y, si no está definido, va de las 23 a las 6 horas. Todas son correctas.",
+      "refs": [{ "law": "ley-55-2003", "art": "46" }]
     },
     {
       "id": 45,
@@ -657,7 +702,8 @@
         "Nunca el tiempo de trabajo correspondiente a la jornada ordinaria excederá de 10 horas ininterrumpidas."
       ],
       "answer": 0,
-      "explanation": "El art. 47 del Estatuto Marco: la jornada ordinaria se determina en las normas, pactos o acuerdos que procedan en cada caso. Se puede distribuir de forma irregular a lo largo del año, y el tope de 12 horas ininterrumpidas está en el art. 48."
+      "explanation": "El art. 47 del Estatuto Marco: la jornada ordinaria se determina en las normas, pactos o acuerdos que procedan en cada caso. Se puede distribuir de forma irregular a lo largo del año, y el tope de 12 horas ininterrumpidas está en el art. 48.",
+      "refs": [{ "law": "ley-55-2003", "art": "47" }, { "law": "ley-55-2003", "art": "48" }]
     },
     {
       "id": 46,
@@ -670,7 +716,8 @@
         "Complementaria."
       ],
       "answer": 3,
-      "explanation": "El art. 48 del Estatuto Marco llama «jornada COMPLEMENTARIA» a la que hace el personal de ciertas categorías o unidades para la atención continuada (las guardias)."
+      "explanation": "El art. 48 del Estatuto Marco llama «jornada COMPLEMENTARIA» a la que hace el personal de ciertas categorías o unidades para la atención continuada (las guardias).",
+      "refs": [{ "law": "ley-55-2003", "art": "48" }]
     },
     {
       "id": 47,
@@ -683,7 +730,8 @@
         "De duración no inferior a 15 minutos y el momento de disfrute de este período se establecerá a mitad de la jornada diaria."
       ],
       "answer": 1,
-      "explanation": "El art. 50 del Estatuto Marco: si la jornada supera seis horas continuadas, debe haber un descanso de al menos 15 minutos. El momento de disfrutarlo depende de la programación funcional, no tiene que ser a mitad de jornada."
+      "explanation": "El art. 50 del Estatuto Marco: si la jornada supera seis horas continuadas, debe haber un descanso de al menos 15 minutos. El momento de disfrutarlo depende de la programación funcional, no tiene que ser a mitad de jornada.",
+      "refs": [{ "law": "ley-55-2003", "art": "50" }]
     },
     {
       "id": 48,
@@ -696,7 +744,8 @@
         "Todas son correctas."
       ],
       "answer": 2,
-      "explanation": "El art. 53 del Estatuto Marco: la vacación anual retribuida es de al menos 30 días naturales, o la parte proporcional al tiempo de servicios. No puede sustituirse por dinero, salvo al terminar la relación de servicios."
+      "explanation": "El art. 53 del Estatuto Marco: la vacación anual retribuida es de al menos 30 días naturales, o la parte proporcional al tiempo de servicios. No puede sustituirse por dinero, salvo al terminar la relación de servicios.",
+      "refs": [{ "law": "ley-55-2003", "art": "53" }]
     },
     {
       "id": 49,
@@ -709,7 +758,8 @@
         "Están prohibidos expresamente."
       ],
       "answer": 0,
-      "explanation": "El art. 60 del Estatuto Marco: los nombramientos a tiempo parcial pueden expedirse en el porcentaje, días y horario que se determine en cada caso según las circunstancias organizativas, funcionales y asistenciales."
+      "explanation": "El art. 60 del Estatuto Marco: los nombramientos a tiempo parcial pueden expedirse en el porcentaje, días y horario que se determine en cada caso según las circunstancias organizativas, funcionales y asistenciales.",
+      "refs": [{ "law": "ley-55-2003", "art": "60" }]
     },
     {
       "id": 50,
@@ -722,7 +772,8 @@
         "En el ámbito de cada una de las comunidades autónomas."
       ],
       "answer": 3,
-      "explanation": "El art. 61 del Estatuto Marco: el régimen de fiestas y permisos es el que se establezca en el ámbito de cada una de las COMUNIDADES AUTÓNOMAS."
+      "explanation": "El art. 61 del Estatuto Marco: el régimen de fiestas y permisos es el que se establezca en el ámbito de cada una de las COMUNIDADES AUTÓNOMAS.",
+      "refs": [{ "law": "ley-55-2003", "art": "61" }]
     },
     {
       "id": 51,
@@ -735,7 +786,8 @@
         "Todas son situaciones del personal estatutario."
       ],
       "answer": 3,
-      "explanation": "El art. 62 del Estatuto Marco enumera servicio activo, servicios especiales, servicios bajo otro régimen jurídico, excedencias (por servicios en el sector público y voluntaria) y suspensión de funciones. Todas lo son."
+      "explanation": "El art. 62 del Estatuto Marco enumera servicio activo, servicios especiales, servicios bajo otro régimen jurídico, excedencias (por servicios en el sector público y voluntaria) y suspensión de funciones. Todas lo son.",
+      "refs": [{ "law": "ley-55-2003", "art": "62" }]
     },
     {
       "id": 52,
@@ -748,7 +800,8 @@
         "Servicios especiales."
       ],
       "answer": 2,
-      "explanation": "El art. 63 del Estatuto Marco define el SERVICIO ACTIVO: prestar los servicios de su nombramiento, desempeñar funciones de gestión clínica u ocupar un puesto de las RPT abierto al personal estatutario."
+      "explanation": "El art. 63 del Estatuto Marco define el SERVICIO ACTIVO: prestar los servicios de su nombramiento, desempeñar funciones de gestión clínica u ocupar un puesto de las RPT abierto al personal estatutario.",
+      "refs": [{ "law": "ley-55-2003", "art": "63" }]
     },
     {
       "id": 53,
@@ -761,7 +814,8 @@
         "La excedencia por prestación de servicios en el sector público no está comprendida entre las situaciones del personal estatutario."
       ],
       "answer": 1,
-      "explanation": "El art. 66 del Estatuto Marco: se declara esta excedencia cuando se prestan servicios en organismos públicos y no corresponde otra situación. Precisamente se declara cuando NO se obtiene la compatibilidad, y en esta situación no se cobra retribución del puesto estatutario."
+      "explanation": "El art. 66 del Estatuto Marco: se declara esta excedencia cuando se prestan servicios en organismos públicos y no corresponde otra situación. Precisamente se declara cuando NO se obtiene la compatibilidad, y en esta situación no se cobra retribución del puesto estatutario.",
+      "refs": [{ "law": "ley-55-2003", "art": "66" }]
     },
     {
       "id": 54,
@@ -774,7 +828,8 @@
         "La concesión de la excedencia voluntaria por interés particular quedará subordinada a las necesidades del servicio, debiendo motivarse, en su caso su denegación."
       ],
       "answer": 3,
-      "explanation": "El art. 67 del Estatuto Marco: la excedencia voluntaria queda subordinada a las necesidades del servicio y, si se deniega, hay que motivarlo. NO puede concederse a quien tiene un expediente disciplinario abierto, se exigen 5 años previos de servicio y la permanencia mínima es de 2 años."
+      "explanation": "El art. 67 del Estatuto Marco: la excedencia voluntaria queda subordinada a las necesidades del servicio y, si se deniega, hay que motivarlo. NO puede concederse a quien tiene un expediente disciplinario abierto, se exigen 5 años previos de servicio y la permanencia mínima es de 2 años.",
+      "refs": [{ "law": "ley-55-2003", "art": "67" }]
     },
     {
       "id": 55,
@@ -787,7 +842,8 @@
         "El personal declarado en la situación de suspensión firme de funciones podrá prestar servicios en otra Administración pública."
       ],
       "answer": 2,
-      "explanation": "El art. 68 del Estatuto Marco: la suspensión firme de más de seis meses supone perder el puesto de trabajo. Mientras dura, el suspendido no ejerce funciones ni derechos y no puede trabajar en otra Administración. Puede venir de una sentencia penal o de una sanción disciplinaria."
+      "explanation": "El art. 68 del Estatuto Marco: la suspensión firme de más de seis meses supone perder el puesto de trabajo. Mientras dura, el suspendido no ejerce funciones ni derechos y no puede trabajar en otra Administración. Puede venir de una sentencia penal o de una sanción disciplinaria.",
+      "refs": [{ "law": "ley-55-2003", "art": "68" }]
     },
     {
       "id": 56,
@@ -800,7 +856,8 @@
         "Tres años."
       ],
       "answer": 0,
-      "explanation": "El art. 68.2 del Estatuto Marco: la suspensión firme por sanción disciplinaria no puede superar los SEIS AÑOS."
+      "explanation": "El art. 68.2 del Estatuto Marco: la suspensión firme por sanción disciplinaria no puede superar los SEIS AÑOS.",
+      "refs": [{ "law": "ley-55-2003", "art": "68", "apt": "2" }]
     },
     {
       "id": 57,
@@ -813,7 +870,8 @@
         "Incorporación, previo cumplimiento de los requisitos formales en cada caso establecidos, a una plaza del servicio, institución o centro que corresponda en el plazo determinado en la convocatoria."
       ],
       "answer": 2,
-      "explanation": "La incorrecta es la C porque cambia dos palabras: la ley exige el CUMPLIMIENTO de los requisitos formales y un plazo DETERMINADO en la convocatoria (art. 20). La D es la redacción correcta."
+      "explanation": "La incorrecta es la C porque cambia dos palabras: la ley exige el CUMPLIMIENTO de los requisitos formales y un plazo DETERMINADO en la convocatoria (art. 20). La D es la redacción correcta.",
+      "refs": [{ "law": "ley-55-2003", "art": "20" }]
     },
     {
       "id": 58,
@@ -826,7 +884,8 @@
         "La Incapacidad temporal."
       ],
       "answer": 3,
-      "explanation": "La incapacidad TEMPORAL no extingue la condición de personal estatutario fijo; la que sí la extingue es la incapacidad PERMANENTE. Las causas del art. 21 son renuncia, pérdida de nacionalidad, sanción firme de separación, pena de inhabilitación, jubilación e incapacidad permanente."
+      "explanation": "La incapacidad TEMPORAL no extingue la condición de personal estatutario fijo; la que sí la extingue es la incapacidad PERMANENTE. Las causas del art. 21 son renuncia, pérdida de nacionalidad, sanción firme de separación, pena de inhabilitación, jubilación e incapacidad permanente.",
+      "refs": [{ "law": "ley-55-2003", "art": "21" }]
     },
     {
       "id": 59,
@@ -839,7 +898,8 @@
         "1 semana a la fecha en que se desee hacer efectiva."
       ],
       "answer": 0,
-      "explanation": "El art. 22 del Estatuto Marco: la renuncia se solicita con al menos 15 días de antelación a la fecha en que se quiera hacer efectiva."
+      "explanation": "El art. 22 del Estatuto Marco: la renuncia se solicita con al menos 15 días de antelación a la fecha en que se quiera hacer efectiva.",
+      "refs": [{ "law": "ley-55-2003", "art": "22" }]
     },
     {
       "id": 60,
@@ -852,7 +912,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 24 del Estatuto Marco: la separación del servicio, cuando adquiere carácter FIRME, supone perder la condición de personal estatutario. Una sanción provisional no produce ese efecto."
+      "explanation": "El art. 24 del Estatuto Marco: la separación del servicio, cuando adquiere carácter FIRME, supone perder la condición de personal estatutario. Una sanción provisional no produce ese efecto.",
+      "refs": [{ "law": "ley-55-2003", "art": "24" }]
     },
     {
       "id": 61,
@@ -865,7 +926,8 @@
         "A instancia del interesado, cuando, en el momento de cumplir la edad de jubilación forzosa, le resten ocho años o menos de cotización para causar pensión de jubilación."
       ],
       "answer": 1,
-      "explanation": "El art. 26 del Estatuto Marco: la prórroga es A INSTANCIA del interesado cuando, al cumplir la edad de jubilación forzosa, le faltan seis años o menos de cotización para tener pensión."
+      "explanation": "El art. 26 del Estatuto Marco: la prórroga es A INSTANCIA del interesado cuando, al cumplir la edad de jubilación forzosa, le faltan seis años o menos de cotización para tener pensión.",
+      "refs": [{ "law": "ley-55-2003", "art": "26" }]
     },
     {
       "id": 62,
@@ -878,7 +940,8 @@
         "Ninguna es correcta."
       ],
       "answer": 3,
-      "explanation": "Ninguna es correcta, porque las tres SÍ hacen perder la condición de personal fijo: el art. 27 incluye la incapacidad permanente total, la absoluta y la gran invalidez."
+      "explanation": "Ninguna es correcta, porque las tres SÍ hacen perder la condición de personal fijo: el art. 27 incluye la incapacidad permanente total, la absoluta y la gran invalidez.",
+      "refs": [{ "law": "ley-55-2003", "art": "27" }]
     },
     {
       "id": 63,
@@ -891,7 +954,8 @@
         "Procederá también la recuperación de la condición de personal estatutario cuando se hubiera perdido como consecuencia de incapacidad, si ésta es revisada conforme a las normas reguladoras del Régimen General de la Seguridad Social."
       ],
       "answer": 3,
-      "explanation": "El art. 28 del Estatuto Marco: si la condición se perdió por incapacidad y esta se revisa según las normas del Régimen General de la Seguridad Social, se puede recuperar. Por pérdida de nacionalidad se recupera al readquirirla, no con una declaración responsable."
+      "explanation": "El art. 28 del Estatuto Marco: si la condición se perdió por incapacidad y esta se revisa según las normas del Régimen General de la Seguridad Social, se puede recuperar. Por pérdida de nacionalidad se recupera al readquirirla, no con una declaración responsable.",
+      "refs": [{ "law": "ley-55-2003", "art": "28" }]
     },
     {
       "id": 64,
@@ -904,7 +968,8 @@
         "Movilidad del personal en el conjunto del Sistema Internacional de Salud."
       ],
       "answer": 2,
-      "explanation": "El art. 29 del Estatuto Marco incluye la coordinación, cooperación y mutua información entre las Administraciones sanitarias. Las demás tienen trampas: «incapacidad» en vez de capacidad, planificación «deficiente» y un «Sistema Internacional» de Salud."
+      "explanation": "El art. 29 del Estatuto Marco incluye la coordinación, cooperación y mutua información entre las Administraciones sanitarias. Las demás tienen trampas: «incapacidad» en vez de capacidad, planificación «deficiente» y un «Sistema Internacional» de Salud.",
+      "refs": [{ "law": "ley-55-2003", "art": "29" }]
     },
     {
       "id": 65,
@@ -917,7 +982,8 @@
         "No vinculan a los participantes."
       ],
       "answer": 2,
-      "explanation": "El art. 31 del Estatuto Marco: las convocatorias y sus bases vinculan a la Administración, a los tribunales y a quienes participan en las pruebas."
+      "explanation": "El art. 31 del Estatuto Marco: las convocatorias y sus bases vinculan a la Administración, a los tribunales y a quienes participan en las pruebas.",
+      "refs": [{ "law": "ley-55-2003", "art": "31" }]
     },
     {
       "id": 66,
@@ -930,7 +996,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "El art. 31 del Estatuto Marco: la regla general es el concurso-oposición, pero se puede usar solo el concurso cuando las tareas específicas o la cualificación requerida lo aconsejen."
+      "explanation": "El art. 31 del Estatuto Marco: la regla general es el concurso-oposición, pero se puede usar solo el concurso cuando las tareas específicas o la cualificación requerida lo aconsejen.",
+      "refs": [{ "law": "ley-55-2003", "art": "31" }]
     },
     {
       "id": 67,
@@ -943,7 +1010,8 @@
         "Es un concepto retributivo integrado en las retribuciones básicas del personal estatutario."
       ],
       "answer": 0,
-      "explanation": "El art. 40 del Estatuto Marco define la carrera profesional como el derecho a progresar de forma INDIVIDUALIZADA por conocimientos, experiencia y cumplimiento de los objetivos de la organización en la que se trabaja."
+      "explanation": "El art. 40 del Estatuto Marco define la carrera profesional como el derecho a progresar de forma INDIVIDUALIZADA por conocimientos, experiencia y cumplimiento de los objetivos de la organización en la que se trabaja.",
+      "refs": [{ "law": "ley-55-2003", "art": "40" }]
     },
     {
       "id": 68,
@@ -956,7 +1024,8 @@
         "Los trienios."
       ],
       "answer": 1,
-      "explanation": "El complemento de destino es una retribución COMPLEMENTARIA (art. 43). Las básicas son el sueldo, los trienios y las pagas extraordinarias."
+      "explanation": "El complemento de destino es una retribución COMPLEMENTARIA (art. 43). Las básicas son el sueldo, los trienios y las pagas extraordinarias.",
+      "refs": [{ "law": "ley-55-2003", "art": "43" }]
     },
     {
       "id": 69,
@@ -969,7 +1038,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Las retribuciones complementarias del art. 43 del Estatuto Marco son el complemento de destino, el específico, el de productividad, el de atención continuada y el de carrera. Todas son correctas."
+      "explanation": "Las retribuciones complementarias del art. 43 del Estatuto Marco son el complemento de destino, el específico, el de productividad, el de atención continuada y el de carrera. Todas son correctas.",
+      "refs": [{ "law": "ley-55-2003", "art": "43" }]
     },
     {
       "id": 70,
@@ -982,7 +1052,8 @@
         "El grado alcanzado en la carrera profesional cuando tal sistema de desarrollo profesional se haya implantado en la correspondiente categoría"
       ],
       "answer": 0,
-      "explanation": "El art. 43.2.b) del Estatuto Marco: el complemento específico retribuye las condiciones particulares de algunos puestos (especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad). La B es el de destino, la C el de atención continuada y la D el de carrera."
+      "explanation": "El art. 43.2.b) del Estatuto Marco: el complemento específico retribuye las condiciones particulares de algunos puestos (especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad). La B es el de destino, la C el de atención continuada y la D el de carrera.",
+      "refs": [{ "law": "ley-55-2003", "art": "43", "apt": "2.b)" }]
     },
     {
       "id": 71,
@@ -995,7 +1066,8 @@
         "Regular los requisitos de validez y eficacia de los actos administrativos, el procedimiento administrativo común a todas las Administraciones Públicas, incluyendo el sancionador y excluyendo el de reclamación de responsabilidad de las Administraciones Públicas."
       ],
       "answer": 2,
-      "explanation": "El art. 1 de la Ley 39/2015 regula la validez y eficacia de los actos y el procedimiento común, INCLUYENDO el sancionador y el de responsabilidad patrimonial. La Ley 39/2015 integró ambos procedimientos, que antes estaban en normas aparte."
+      "explanation": "El art. 1 de la Ley 39/2015 regula la validez y eficacia de los actos y el procedimiento común, INCLUYENDO el sancionador y el de responsabilidad patrimonial. La Ley 39/2015 integró ambos procedimientos, que antes estaban en normas aparte.",
+      "refs": [{ "law": "ley-39-2015", "art": "1" }]
     },
     {
       "id": 72,
@@ -1008,7 +1080,8 @@
         "Las Administraciones de las Comunidades Autónomas."
       ],
       "answer": 0,
-      "explanation": "El art. 2.4 de la Ley 39/2015: las Corporaciones de Derecho Público (colegios profesionales, cámaras) se rigen por su normativa específica y la Ley 39/2015 se les aplica supletoriamente. A las demás opciones se les aplica directamente."
+      "explanation": "El art. 2.4 de la Ley 39/2015: las Corporaciones de Derecho Público (colegios profesionales, cámaras) se rigen por su normativa específica y la Ley 39/2015 se les aplica supletoriamente. A las demás opciones se les aplica directamente.",
+      "refs": [{ "law": "ley-39-2015", "art": "2", "apt": "4" }]
     },
     {
       "id": 73,
@@ -1021,7 +1094,8 @@
         "Interesado."
       ],
       "answer": 3,
-      "explanation": "El art. 4 de la Ley 39/2015 considera INTERESADOS a quienes promueven el procedimiento como titulares de derechos o intereses legítimos."
+      "explanation": "El art. 4 de la Ley 39/2015 considera INTERESADOS a quienes promueven el procedimiento como titulares de derechos o intereses legítimos.",
+      "refs": [{ "law": "ley-39-2015", "art": "4" }]
     },
     {
       "id": 74,
@@ -1034,7 +1108,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 13 de la Ley 39/2015 recoge esos tres derechos: trato con respeto y deferencia, asistencia en el uso de medios electrónicos y comunicación a través del Punto de Acceso General electrónico. Todas son correctas."
+      "explanation": "El art. 13 de la Ley 39/2015 recoge esos tres derechos: trato con respeto y deferencia, asistencia en el uso de medios electrónicos y comunicación a través del Punto de Acceso General electrónico. Todas son correctas.",
+      "refs": [{ "law": "ley-39-2015", "art": "13" }]
     },
     {
       "id": 75,
@@ -1047,7 +1122,8 @@
         "Deberá mantenerse por un plazo mínimo de 6 meses."
       ],
       "answer": 1,
-      "explanation": "El art. 14.1 de la Ley 39/2015: las personas físicas pueden elegir en todo momento cómo comunicarse con la Administración, y ese medio puede modificarse en cualquier momento."
+      "explanation": "El art. 14.1 de la Ley 39/2015: las personas físicas pueden elegir en todo momento cómo comunicarse con la Administración, y ese medio puede modificarse en cualquier momento.",
+      "refs": [{ "law": "ley-39-2015", "art": "14", "apt": "1" }]
     },
     {
       "id": 76,
@@ -1060,7 +1136,8 @@
         "16."
       ],
       "answer": 1,
-      "explanation": "El art. 15 de la Ley 39/2015 regula la lengua de los procedimientos. El 14 trata del derecho y obligación de relacionarse electrónicamente, el 16 de los registros y el 11 del uso de la identificación y firma."
+      "explanation": "El art. 15 de la Ley 39/2015 regula la lengua de los procedimientos. El 14 trata del derecho y obligación de relacionarse electrónicamente, el 16 de los registros y el 11 del uso de la identificación y firma.",
+      "refs": [{ "law": "ley-39-2015", "art": "15" }]
     },
     {
       "id": 77,
@@ -1073,7 +1150,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 16.4 de la Ley 39/2015 permite presentar documentos en el registro electrónico del organismo al que se dirigen (y en los de cualquier otro), en Correos, en las representaciones diplomáticas y consulares, en las oficinas de asistencia en materia de registros y en cualquier otro lugar que establezcan las leyes. Todas son correctas."
+      "explanation": "El art. 16.4 de la Ley 39/2015 permite presentar documentos en el registro electrónico del organismo al que se dirigen (y en los de cualquier otro), en Correos, en las representaciones diplomáticas y consulares, en las oficinas de asistencia en materia de registros y en cualquier otro lugar que establezcan las leyes. Todas son correctas.",
+      "refs": [{ "law": "ley-39-2015", "art": "16", "apt": "4" }]
     },
     {
       "id": 78,
@@ -1086,7 +1164,8 @@
         "6 meses."
       ],
       "answer": 0,
-      "explanation": "El art. 21.2 de la Ley 39/2015: el plazo máximo es el que fije la norma del procedimiento, sin superar 6 meses salvo que una ley o el Derecho de la UE digan otra cosa. Los 3 meses (art. 21.3) solo se aplican si la norma no fija plazo."
+      "explanation": "El art. 21.2 de la Ley 39/2015: el plazo máximo es el que fije la norma del procedimiento, sin superar 6 meses salvo que una ley o el Derecho de la UE digan otra cosa. Los 3 meses (art. 21.3) solo se aplican si la norma no fija plazo.",
+      "refs": [{ "law": "ley-39-2015", "art": "21", "apt": "2" }, { "law": "ley-39-2015", "art": "21", "apt": "3" }]
     },
     {
       "id": 79,
@@ -1099,7 +1178,8 @@
         "No cabrá recurso alguno."
       ],
       "answer": 3,
-      "explanation": "El art. 23.3 de la Ley 39/2015: contra el acuerdo que resuelve sobre la ampliación de plazos no cabe recurso alguno, sin perjuicio del que proceda contra la resolución que ponga fin al procedimiento."
+      "explanation": "El art. 23.3 de la Ley 39/2015: contra el acuerdo que resuelve sobre la ampliación de plazos no cabe recurso alguno, sin perjuicio del que proceda contra la resolución que ponga fin al procedimiento.",
+      "refs": [{ "law": "ley-39-2015", "art": "23", "apt": "3" }]
     },
     {
       "id": 80,
@@ -1112,7 +1192,8 @@
         "Se publiquen con carácter meramente informativo."
       ],
       "answer": 3,
-      "explanation": "El art. 26.3 de la Ley 39/2015: no necesitan firma electrónica los documentos publicados con carácter meramente informativo ni los que no forman parte de un expediente. Las demás opciones son requisitos de validez de los documentos electrónicos."
+      "explanation": "El art. 26.3 de la Ley 39/2015: no necesitan firma electrónica los documentos publicados con carácter meramente informativo ni los que no forman parte de un expediente. Las demás opciones son requisitos de validez de los documentos electrónicos.",
+      "refs": [{ "law": "ley-39-2015", "art": "26", "apt": "3" }]
     },
     {
       "id": 81,
@@ -1125,7 +1206,8 @@
         "Autenticación."
       ],
       "answer": 2,
-      "explanation": "El art. 27.3 de la Ley 39/2015 define la DIGITALIZACIÓN: convertir un documento en papel en un fichero electrónico con su imagen codificada, fiel e íntegra."
+      "explanation": "El art. 27.3 de la Ley 39/2015 define la DIGITALIZACIÓN: convertir un documento en papel en un fichero electrónico con su imagen codificada, fiel e íntegra.",
+      "refs": [{ "law": "ley-39-2015", "art": "27", "apt": "3" }]
     },
     {
       "id": 82,
@@ -1138,7 +1220,8 @@
         "Un mes."
       ],
       "answer": 0,
-      "explanation": "El art. 40.2 de la Ley 39/2015: la notificación se cursa en el plazo de DIEZ días desde que se dicta el acto."
+      "explanation": "El art. 40.2 de la Ley 39/2015: la notificación se cursa en el plazo de DIEZ días desde que se dicta el acto.",
+      "refs": [{ "law": "ley-39-2015", "art": "40", "apt": "2" }]
     },
     {
       "id": 83,
@@ -1151,7 +1234,8 @@
         "Preferentemente por medios no electrónicos y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía."
       ],
       "answer": 0,
-      "explanation": "El art. 41.1 de la Ley 39/2015: las notificaciones se practican preferentemente por medios electrónicos y, en todo caso, cuando el interesado esté obligado a recibirlas así."
+      "explanation": "El art. 41.1 de la Ley 39/2015: las notificaciones se practican preferentemente por medios electrónicos y, en todo caso, cuando el interesado esté obligado a recibirlas así.",
+      "refs": [{ "law": "ley-39-2015", "art": "41", "apt": "1" }]
     },
     {
       "id": 84,
@@ -1164,7 +1248,8 @@
         "Los procedimientos deben iniciarse a través de representante en todo caso."
       ],
       "answer": 1,
-      "explanation": "El art. 54 de la Ley 39/2015: los procedimientos pueden iniciarse de oficio o a solicitud del interesado."
+      "explanation": "El art. 54 de la Ley 39/2015: los procedimientos pueden iniciarse de oficio o a solicitud del interesado.",
+      "refs": [{ "law": "ley-39-2015", "art": "54" }]
     },
     {
       "id": 85,
@@ -1177,7 +1262,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 55 de la Ley 39/2015: el periodo de información o actuaciones previas sirve para conocer las circunstancias del caso y decidir si conviene iniciar el procedimiento. Asegurar la eficacia de la resolución es la finalidad de las medidas provisionales."
+      "explanation": "El art. 55 de la Ley 39/2015: el periodo de información o actuaciones previas sirve para conocer las circunstancias del caso y decidir si conviene iniciar el procedimiento. Asegurar la eficacia de la resolución es la finalidad de las medidas provisionales.",
+      "refs": [{ "law": "ley-39-2015", "art": "55" }]
     },
     {
       "id": 86,
@@ -1190,7 +1276,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "Tal como lo recoge este repertorio, la correcta es «menor onerosidad». El art. 56 exige que las medidas provisionales respeten los principios de proporcionalidad, efectividad y menor onerosidad."
+      "explanation": "Tal como lo recoge este repertorio, la correcta es «menor onerosidad». El art. 56 exige que las medidas provisionales respeten los principios de proporcionalidad, efectividad y menor onerosidad.",
+      "refs": [{ "law": "ley-39-2015", "art": "56" }]
     },
     {
       "id": 87,
@@ -1203,7 +1290,8 @@
         "Impliquen la consignación o constitución de depósito de las cantidades que se reclamen."
       ],
       "answer": 1,
-      "explanation": "El art. 56.4 de la Ley 39/2015 prohíbe las medidas que causen perjuicio de difícil o imposible reparación o que impliquen violación de derechos amparados por las leyes. Fianzas y depósitos sí aparecen como medidas posibles (art. 56.3)."
+      "explanation": "El art. 56.4 de la Ley 39/2015 prohíbe las medidas que causen perjuicio de difícil o imposible reparación o que impliquen violación de derechos amparados por las leyes. Fianzas y depósitos sí aparecen como medidas posibles (art. 56.3).",
+      "refs": [{ "law": "ley-39-2015", "art": "56", "apt": "4" }, { "law": "ley-39-2015", "art": "56", "apt": "3" }]
     },
     {
       "id": 88,
@@ -1216,7 +1304,8 @@
         "Contra el acuerdo de acumulación no procederá recurso alguno."
       ],
       "answer": 3,
-      "explanation": "El art. 57 de la Ley 39/2015: contra el acuerdo de acumulación no procede recurso alguno. La acumulación exige identidad sustancial o íntima conexión entre los procedimientos, no basta con que coincidan los interesados."
+      "explanation": "El art. 57 de la Ley 39/2015: contra el acuerdo de acumulación no procede recurso alguno. La acumulación exige identidad sustancial o íntima conexión entre los procedimientos, no basta con que coincidan los interesados.",
+      "refs": [{ "law": "ley-39-2015", "art": "57" }]
     },
     {
       "id": 89,
@@ -1229,7 +1318,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 57 de la Ley 39/2015: puede acordar la acumulación el órgano que inicie o tramite un procedimiento, de oficio o a instancia de parte."
+      "explanation": "El art. 57 de la Ley 39/2015: puede acordar la acumulación el órgano que inicie o tramite un procedimiento, de oficio o a instancia de parte.",
+      "refs": [{ "law": "ley-39-2015", "art": "57" }]
     },
     {
       "id": 90,
@@ -1242,7 +1332,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 60 de la Ley 39/2015: la orden superior la emite un órgano administrativo SUPERIOR JERÁRQUICO del competente para iniciar el procedimiento."
+      "explanation": "El art. 60 de la Ley 39/2015: la orden superior la emite un órgano administrativo SUPERIOR JERÁRQUICO del competente para iniciar el procedimiento.",
+      "refs": [{ "law": "ley-39-2015", "art": "60" }]
     },
     {
       "id": 91,
@@ -1255,7 +1346,8 @@
         "Propia iniciativa."
       ],
       "answer": 0,
-      "explanation": "El art. 61 de la Ley 39/2015 define así la «petición razonada de otros órganos»: la propuesta de un órgano sin competencia para iniciar el procedimiento que conoce los hechos de forma ocasional o por sus funciones de inspección o investigación."
+      "explanation": "El art. 61 de la Ley 39/2015 define así la «petición razonada de otros órganos»: la propuesta de un órgano sin competencia para iniciar el procedimiento que conoce los hechos de forma ocasional o por sus funciones de inspección o investigación.",
+      "refs": [{ "law": "ley-39-2015", "art": "61" }]
     },
     {
       "id": 92,
@@ -1268,7 +1360,8 @@
         "La presentación de una denuncia confiere, siempre y en todo caso, la condición de interesado en el procedimiento."
       ],
       "answer": 0,
-      "explanation": "La A es la definición literal de denuncia del art. 62.1 de la Ley 39/2015. Las demás son falsas: las denuncias DEBEN expresar la identidad de quien las presenta, si invocan perjuicio al patrimonio público la no iniciación SÍ se motiva y notifica, y denunciar no da por sí solo la condición de interesado."
+      "explanation": "La A es la definición literal de denuncia del art. 62.1 de la Ley 39/2015. Las demás son falsas: las denuncias DEBEN expresar la identidad de quien las presenta, si invocan perjuicio al patrimonio público la no iniciación SÍ se motiva y notifica, y denunciar no da por sí solo la condición de interesado.",
+      "refs": [{ "law": "ley-39-2015", "art": "62", "apt": "1" }]
     },
     {
       "id": 93,
@@ -1281,7 +1374,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 1,
-      "explanation": "El art. 62.2 de la Ley 39/2015: las denuncias sobre infracciones recogen la fecha de comisión y, CUANDO SEA POSIBLE, la identificación de los presuntos responsables."
+      "explanation": "El art. 62.2 de la Ley 39/2015: las denuncias sobre infracciones recogen la fecha de comisión y, CUANDO SEA POSIBLE, la identificación de los presuntos responsables.",
+      "refs": [{ "law": "ley-39-2015", "art": "62", "apt": "2" }]
     },
     {
       "id": 94,
@@ -1294,7 +1388,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 62.5 de la Ley 39/2015: presentar una denuncia no confiere, por sí sola, la condición de interesado en el procedimiento."
+      "explanation": "El art. 62.5 de la Ley 39/2015: presentar una denuncia no confiere, por sí sola, la condición de interesado en el procedimiento.",
+      "refs": [{ "law": "ley-39-2015", "art": "62", "apt": "5" }]
     },
     {
       "id": 95,
@@ -1307,7 +1402,8 @@
         "7 días para que aporten cuantas alegaciones, documentos o información estimen conveniente a su derecho y propongan cuantas pruebas sean pertinentes para el reconocimiento del mismo."
       ],
       "answer": 1,
-      "explanation": "El art. 65.1 de la Ley 39/2015: en la responsabilidad patrimonial iniciada de oficio, se da a los presuntos lesionados 10 días para alegaciones, documentos y pruebas."
+      "explanation": "El art. 65.1 de la Ley 39/2015: en la responsabilidad patrimonial iniciada de oficio, se da a los presuntos lesionados 10 días para alegaciones, documentos y pruebas.",
+      "refs": [{ "law": "ley-39-2015", "art": "65", "apt": "1" }]
     },
     {
       "id": 96,
@@ -1320,7 +1416,8 @@
         "A los tres años de producido el hecho o el acto que motive la indemnización o se manifieste su efecto lesivo."
       ],
       "answer": 2,
-      "explanation": "El art. 67.1 de la Ley 39/2015: el derecho a reclamar responsabilidad patrimonial prescribe al AÑO de producirse el hecho o de manifestarse su efecto lesivo."
+      "explanation": "El art. 67.1 de la Ley 39/2015: el derecho a reclamar responsabilidad patrimonial prescribe al AÑO de producirse el hecho o de manifestarse su efecto lesivo.",
+      "refs": [{ "law": "ley-39-2015", "art": "67", "apt": "1" }]
     },
     {
       "id": 97,
@@ -1333,7 +1430,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 68.2 de la Ley 39/2015: el plazo de subsanación (10 días) puede ampliarse hasta cinco días, salvo en los procedimientos selectivos o de concurrencia competitiva."
+      "explanation": "El art. 68.2 de la Ley 39/2015: el plazo de subsanación (10 días) puede ampliarse hasta cinco días, salvo en los procedimientos selectivos o de concurrencia competitiva.",
+      "refs": [{ "law": "ley-39-2015", "art": "68", "apt": "2" }]
     },
     {
       "id": 98,
@@ -1346,7 +1444,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 48 de la Ley 39/2015: son anulables los actos que incurren en cualquier infracción del ordenamiento jurídico, incluida la desviación de poder, y el defecto de forma cuando falten requisitos indispensables o haya indefensión. Todas son correctas."
+      "explanation": "El art. 48 de la Ley 39/2015: son anulables los actos que incurren en cualquier infracción del ordenamiento jurídico, incluida la desviación de poder, y el defecto de forma cuando falten requisitos indispensables o haya indefensión. Todas son correctas.",
+      "refs": [{ "law": "ley-39-2015", "art": "48" }]
     },
     {
       "id": 99,
@@ -1359,7 +1458,8 @@
         "Cuando tengan un contenido imposible."
       ],
       "answer": 1,
-      "explanation": "El art. 48.3 de la Ley 39/2015: actuar fuera de plazo solo hace anulable el acto cuando así lo imponga la naturaleza del término o plazo. A y D son causas de NULIDAD (art. 47)."
+      "explanation": "El art. 48.3 de la Ley 39/2015: actuar fuera de plazo solo hace anulable el acto cuando así lo imponga la naturaleza del término o plazo. A y D son causas de NULIDAD (art. 47).",
+      "refs": [{ "law": "ley-39-2015", "art": "48", "apt": "3" }, { "law": "ley-39-2015", "art": "47" }]
     },
     {
       "id": 100,
@@ -1372,7 +1472,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 50 de la Ley 39/2015 llama a esto CONVERSIÓN de actos viciados: el acto nulo o anulable que contiene los elementos de otro distinto produce los efectos de este. La convalidación (art. 52) consiste en subsanar los vicios de un acto anulable."
+      "explanation": "El art. 50 de la Ley 39/2015 llama a esto CONVERSIÓN de actos viciados: el acto nulo o anulable que contiene los elementos de otro distinto produce los efectos de este. La convalidación (art. 52) consiste en subsanar los vicios de un acto anulable.",
+      "refs": [{ "law": "ley-39-2015", "art": "50" }, { "law": "ley-39-2015", "art": "52" }]
     },
     {
       "id": 101,
@@ -1385,7 +1486,8 @@
         "Los actos que limiten derechos subjetivos o intereses ilegítimos."
       ],
       "answer": 2,
-      "explanation": "El art. 35.1.a) de la Ley 39/2015: se motivan los actos que limitan derechos SUBJETIVOS o intereses LEGÍTIMOS. Ojo con los cambios de «subjetivos» por «objetivos» y de «legítimos» por «ilegítimos»."
+      "explanation": "El art. 35.1.a) de la Ley 39/2015: se motivan los actos que limitan derechos SUBJETIVOS o intereses LEGÍTIMOS. Ojo con los cambios de «subjetivos» por «objetivos» y de «legítimos» por «ilegítimos».",
+      "refs": [{ "law": "ley-39-2015", "art": "35", "apt": "1.a)" }]
     },
     {
       "id": 102,
@@ -1398,7 +1500,8 @@
         "Todas las respuestas son incorrectas."
       ],
       "answer": 3,
-      "explanation": "Todas son incorrectas porque las tres SÍ deben motivarse según el art. 35: los que resuelven recursos, los que se separan del criterio anterior o del dictamen de órganos consultivos y los que rechazan pruebas."
+      "explanation": "Todas son incorrectas porque las tres SÍ deben motivarse según el art. 35: los que resuelven recursos, los que se separan del criterio anterior o del dictamen de órganos consultivos y los que rechazan pruebas.",
+      "refs": [{ "law": "ley-39-2015", "art": "35" }]
     },
     {
       "id": 103,
@@ -1411,7 +1514,8 @@
         "Las resoluciones administrativas de carácter general no podrán vulnerar lo establecido en una disposición de carácter general, aunque aquéllas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general."
       ],
       "answer": 0,
-      "explanation": "El art. 37 de la Ley 39/2015 (inderogabilidad singular): una resolución PARTICULAR no puede vulnerar una disposición GENERAL, aunque la dicte un órgano de igual o superior jerarquía que el autor de la disposición."
+      "explanation": "El art. 37 de la Ley 39/2015 (inderogabilidad singular): una resolución PARTICULAR no puede vulnerar una disposición GENERAL, aunque la dicte un órgano de igual o superior jerarquía que el autor de la disposición.",
+      "refs": [{ "law": "ley-39-2015", "art": "37" }]
     },
     {
       "id": 104,
@@ -1424,7 +1528,8 @@
         "Ninguna es correcta"
       ],
       "answer": 2,
-      "explanation": "El art. 25.1.b) de la Ley 39/2015: en los procedimientos sancionadores iniciados de oficio, si vence el plazo se produce la CADUCIDAD. En los que pueden reconocer derechos, el silencio es DESESTIMATORIO."
+      "explanation": "El art. 25.1.b) de la Ley 39/2015: en los procedimientos sancionadores iniciados de oficio, si vence el plazo se produce la CADUCIDAD. En los que pueden reconocer derechos, el silencio es DESESTIMATORIO.",
+      "refs": [{ "law": "ley-39-2015", "art": "25", "apt": "1.b)" }]
     },
     {
       "id": 105,
@@ -1437,7 +1542,8 @@
         "En ninguno de los casos propuestos."
       ],
       "answer": 2,
-      "explanation": "El art. 24.1 de la Ley 39/2015: el silencio es negativo, entre otros, en los procedimientos del derecho de petición (art. 29 CE), en los de responsabilidad patrimonial y en los que puedan dañar el medio ambiente."
+      "explanation": "El art. 24.1 de la Ley 39/2015: el silencio es negativo, entre otros, en los procedimientos del derecho de petición (art. 29 CE), en los de responsabilidad patrimonial y en los que puedan dañar el medio ambiente.",
+      "refs": [{ "law": "ley-39-2015", "art": "24", "apt": "1" }]
     },
     {
       "id": 106,
@@ -1450,7 +1556,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 24.3.a) de la Ley 39/2015: si hay silencio estimatorio, la resolución expresa posterior solo puede ser CONFIRMATORIA."
+      "explanation": "El art. 24.3.a) de la Ley 39/2015: si hay silencio estimatorio, la resolución expresa posterior solo puede ser CONFIRMATORIA.",
+      "refs": [{ "law": "ley-39-2015", "art": "24", "apt": "3.a)" }]
     },
     {
       "id": 107,
@@ -1463,7 +1570,8 @@
         "Son sólo los del artículo 48 de la Ley del Procedimiento Administrativo Común de las Administraciones Públicas y de otras Leyes formales."
       ],
       "answer": 2,
-      "explanation": "El art. 47.1.g) de la Ley 39/2015: además de los casos que enumera, también son nulos los que establezca expresamente una disposición con rango de ley. La regla general es la anulabilidad, no la nulidad."
+      "explanation": "El art. 47.1.g) de la Ley 39/2015: además de los casos que enumera, también son nulos los que establezca expresamente una disposición con rango de ley. La regla general es la anulabilidad, no la nulidad.",
+      "refs": [{ "law": "ley-39-2015", "art": "47", "apt": "1.g)" }]
     },
     {
       "id": 108,
@@ -1476,7 +1584,8 @@
         "Determinará la anulabilidad si produce indefensión de los interesados."
       ],
       "answer": 3,
-      "explanation": "El art. 48.2 de la Ley 39/2015: el defecto de forma solo determina la anulabilidad si el acto carece de requisitos formales indispensables o produce indefensión de los interesados."
+      "explanation": "El art. 48.2 de la Ley 39/2015: el defecto de forma solo determina la anulabilidad si el acto carece de requisitos formales indispensables o produce indefensión de los interesados.",
+      "refs": [{ "law": "ley-39-2015", "art": "48", "apt": "2" }]
     },
     {
       "id": 109,
@@ -1489,7 +1598,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 39.1 de la Ley 39/2015: los actos se presumen válidos y producen efectos desde la fecha en que se dictan, salvo que en ellos se disponga otra cosa."
+      "explanation": "El art. 39.1 de la Ley 39/2015: los actos se presumen válidos y producen efectos desde la fecha en que se dictan, salvo que en ellos se disponga otra cosa.",
+      "refs": [{ "law": "ley-39-2015", "art": "39", "apt": "1" }]
     },
     {
       "id": 110,
@@ -1502,7 +1612,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 52.3 de la Ley 39/2015: si el vicio es una incompetencia no determinante de nulidad, el acto puede convalidarlo el órgano competente cuando sea superior jerárquico del que lo dictó. Es decir, solo se convalida la incompetencia JERÁRQUICA."
+      "explanation": "El art. 52.3 de la Ley 39/2015: si el vicio es una incompetencia no determinante de nulidad, el acto puede convalidarlo el órgano competente cuando sea superior jerárquico del que lo dictó. Es decir, solo se convalida la incompetencia JERÁRQUICA.",
+      "refs": [{ "law": "ley-39-2015", "art": "52", "apt": "3" }]
     },
     {
       "id": 111,
@@ -1515,7 +1626,8 @@
         "La omisión de un informe facultativo."
       ],
       "answer": 2,
-      "explanation": "La incompetencia por razón de la materia (funcional) o del territorio es causa de nulidad (art. 47.1.b) y no se puede convalidar. La jerárquica y la falta de autorización sí se convalidan (art. 52)."
+      "explanation": "La incompetencia por razón de la materia (funcional) o del territorio es causa de nulidad (art. 47.1.b) y no se puede convalidar. La jerárquica y la falta de autorización sí se convalidan (art. 52).",
+      "refs": [{ "law": "ley-39-2015", "art": "47", "apt": "1.b)" }, { "law": "ley-39-2015", "art": "52" }]
     },
     {
       "id": 112,
@@ -1528,7 +1640,8 @@
         "Seis meses."
       ],
       "answer": 0,
-      "explanation": "El art. 122.1 de la Ley 39/2015: contra un acto expreso, el recurso de alzada se interpone en el plazo de UN MES."
+      "explanation": "El art. 122.1 de la Ley 39/2015: contra un acto expreso, el recurso de alzada se interpone en el plazo de UN MES.",
+      "refs": [{ "law": "ley-39-2015", "art": "122", "apt": "1" }]
     },
     {
       "id": 113,
@@ -1541,7 +1654,8 @@
         "Que aparezcan documentos de valor esencial para la resolución del asunto que, aunque sean posteriores, evidencien el error de la resolución recurrida."
       ],
       "answer": 2,
-      "explanation": "El art. 125.2 de la Ley 39/2015: el plazo de 4 años desde la notificación es para el error de hecho que resulte de los propios documentos del expediente. Para los demás supuestos el plazo es de 3 meses desde que se conocen los documentos o la sentencia es firme."
+      "explanation": "El art. 125.2 de la Ley 39/2015: el plazo de 4 años desde la notificación es para el error de hecho que resulte de los propios documentos del expediente. Para los demás supuestos el plazo es de 3 meses desde que se conocen los documentos o la sentencia es firme.",
+      "refs": [{ "law": "ley-39-2015", "art": "125", "apt": "2" }]
     },
     {
       "id": 114,
@@ -1554,7 +1668,8 @@
         "Podrá interponerse ante el órgano que dictó el acto que se impugna o ante el competente para resolverlo."
       ],
       "answer": 3,
-      "explanation": "El art. 121.2 de la Ley 39/2015: la alzada se interpone ante el órgano que dictó el acto o ante el competente para resolverla. Va contra actos que NO ponen fin a la vía administrativa, y contra las disposiciones generales no cabe recurso administrativo."
+      "explanation": "El art. 121.2 de la Ley 39/2015: la alzada se interpone ante el órgano que dictó el acto o ante el competente para resolverla. Va contra actos que NO ponen fin a la vía administrativa, y contra las disposiciones generales no cabe recurso administrativo.",
+      "refs": [{ "law": "ley-39-2015", "art": "121", "apt": "2" }]
     },
     {
       "id": 115,
@@ -1567,7 +1682,8 @@
         "Procederá el recurso extraordinario de revisión, siempre y cuando concurran las circunstancias previstas en el art. 109.1 de la Ley 39/2015, de 1 de octubre."
       ],
       "answer": 0,
-      "explanation": "El art. 124.3 de la Ley 39/2015: contra la resolución de un recurso de reposición no puede interponerse de nuevo dicho recurso. El extraordinario de revisión se rige por el art. 125, no por el 109.1."
+      "explanation": "El art. 124.3 de la Ley 39/2015: contra la resolución de un recurso de reposición no puede interponerse de nuevo dicho recurso. El extraordinario de revisión se rige por el art. 125, no por el 109.1.",
+      "refs": [{ "law": "ley-39-2015", "art": "124", "apt": "3" }, { "law": "ley-39-2015", "art": "125" }]
     },
     {
       "id": 116,
@@ -1580,7 +1696,8 @@
         "Alzada o extraordinario de revisión."
       ],
       "answer": 2,
-      "explanation": "El art. 123 de la Ley 39/2015: contra los actos que ponen fin a la vía administrativa cabe el recurso POTESTATIVO de reposición (o ir directamente a la vía contencioso-administrativa)."
+      "explanation": "El art. 123 de la Ley 39/2015: contra los actos que ponen fin a la vía administrativa cabe el recurso POTESTATIVO de reposición (o ir directamente a la vía contencioso-administrativa).",
+      "refs": [{ "law": "ley-39-2015", "art": "123" }]
     },
     {
       "id": 117,
@@ -1593,7 +1710,8 @@
         "La Presidencia del Gobierno."
       ],
       "answer": 0,
-      "explanation": "El art. 121.1 de la Ley 39/2015: el recurso de alzada se interpone ante el órgano superior jerárquico del que dictó el acto, y es ese superior quien lo resuelve."
+      "explanation": "El art. 121.1 de la Ley 39/2015: el recurso de alzada se interpone ante el órgano superior jerárquico del que dictó el acto, y es ese superior quien lo resuelve.",
+      "refs": [{ "law": "ley-39-2015", "art": "121", "apt": "1" }]
     },
     {
       "id": 118,
@@ -1606,7 +1724,8 @@
         "En el plazo de un año a partir del día siguiente a aquél en que, de acuerdo con su normativa específica, se produzca el acto presunto."
       ],
       "answer": 2,
-      "explanation": "Tras la sentencia del Tribunal Constitucional, contra un acto presunto (silencio) el recurso de reposición puede interponerse EN CUALQUIER MOMENTO a partir del día siguiente a que se produzca el acto presunto (art. 124.1)."
+      "explanation": "Tras la sentencia del Tribunal Constitucional, contra un acto presunto (silencio) el recurso de reposición puede interponerse EN CUALQUIER MOMENTO a partir del día siguiente a que se produzca el acto presunto (art. 124.1).",
+      "refs": [{ "law": "ley-39-2015", "art": "124", "apt": "1" }]
     },
     {
       "id": 119,
@@ -1619,7 +1738,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 3,
-      "explanation": "Ninguna es correcta, porque las tres son recursos de la Ley 39/2015: alzada (arts. 121-122), potestativo de reposición (arts. 123-124) y extraordinario de revisión (arts. 125-126)."
+      "explanation": "Ninguna es correcta, porque las tres son recursos de la Ley 39/2015: alzada (arts. 121-122), potestativo de reposición (arts. 123-124) y extraordinario de revisión (arts. 125-126).",
+      "refs": [{ "law": "ley-39-2015", "art": "121" }, { "law": "ley-39-2015", "art": "122" }, { "law": "ley-39-2015", "art": "123" }, { "law": "ley-39-2015", "art": "124" }, { "law": "ley-39-2015", "art": "125" }, { "law": "ley-39-2015", "art": "126" }]
     },
     {
       "id": 120,
@@ -1632,7 +1752,8 @@
         "127.1."
       ],
       "answer": 1,
-      "explanation": "El art. 125.1 de la Ley 39/2015 recoge las circunstancias que permiten el recurso extraordinario de revisión contra actos firmes en vía administrativa."
+      "explanation": "El art. 125.1 de la Ley 39/2015 recoge las circunstancias que permiten el recurso extraordinario de revisión contra actos firmes en vía administrativa.",
+      "refs": [{ "law": "ley-39-2015", "art": "125", "apt": "1" }]
     },
     {
       "id": 121,
@@ -1645,7 +1766,8 @@
         "Contra las resoluciones y los actos de trámite, si estos últimos deciden directa o indirectamente el fondo del asunto, determinan la imposibilidad de continuar el procedimiento, producen indefensión o perjuicio irreparable a derechos e intereses legítimos."
       ],
       "answer": 3,
-      "explanation": "El art. 112.1 de la Ley 39/2015 permite recurrir las resoluciones y los actos de trámite que deciden directa o indirectamente el fondo del asunto, impiden continuar el procedimiento o producen indefensión o perjuicio irreparable. La D es la única que recoge las tres condiciones."
+      "explanation": "El art. 112.1 de la Ley 39/2015 permite recurrir las resoluciones y los actos de trámite que deciden directa o indirectamente el fondo del asunto, impiden continuar el procedimiento o producen indefensión o perjuicio irreparable. La D es la única que recoge las tres condiciones.",
+      "refs": [{ "law": "ley-39-2015", "art": "47" }, { "law": "ley-39-2015", "art": "48" }, { "law": "ley-39-2015", "art": "112", "apt": "1" }]
     },
     {
       "id": 122,
@@ -1658,7 +1780,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 112.2 de la Ley 39/2015: las leyes pueden sustituir la alzada por otros procedimientos de impugnación, reclamación, conciliación, mediación y arbitraje. Todas son correctas."
+      "explanation": "El art. 112.2 de la Ley 39/2015: las leyes pueden sustituir la alzada por otros procedimientos de impugnación, reclamación, conciliación, mediación y arbitraje. Todas son correctas.",
+      "refs": [{ "law": "ley-39-2015", "art": "112", "apt": "2" }]
     },
     {
       "id": 123,
@@ -1671,7 +1794,8 @@
         "Los acuerdos, pactos, convenios o contratos que tengan la consideración de finalizadores del procedimiento."
       ],
       "answer": 2,
-      "explanation": "La incorrecta es la C: el art. 114.1 habla de los procedimientos del art. 112.2 (los sustitutivos del recurso), no del 112.3. Las demás sí ponen fin a la vía administrativa."
+      "explanation": "La incorrecta es la C: el art. 114.1 habla de los procedimientos del art. 112.2 (los sustitutivos del recurso), no del 112.3. Las demás sí ponen fin a la vía administrativa.",
+      "refs": [{ "law": "ley-39-2015", "art": "114", "apt": "1" }, { "law": "ley-39-2015", "art": "112", "apt": "2" }]
     },
     {
       "id": 124,
@@ -1684,7 +1808,8 @@
         "En los Organismos públicos y entidades de derecho público vinculados o dependientes de la Administración General del Estado, los emanados de los máximos órganos de dirección unipersonales o colegiados, de acuerdo con lo que establezcan sus estatutos, salvo que por ley se establezca otra cosa."
       ],
       "answer": 1,
-      "explanation": "La incorrecta es la B porque cambia «Ministros» por «Consejeros». El art. 114.2 de la Ley 39/2015 habla de los actos de los MINISTROS y los Secretarios de Estado."
+      "explanation": "La incorrecta es la B porque cambia «Ministros» por «Consejeros». El art. 114.2 de la Ley 39/2015 habla de los actos de los MINISTROS y los Secretarios de Estado.",
+      "refs": [{ "law": "ley-39-2015", "art": "114", "apt": "1" }, { "law": "ley-39-2015", "art": "114", "apt": "2" }]
     },
     {
       "id": 125,
@@ -1697,7 +1822,8 @@
         "Carecer el recurso manifiestamente de fundamento."
       ],
       "answer": 1,
-      "explanation": "El art. 116 de la Ley 39/2015 recoge como causa de inadmisión tratarse de un acto NO susceptible de recurso. Las demás opciones sí son causas de inadmisión."
+      "explanation": "El art. 116 de la Ley 39/2015 recoge como causa de inadmisión tratarse de un acto NO susceptible de recurso. Las demás opciones sí son causas de inadmisión.",
+      "refs": [{ "law": "ley-39-2015", "art": "116" }]
     },
     {
       "id": 126,
@@ -1710,7 +1836,8 @@
         "El Decreto 46/2007, de 13 de Marzo."
       ],
       "answer": 1,
-      "explanation": "La tarjeta sanitaria canaria y el documento sanitario de inclusión temporal se regulan en el DECRETO 56/2007, de 13 de marzo (es un decreto autonómico, no una ley ni un real decreto)."
+      "explanation": "La tarjeta sanitaria canaria y el documento sanitario de inclusión temporal se regulan en el DECRETO 56/2007, de 13 de marzo (es un decreto autonómico, no una ley ni un real decreto).",
+      "refs": [{ "law": "d-56-2007" }]
     },
     {
       "id": 127,
@@ -1723,7 +1850,8 @@
         "Civil y transferible."
       ],
       "answer": 0,
-      "explanation": "Tal como lo recoge este repertorio, el Decreto 56/2007 describe la tarjeta sanitaria individual como un instrumento «contrastado» para el acceso a las prestaciones."
+      "explanation": "Tal como lo recoge este repertorio, el Decreto 56/2007 describe la tarjeta sanitaria individual como un instrumento «contrastado» para el acceso a las prestaciones.",
+      "refs": [{ "law": "d-56-2007" }]
     },
     {
       "id": 128,
@@ -1736,7 +1864,8 @@
         "Ninguna de las respuestas es correcta."
       ],
       "answer": 1,
-      "explanation": "El Decreto 56/2007: el documento de inclusión temporal es para personas de cualquier nacionalidad que estén en Canarias, no tengan derecho a la tarjeta canaria ni a la europea y cuya asistencia sea calificada de URGENTE por un facultativo, hasta el alta médica. La B es la que incluye todos los requisitos."
+      "explanation": "El Decreto 56/2007: el documento de inclusión temporal es para personas de cualquier nacionalidad que estén en Canarias, no tengan derecho a la tarjeta canaria ni a la europea y cuya asistencia sea calificada de URGENTE por un facultativo, hasta el alta médica. La B es la que incluye todos los requisitos.",
+      "refs": [{ "law": "d-56-2007", "art": "9" }]
     },
     {
       "id": 129,
@@ -1749,7 +1878,8 @@
         "Tarjeta sanitaria canaria o tarjeta sanitaria propia del servicio autonómico del que procedan para los ciudadanos desplazados."
       ],
       "answer": 2,
-      "explanation": "El Decreto 56/2007 admite cuatro documentos: la tarjeta sanitaria canaria, el documento de inclusión temporal, la tarjeta del servicio de salud de origen (para los desplazados) y la tarjeta sanitaria europea. La C es la única completa."
+      "explanation": "El Decreto 56/2007 admite cuatro documentos: la tarjeta sanitaria canaria, el documento de inclusión temporal, la tarjeta del servicio de salud de origen (para los desplazados) y la tarjeta sanitaria europea. La C es la única completa.",
+      "refs": [{ "law": "d-56-2007", "art": "15" }]
     },
     {
       "id": 130,
@@ -1762,7 +1892,8 @@
         "Los órganos competentes en materia de sanidad en cada uno de los cabildos."
       ],
       "answer": 0,
-      "explanation": "Según el Decreto 56/2007, la tarjeta sanitaria canaria la expide el SERVICIO CANARIO DE LA SALUD."
+      "explanation": "Según el Decreto 56/2007, la tarjeta sanitaria canaria la expide el SERVICIO CANARIO DE LA SALUD.",
+      "refs": [{ "law": "d-56-2007" }]
     },
     {
       "id": 131,
@@ -1775,7 +1906,8 @@
         "Esta tarjeta le permite el acceso a los servicios de todo el Sistema Nacional de Salud y a los de la Unión Europea."
       ],
       "answer": 1,
-      "explanation": "El Decreto 56/2007 dice que la tarjeta lleva la leyenda: «Esta tarjeta le permite el acceso a los servicios de todo el Sistema Nacional de Salud»."
+      "explanation": "El Decreto 56/2007 dice que la tarjeta lleva la leyenda: «Esta tarjeta le permite el acceso a los servicios de todo el Sistema Nacional de Salud».",
+      "refs": [{ "law": "d-56-2007", "art": "4" }]
     },
     {
       "id": 132,
@@ -1788,7 +1920,8 @@
         "Un documento público, nominativo y oficial."
       ],
       "answer": 1,
-      "explanation": "El Decreto 56/2007 define la tarjeta sanitaria canaria como un documento administrativo, nominativo e intransferible."
+      "explanation": "El Decreto 56/2007 define la tarjeta sanitaria canaria como un documento administrativo, nominativo e intransferible.",
+      "refs": [{ "law": "d-56-2007" }]
     },
     {
       "id": 133,
@@ -1801,7 +1934,8 @@
         "5 meses."
       ],
       "answer": 1,
-      "explanation": "El Decreto 56/2007: el plazo máximo para resolver, notificar y expedir la tarjeta es de 6 meses."
+      "explanation": "El Decreto 56/2007: el plazo máximo para resolver, notificar y expedir la tarjeta es de 6 meses.",
+      "refs": [{ "law": "d-56-2007", "art": "11" }]
     },
     {
       "id": 134,
@@ -1814,7 +1948,8 @@
         "Sólo de forma telemática."
       ],
       "answer": 2,
-      "explanation": "El Decreto 56/2007: la solicitud se presenta en cualquiera de los centros asistenciales o administrativos del SCS, o en los lugares que prevé la ley de procedimiento administrativo común."
+      "explanation": "El Decreto 56/2007: la solicitud se presenta en cualquiera de los centros asistenciales o administrativos del SCS, o en los lugares que prevé la ley de procedimiento administrativo común.",
+      "refs": [{ "law": "d-56-2007", "art": "10" }]
     },
     {
       "id": 135,
@@ -1827,7 +1962,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "El Decreto 56/2007: los residentes empadronados en Canarias con derecho a asistencia pública tienen el derecho y el DEBER de obtener la tarjeta sanitaria canaria."
+      "explanation": "El Decreto 56/2007: los residentes empadronados en Canarias con derecho a asistencia pública tienen el derecho y el DEBER de obtener la tarjeta sanitaria canaria.",
+      "refs": [{ "law": "d-56-2007", "art": "6" }]
     },
     {
       "id": 136,
@@ -1840,7 +1976,8 @@
         "Del Sistema Nacional de Salud."
       ],
       "answer": 0,
-      "explanation": "El Decreto 56/2007: los periodos de vigencia se regulan mediante orden de la Consejería competente en materia de sanidad."
+      "explanation": "El Decreto 56/2007: los periodos de vigencia se regulan mediante orden de la Consejería competente en materia de sanidad.",
+      "refs": [{ "law": "d-56-2007" }]
     },
     {
       "id": 137,
@@ -1853,7 +1990,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El Real Decreto 183/2004: todas las tarjetas sanitarias llevan unos datos básicos comunes y se vinculan a un código de identificación personal ÚNICO para cada ciudadano en el SNS."
+      "explanation": "El Real Decreto 183/2004: todas las tarjetas sanitarias llevan unos datos básicos comunes y se vinculan a un código de identificación personal ÚNICO para cada ciudadano en el SNS.",
+      "refs": [{ "law": "rd-183-2004", "art": "3" }]
     },
     {
       "id": 138,
@@ -1866,7 +2004,8 @@
         "Todas son incorrectas."
       ],
       "answer": 2,
-      "explanation": "El Real Decreto 208/1996 regula estos servicios en la Administración General del Estado y el Decreto 44/2007 en la Comunidad Autónoma de Canarias. Por eso la respuesta es «en ambas normativas»."
+      "explanation": "El Real Decreto 208/1996 regula estos servicios en la Administración General del Estado y el Decreto 44/2007 en la Comunidad Autónoma de Canarias. Por eso la respuesta es «en ambas normativas».",
+      "refs": [{ "law": "rd-208-1996" }, { "law": "d-44-2007" }]
     },
     {
       "id": 139,
@@ -1879,7 +2018,8 @@
         "Ninguna de las respuestas es correcta."
       ],
       "answer": 3,
-      "explanation": "Ninguna es correcta porque todas cambian el texto del art. 7. La red está formada por las oficinas centrales y periféricas (no «locales» ni «regionales») de información y atención al ciudadano de la Administración General del Estado."
+      "explanation": "Ninguna es correcta porque todas cambian el texto del art. 7. La red está formada por las oficinas centrales y periféricas (no «locales» ni «regionales») de información y atención al ciudadano de la Administración General del Estado.",
+      "refs": [{ "law": "rd-208-1996", "art": "7" }]
     },
     {
       "id": 140,
@@ -1892,7 +2032,8 @@
         "Es la referida a los requisitos jurídicos o técnicos que las disposiciones impongan a los proyectos, actuaciones o solicitudes que los ciudadanos se propongan realizar."
       ],
       "answer": 0,
-      "explanation": "El art. 3 del Real Decreto 208/1996: la información general se facilita obligatoriamente, sin exigir ninguna acreditación de legitimación. La D describe una parte del contenido de la información general, pero no esta característica."
+      "explanation": "El art. 3 del Real Decreto 208/1996: la información general se facilita obligatoriamente, sin exigir ninguna acreditación de legitimación. La D describe una parte del contenido de la información general, pero no esta característica.",
+      "refs": [{ "law": "rd-208-1996", "art": "3" }]
     },
     {
       "id": 141,
@@ -1905,7 +2046,8 @@
         "No tienen que estar radicadas en ningún emplazamiento concreto."
       ],
       "answer": 2,
-      "explanation": "El art. 8 del Real Decreto 208/1996: las oficinas centrales están en la sede de cada Departamento MINISTERIAL, salvo que circunstancias singulares aconsejen otro lugar."
+      "explanation": "El art. 8 del Real Decreto 208/1996: las oficinas centrales están en la sede de cada Departamento MINISTERIAL, salvo que circunstancias singulares aconsejen otro lugar.",
+      "refs": [{ "law": "rd-208-1996", "art": "8" }]
     },
     {
       "id": 142,
@@ -1918,7 +2060,8 @@
         "Ninguna de las respuestas coincide con dicha finalidad."
       ],
       "answer": 1,
-      "explanation": "La B reproduce la finalidad que recoge el Decreto 44/2007: recabar y proporcionar información sobre los servicios de la Administración canaria y sus entes, orientar y facilitar el acceso, y mejorar la relación con los ciudadanos."
+      "explanation": "La B reproduce la finalidad que recoge el Decreto 44/2007: recabar y proporcionar información sobre los servicios de la Administración canaria y sus entes, orientar y facilitar el acceso, y mejorar la relación con los ciudadanos.",
+      "refs": [{ "law": "d-44-2007", "art": "6" }]
     },
     {
       "id": 143,
@@ -1931,7 +2074,8 @@
         "Las Delegaciones Insulares del Gobierno."
       ],
       "answer": 3,
-      "explanation": "Tal como lo recoge este repertorio, el art. 9 del Real Decreto 208/1996 dice que estas oficinas centrales dependen de las Delegaciones (y Subdelegaciones) del Gobierno, incluidas las Delegaciones Insulares."
+      "explanation": "Tal como lo recoge este repertorio, el art. 9 del Real Decreto 208/1996 dice que estas oficinas centrales dependen de las Delegaciones (y Subdelegaciones) del Gobierno, incluidas las Delegaciones Insulares.",
+      "refs": [{ "law": "rd-208-1996", "art": "9" }]
     },
     {
       "id": 144,
@@ -1944,7 +2088,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 2,
-      "explanation": "El art. 2.a) del Real Decreto Legislativo 1/2013 habla de deficiencias previsiblemente PERMANENTES. Las demás opciones dicen «temporales» o «coyunturales»."
+      "explanation": "El art. 2.a) del Real Decreto Legislativo 1/2013 habla de deficiencias previsiblemente PERMANENTES. Las demás opciones dicen «temporales» o «coyunturales».",
+      "refs": [{ "law": "rdleg-1-2013", "art": "2", "apt": "a)" }]
     },
     {
       "id": 145,
@@ -1957,7 +2102,8 @@
         "De carácter individual y sectorial."
       ],
       "answer": 1,
-      "explanation": "El Real Decreto 208/1996 clasifica estas oficinas de los órganos territoriales en dos tipos: de carácter CENTRAL y SECTORIAL."
+      "explanation": "El Real Decreto 208/1996 clasifica estas oficinas de los órganos territoriales en dos tipos: de carácter CENTRAL y SECTORIAL.",
+      "refs": [{ "law": "rd-208-1996", "art": "9" }]
     },
     {
       "id": 146,
@@ -1970,7 +2116,8 @@
         "Artículo 5."
       ],
       "answer": 1,
-      "explanation": "El art. 3 del Real Decreto 208/1996 regula la información PARTICULAR (el art. 2 trata de la información general)."
+      "explanation": "El art. 3 del Real Decreto 208/1996 regula la información PARTICULAR (el art. 2 trata de la información general).",
+      "refs": [{ "law": "rd-208-1996", "art": "3" }, { "law": "rd-208-1996", "art": "2" }]
     },
     {
       "id": 147,
@@ -1983,7 +2130,8 @@
         "General e individual."
       ],
       "answer": 0,
-      "explanation": "El Real Decreto 208/1996 divide la información administrativa en GENERAL y PARTICULAR."
+      "explanation": "El Real Decreto 208/1996 divide la información administrativa en GENERAL y PARTICULAR.",
+      "refs": [{ "law": "rd-208-1996" }]
     },
     {
       "id": 148,
@@ -1996,7 +2144,8 @@
         "Todas las respuestas anteriores son correctas."
       ],
       "answer": 3,
-      "explanation": "Las tres son funciones del Centro de Información Administrativa: mantener las bases de datos, cooperar con otras unidades de información y organizar cursos con el INAP. Todas son correctas."
+      "explanation": "Las tres son funciones del Centro de Información Administrativa: mantener las bases de datos, cooperar con otras unidades de información y organizar cursos con el INAP. Todas son correctas.",
+      "refs": [{ "law": "rd-208-1996", "art": "6" }]
     },
     {
       "id": 149,
@@ -2009,7 +2158,8 @@
         "Es un fin adecuado a través del cual los ciudadanos pueden acceder al conocimiento de sus deberes y obligaciones y a la utilización de los bienes y servicios públicos"
       ],
       "answer": 1,
-      "explanation": "El art. 1 del Real Decreto 208/1996 define la información administrativa como un CAUCE (no un fin) para conocer derechos y obligaciones y usar los bienes y servicios públicos. Ojo con el cambio de «derechos» por «deberes»."
+      "explanation": "El art. 1 del Real Decreto 208/1996 define la información administrativa como un CAUCE (no un fin) para conocer derechos y obligaciones y usar los bienes y servicios públicos. Ojo con el cambio de «derechos» por «deberes».",
+      "refs": [{ "law": "rd-208-1996", "art": "1" }]
     },
     {
       "id": 150,
@@ -2022,7 +2172,8 @@
         "No, también sus familiares y sus representantes legales."
       ],
       "answer": 2,
-      "explanation": "El art. 3 del Real Decreto 208/1996: la información particular solo pueden recibirla los interesados en el procedimiento o sus representantes legales, no los familiares."
+      "explanation": "El art. 3 del Real Decreto 208/1996: la información particular solo pueden recibirla los interesados en el procedimiento o sus representantes legales, no los familiares.",
+      "refs": [{ "law": "rd-208-1996", "art": "3" }]
     },
     {
       "id": 151,
@@ -2035,7 +2186,8 @@
         "Todas están incluidas en el contenido mínimo."
       ],
       "answer": 3,
-      "explanation": "Todas están incluidas: el art. 15.2 de la Ley 41/2002 recoge en el contenido mínimo de la historia clínica el informe de urgencias, la hoja de interconsulta y el informe clínico de alta, entre otros."
+      "explanation": "Todas están incluidas: el art. 15.2 de la Ley 41/2002 recoge en el contenido mínimo de la historia clínica el informe de urgencias, la hoja de interconsulta y el informe clínico de alta, entre otros.",
+      "refs": [{ "law": "ley-41-2002", "art": "15", "apt": "2" }]
     },
     {
       "id": 152,
@@ -2048,7 +2200,8 @@
         "Hoja de reclamaciones."
       ],
       "answer": 3,
-      "explanation": "La hoja de reclamaciones no forma parte de la historia clínica. La anamnesis y exploración física, la aplicación terapéutica de enfermería y el informe de anestesia sí están en el art. 15.2."
+      "explanation": "La hoja de reclamaciones no forma parte de la historia clínica. La anamnesis y exploración física, la aplicación terapéutica de enfermería y el informe de anestesia sí están en el art. 15.2.",
+      "refs": [{ "law": "ley-41-2002", "art": "15", "apt": "2" }]
     },
     {
       "id": 153,
@@ -2061,7 +2214,8 @@
         "Todas son ciertas."
       ],
       "answer": 0,
-      "explanation": "Tal como lo recoge este repertorio, la correcta es la A: el art. 16.1 de la Ley 41/2002 define la historia clínica como un instrumento destinado fundamentalmente a garantizar una asistencia adecuada al paciente."
+      "explanation": "Tal como lo recoge este repertorio, la correcta es la A: el art. 16.1 de la Ley 41/2002 define la historia clínica como un instrumento destinado fundamentalmente a garantizar una asistencia adecuada al paciente.",
+      "refs": [{ "law": "ley-41-2002", "art": "16", "apt": "1" }]
     },
     {
       "id": 154,
@@ -2074,7 +2228,8 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 1,
-      "explanation": "El art. 16.6 de la Ley 41/2002: el personal que accede a la historia clínica en el ejercicio de sus funciones queda sujeto al deber de SECRETO."
+      "explanation": "El art. 16.6 de la Ley 41/2002: el personal que accede a la historia clínica en el ejercicio de sus funciones queda sujeto al deber de SECRETO.",
+      "refs": [{ "law": "ley-41-2002", "art": "16", "apt": "6" }]
     },
     {
       "id": 155,
@@ -2087,7 +2242,8 @@
         "Los informes de exploraciones complementarias."
       ],
       "answer": 2,
-      "explanation": "El art. 16.1 de la Ley 41/2002 define la HISTORIA CLÍNICA como el instrumento destinado fundamentalmente a garantizar una asistencia adecuada al paciente. Los demás documentos forman parte de ella."
+      "explanation": "El art. 16.1 de la Ley 41/2002 define la HISTORIA CLÍNICA como el instrumento destinado fundamentalmente a garantizar una asistencia adecuada al paciente. Los demás documentos forman parte de ella.",
+      "refs": [{ "law": "ley-41-2002", "art": "16", "apt": "1" }]
     },
     {
       "id": 156,
@@ -2100,7 +2256,8 @@
         "Aunque no necesariamente en el soporte original."
       ],
       "answer": 3,
-      "explanation": "El art. 17.1 de la Ley 41/2002: la documentación se conserva aunque NO necesariamente en el soporte original, durante al menos CINCO años desde el alta de cada proceso asistencial."
+      "explanation": "El art. 17.1 de la Ley 41/2002: la documentación se conserva aunque NO necesariamente en el soporte original, durante al menos CINCO años desde el alta de cada proceso asistencial.",
+      "refs": [{ "law": "ley-41-2002", "art": "17", "apt": "1" }]
     },
     {
       "id": 157,
@@ -2113,7 +2270,8 @@
         "Todo el personal del centro sanitario."
       ],
       "answer": 1,
-      "explanation": "El art. 17.1 de la Ley 41/2002: la obligación de conservar la documentación clínica corresponde a los CENTROS SANITARIOS."
+      "explanation": "El art. 17.1 de la Ley 41/2002: la obligación de conservar la documentación clínica corresponde a los CENTROS SANITARIOS.",
+      "refs": [{ "law": "ley-41-2002", "art": "17", "apt": "1" }]
     },
     {
       "id": 158,
@@ -2126,7 +2284,8 @@
         "10 años."
       ],
       "answer": 2,
-      "explanation": "El art. 17.1 de la Ley 41/2002: la documentación clínica se conserva como mínimo CINCO años desde la fecha del alta de cada proceso asistencial."
+      "explanation": "El art. 17.1 de la Ley 41/2002: la documentación clínica se conserva como mínimo CINCO años desde la fecha del alta de cada proceso asistencial.",
+      "refs": [{ "law": "ley-41-2002", "art": "17", "apt": "1" }]
     },
     {
       "id": 159,
@@ -2139,7 +2298,8 @@
         "El derecho de acceso del paciente a la historia clínica puede ejercerse también por representación debidamente acreditada."
       ],
       "answer": 0,
-      "explanation": "La incorrecta es la A, porque el acceso del paciente NO es al contenido íntegro sin límites. El art. 18 lo limita para proteger a terceros que aportaron datos en interés terapéutico y las anotaciones subjetivas de los profesionales."
+      "explanation": "La incorrecta es la A, porque el acceso del paciente NO es al contenido íntegro sin límites. El art. 18 lo limita para proteger a terceros que aportaron datos en interés terapéutico y las anotaciones subjetivas de los profesionales.",
+      "refs": [{ "law": "ley-41-2002", "art": "18" }]
     },
     {
       "id": 160,
@@ -2152,7 +2312,13 @@
         "Orden Departamental que deberá ser publicada en el Boletín Oficial de Canarias."
       ],
       "answer": 3,
-      "explanation": "Según el Decreto 105/2000, los registros de la Administración autonómica canaria se crean, modifican o suprimen por ORDEN DEPARTAMENTAL publicada en el BOC."
+      "explanation": "Según el Decreto 105/2000, los registros de la Administración autonómica canaria se crean, modifican o suprimen por ORDEN DEPARTAMENTAL publicada en el BOC.",
+      "refs": [{ "law": "d-105-2000", "art": "5" }],
+      "update": {
+        "status": "vigente",
+        "note": "Se mantiene con el Decreto 194/2025 (art. 8.3): las oficinas de asistencia en materia de registros se crean, modifican o suprimen por Orden de la Consejería competente, publicada en el BOC. Solo cambia el nombre: ya no se habla de «registros», sino de «oficinas de asistencia en materia de registros».",
+        "refs": [{ "law": "d-194-2025", "art": "8", "apt": "3" }]
+      }
     },
     {
       "id": 161,
@@ -2165,7 +2331,13 @@
         "Todo órgano administrativo tendrá asignado un registro general. No obstante, un mismo registro podrá servir a varios órganos administrativos, siempre que así se prevea en la orden de creación."
       ],
       "answer": 1,
-      "explanation": "La incorrecta es la B: el Decreto 105/2000 no exige el sello o validación en TODAS las páginas. El resto de opciones reproducen el decreto."
+      "explanation": "La incorrecta es la B: el Decreto 105/2000 no exige el sello o validación en TODAS las páginas. El resto de opciones reproducen el decreto.",
+      "refs": [{ "law": "d-105-2000", "art": "3" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 194/2025: ya no regula el sello en la primera página ni los registros auxiliares, que su disposición adicional segunda extingue e integra en las oficinas de asistencia en materia de registros. La respuesta es la correcta según el Decreto 105/2000.",
+        "refs": [{ "law": "d-194-2025", "art": "13" }]
+      }
     },
     {
       "id": 162,
@@ -2178,7 +2350,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 49.3 de la Ley 16/1985 incluye en el Patrimonio Documental los documentos de más de 40 años de entidades y asociaciones de carácter político, sindical o religioso, entre otras. Todas son correctas."
+      "explanation": "El art. 49.3 de la Ley 16/1985 incluye en el Patrimonio Documental los documentos de más de 40 años de entidades y asociaciones de carácter político, sindical o religioso, entre otras. Todas son correctas.",
+      "refs": [{ "law": "ley-16-1985", "art": "49", "apt": "3" }]
     },
     {
       "id": 163,
@@ -2191,7 +2364,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Los arts. 20 y 22 de la Ley 41/2002 recogen el derecho a recibir el informe de alta al terminar el proceso asistencial, su regulación por las Administraciones sanitarias autonómicas y el derecho a obtener certificados del estado de salud. Todas son correctas."
+      "explanation": "Los arts. 20 y 22 de la Ley 41/2002 recogen el derecho a recibir el informe de alta al terminar el proceso asistencial, su regulación por las Administraciones sanitarias autonómicas y el derecho a obtener certificados del estado de salud. Todas son correctas.",
+      "refs": [{ "law": "ley-41-2002", "art": "20" }, { "law": "ley-41-2002", "art": "22" }]
     },
     {
       "id": 164,
@@ -2204,7 +2378,13 @@
         "Ninguna respuesta es correcta."
       ],
       "answer": 3,
-      "explanation": "Ninguna es correcta: el Decreto 94/1999 EXCLUYE del ámbito de la ODDUS las quejas sobre servicios administrativos no sanitarios, las reclamaciones patrimoniales y las previas a la vía judicial y recursos, que tienen su propio procedimiento."
+      "explanation": "Ninguna es correcta: el Decreto 94/1999 EXCLUYE del ámbito de la ODDUS las quejas sobre servicios administrativos no sanitarios, las reclamaciones patrimoniales y las previas a la vía judicial y recursos, que tienen su propio procedimiento.",
+      "refs": [{ "law": "d-94-1999" }],
+      "update": {
+        "status": "vigente",
+        "note": "Se mantiene con el Decreto 8/2025 (art. 2.3): siguen fuera de la Oficina las quejas sobre servicios administrativos no sanitarios y las reclamaciones patrimoniales, y el art. 3 aclara que las reclamaciones no son recursos administrativos. La norma nueva es más amplia: también excluye las reclamaciones económicas, las de Seguridad Social y las de prevención de riesgos laborales.",
+        "refs": [{ "law": "d-8-2025", "art": "2", "apt": "3" }, { "law": "d-8-2025", "art": "3" }]
+      }
     },
     {
       "id": 165,
@@ -2217,7 +2397,8 @@
         "Aprobar los folletos, dípticos y hojas informativas se habilitarán en mostradores y lugares que puedan ser fácilmente accesibles a los usuarios para su consulta."
       ],
       "answer": 0,
-      "explanation": "La Orden de 28 de febrero de 2005 aprueba la Carta de los Derechos y de los Deberes de los Pacientes y Usuarios Sanitarios del Sistema Canario de la Salud. La ODDUS se creó por el Decreto 94/1999."
+      "explanation": "La Orden de 28 de febrero de 2005 aprueba la Carta de los Derechos y de los Deberes de los Pacientes y Usuarios Sanitarios del Sistema Canario de la Salud. La ODDUS se creó por el Decreto 94/1999.",
+      "refs": [{ "law": "orden-28-2-2005" }, { "law": "d-94-1999" }]
     },
     {
       "id": 166,
@@ -2230,7 +2411,13 @@
         "Buena fe y confianza legítima."
       ],
       "answer": 0,
-      "explanation": "La autoevaluación no está entre los principios del Decreto 94/1999. Sí lo están el respeto a la autonomía profesional, la transparencia y participación, y la buena fe y confianza legítima."
+      "explanation": "La autoevaluación no está entre los principios del Decreto 94/1999. Sí lo están el respeto a la autonomía profesional, la transparencia y participación, y la buena fe y confianza legítima.",
+      "refs": [{ "law": "d-94-1999", "art": "3" }],
+      "update": {
+        "status": "cambia",
+        "note": "Se mantiene la respuesta, pero cambia la redacción con el Decreto 8/2025 (art. 4): remite a los principios del art. 3 de la Ley 40/2015 (transparencia, participación, buena fe, confianza legítima…) y añade una lista propia, que incluye el respeto a la autonomía profesional. La «autoevaluación» sigue sin aparecer.",
+        "refs": [{ "law": "d-8-2025", "art": "4" }]
+      }
     },
     {
       "id": 167,
@@ -2243,7 +2430,8 @@
         "12 años."
       ],
       "answer": 1,
-      "explanation": "La Carta de Derechos y Deberes canaria reconoce la libre elección de pediatra hasta los 14 años."
+      "explanation": "La Carta de Derechos y Deberes canaria reconoce la libre elección de pediatra hasta los 14 años.",
+      "refs": [{ "law": "orden-28-2-2005", "art": "anexo", "apt": "13" }]
     },
     {
       "id": 168,
@@ -2256,7 +2444,13 @@
         "Reclamaciones patrimoniales por el anormal funcionamiento de los servicios sanitarios, cuando existen daños y perjuicios."
       ],
       "answer": 3,
-      "explanation": "Las reclamaciones patrimoniales no son un área funcional de la ODDUS, porque tienen su propio procedimiento de responsabilidad patrimonial. Las áreas son reclamaciones, solicitudes, iniciativas y sugerencias, e información."
+      "explanation": "Las reclamaciones patrimoniales no son un área funcional de la ODDUS, porque tienen su propio procedimiento de responsabilidad patrimonial. Las áreas son reclamaciones, solicitudes, iniciativas y sugerencias, e información.",
+      "refs": [{ "law": "d-94-1999", "art": "4" }],
+      "update": {
+        "status": "cambia",
+        "note": "Se mantiene la respuesta, pero cambia la redacción con el Decreto 8/2025 (art. 5): ahora hay tres tipos, «reclamaciones», «solicitudes de información» y «sugerencias»; las «iniciativas» desaparecen como tipo propio. Las reclamaciones patrimoniales siguen fuera (art. 2.3).",
+        "refs": [{ "law": "d-8-2025", "art": "5" }, { "law": "d-8-2025", "art": "2", "apt": "3" }]
+      }
     },
     {
       "id": 169,
@@ -2269,7 +2463,13 @@
         "Apoyar y asesorar a los órganos y unidades competentes en sus relaciones con todas aquellas entidades públicas y privadas, para la investigación y contestación de las reclamaciones presentadas por los usuarios sanitarios."
       ],
       "answer": 0,
-      "explanation": "La incorrecta es la A: la ODDUS tramita las reclamaciones de los usuarios SANITARIOS, no de los «no sanitarios»."
+      "explanation": "La incorrecta es la A: la ODDUS tramita las reclamaciones de los usuarios SANITARIOS, no de los «no sanitarios».",
+      "refs": [{ "law": "d-94-1999", "art": "5" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 8/2025: la Oficina ya no tiene funciones repartidas por áreas (reclamaciones, solicitudes, iniciativas, información), sino una lista única en el art. 6.3. La respuesta es la correcta según el Decreto 94/1999.",
+        "refs": [{ "law": "d-8-2025", "art": "6", "apt": "3" }]
+      }
     },
     {
       "id": 170,
@@ -2282,7 +2482,13 @@
         "Cualesquiera otras que el Director del Servicio Canario de la Salud le encomiende dentro de este área."
       ],
       "answer": 3,
-      "explanation": "La incorrecta es la D: las otras funciones se las encomienda el titular de la CONSEJERÍA competente en sanidad, no el Director del SCS."
+      "explanation": "La incorrecta es la D: las otras funciones se las encomienda el titular de la CONSEJERÍA competente en sanidad, no el Director del SCS.",
+      "refs": [{ "law": "d-94-1999", "art": "5" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 8/2025: la Oficina ya no tiene funciones por áreas ni encargos del Director del SCS o del Consejero; sus funciones están en una lista única en el art. 6.3. La respuesta es la correcta según el Decreto 94/1999.",
+        "refs": [{ "law": "d-8-2025", "art": "6", "apt": "3" }]
+      }
     },
     {
       "id": 171,
@@ -2295,7 +2501,13 @@
         "Atender, valorar y tramitar las iniciativas y sugerencias presentadas por los usuarios sanitarios para un mejor funcionamiento de los servicios y eficaz cumplimiento de sus derechos, recabando para ello de cualquier entidad, organismo, centro o servicio público o privado los informes y estudios de viabilidad, así como las propuestas o alternativas que dichas iniciativas y sugerencias pudieran dar lugar."
       ],
       "answer": 0,
-      "explanation": "La A no es una función del área de iniciativas y sugerencias: apoyar y asesorar en la contestación de RECLAMACIONES pertenece al área de reclamaciones."
+      "explanation": "La A no es una función del área de iniciativas y sugerencias: apoyar y asesorar en la contestación de RECLAMACIONES pertenece al área de reclamaciones.",
+      "refs": [{ "law": "d-94-1999", "art": "5" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 8/2025: la Oficina ya no tiene funciones por áreas; sus funciones están en una lista única en el art. 6.3. La respuesta es la correcta según el Decreto 94/1999.",
+        "refs": [{ "law": "d-8-2025", "art": "6", "apt": "3" }]
+      }
     },
     {
       "id": 172,
@@ -2308,7 +2520,13 @@
         "Elaborar la Memoria Anual de la Oficina."
       ],
       "answer": 1,
-      "explanation": "La incorrecta es la B porque añade «no sanitarios» y «o educación». La ODDUS difunde información sobre procesos sanitarios que considere de interés el titular del Departamento de SANIDAD."
+      "explanation": "La incorrecta es la B porque añade «no sanitarios» y «o educación». La ODDUS difunde información sobre procesos sanitarios que considere de interés el titular del Departamento de SANIDAD.",
+      "refs": [{ "law": "d-94-1999", "art": "5" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 8/2025: desaparece el área de información; las funciones de la Oficina están en una lista única en el art. 6.3 (sigue la memoria anual, letra e). La respuesta es la correcta según el Decreto 94/1999.",
+        "refs": [{ "law": "d-8-2025", "art": "6", "apt": "3" }]
+      }
     },
     {
       "id": 173,
@@ -2321,7 +2539,13 @@
         "Las que se refieran a las actuaciones realizadas en centros o servicios de carácter privado concertado"
       ],
       "answer": 3,
-      "explanation": "La D es la incorrecta porque habla de los centros privados CONCERTADOS. El art. 8 del Decreto 94/1999 atribuye al titular del órgano las que se refieren a los centros privados NO concertados."
+      "explanation": "La D es la incorrecta porque habla de los centros privados CONCERTADOS. El art. 8 del Decreto 94/1999 atribuye al titular del órgano las que se refieren a los centros privados NO concertados.",
+      "refs": [{ "law": "d-94-1999", "art": "8" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 8/2025 (art. 10): ahora contesta la Secretaría General Técnica, a propuesta de la Oficina, las reclamaciones que afectan a varios centros o a más de un Área de Salud, las que por su importancia requieren criterios homogéneos y las disconformidades. La «especial labor investigadora» (B) ya no figura, así que habría dos opciones incorrectas. La respuesta es la correcta según el Decreto 94/1999.",
+        "refs": [{ "law": "d-8-2025", "art": "10" }]
+      }
     },
     {
       "id": 174,
@@ -2334,7 +2558,13 @@
         "Las Unidades Insulares de la Oficina que se creen y se integren en la estructura orgánica de las Direcciones de las Áreas de Salud, así como las unidades de éstas destinadas al cumplimiento de las obligaciones contenidas en este Decreto en su área material de actividad."
       ],
       "answer": 1,
-      "explanation": "La incorrecta es la B: dependen funcionalmente de la ODDUS los servicios de atención al usuario de la Red Hospitalaria de Utilización PÚBLICA, no de la «privada»."
+      "explanation": "La incorrecta es la B: dependen funcionalmente de la ODDUS los servicios de atención al usuario de la Red Hospitalaria de Utilización PÚBLICA, no de la «privada».",
+      "refs": [{ "law": "d-94-1999", "art": "10" }],
+      "update": {
+        "status": "cambia",
+        "note": "Se mantiene la respuesta, pero cambia la redacción con el Decreto 8/2025 (art. 8.1): dependen de la Oficina los servicios de atención de las Gerencias de Atención Primaria, las Gerencias de Servicios Sanitarios y las Direcciones Gerencias de los Hospitales del SCS, y las Unidades Insulares. Ya no se habla de «Red Hospitalaria de Utilización Pública», pero los centros privados siguen fuera.",
+        "refs": [{ "law": "d-8-2025", "art": "8", "apt": "1" }]
+      }
     },
     {
       "id": 175,
@@ -2347,7 +2577,13 @@
         "Los Servicios de Atención al Usuario o Unidades equivalentes a los mismos existentes en los establecimientos no integrados o adscritos en la Red Hospitalaria de Utilización Privada."
       ],
       "answer": 0,
-      "explanation": "El art. 10 del Decreto 94/1999: dependen funcionalmente de la ODDUS los Servicios de Atención al Usuario de los establecimientos integrados o adscritos en la Red Hospitalaria de Utilización Pública."
+      "explanation": "El art. 10 del Decreto 94/1999: dependen funcionalmente de la ODDUS los Servicios de Atención al Usuario de los establecimientos integrados o adscritos en la Red Hospitalaria de Utilización Pública.",
+      "refs": [{ "law": "d-94-1999", "art": "10" }],
+      "update": {
+        "status": "cambia",
+        "note": "Se mantiene la respuesta, pero cambia la redacción con el Decreto 8/2025 (art. 8.1): ahora son los servicios de atención de las Direcciones Gerencias de los Hospitales del SCS (y de las Gerencias de Atención Primaria y de Servicios Sanitarios), no la «Red Hospitalaria de Utilización Pública».",
+        "refs": [{ "law": "d-8-2025", "art": "8", "apt": "1" }]
+      }
     },
     {
       "id": 176,
@@ -2360,7 +2596,13 @@
         "Las que por su importancia, gravedad o trascendencia acuerde el titular de la Consejería competente en materia de sanidad."
       ],
       "answer": 2,
-      "explanation": "La incorrecta es la C. Las reiteradas por falta de respuesta corresponden al titular del órgano solo cuando no se contestaron en el PRIMER nivel de actuación, no «en cualquier nivel»."
+      "explanation": "La incorrecta es la C. Las reiteradas por falta de respuesta corresponden al titular del órgano solo cuando no se contestaron en el PRIMER nivel de actuación, no «en cualquier nivel».",
+      "refs": [{ "law": "d-94-1999" }],
+      "update": {
+        "status": "obsoleta",
+        "note": "Obsoleta con el Decreto 8/2025 (art. 10): las reclamaciones de centros privados las contesta el propio centro (10.2), las disconformidades las contesta la Secretaría General Técnica (10.3) y las reclamaciones reiteradas sobre lo ya respondido se inadmiten (art. 13.2.b). La respuesta es la correcta según el Decreto 94/1999.",
+        "refs": [{ "law": "d-8-2025", "art": "10" }, { "law": "d-8-2025", "art": "13", "apt": "2.b)" }]
+      }
     },
     {
       "id": 177,
@@ -2373,7 +2615,8 @@
         "Garantizar los derechos digitales de la ciudadanía conforme al mandato establecido en el artículo 38.4 de la Constitución Española."
       ],
       "answer": 0,
-      "explanation": "El art. 1 de la LO 3/2018: garantiza los derechos digitales de la ciudadanía conforme al art. 18.4 de la Constitución (limitación del uso de la informática)."
+      "explanation": "El art. 1 de la LO 3/2018: garantiza los derechos digitales de la ciudadanía conforme al art. 18.4 de la Constitución (limitación del uso de la informática).",
+      "refs": [{ "law": "lo-3-2018", "art": "1" }, { "law": "ce", "art": "18", "apt": "4" }]
     },
     {
       "id": 178,
@@ -2386,7 +2629,8 @@
         "A cualquier tratamiento total o parcialmente automatizado de datos personales."
       ],
       "answer": 1,
-      "explanation": "El art. 2.2 de la LO 3/2018 excluye de su ámbito, entre otros, los tratamientos sometidos a la normativa sobre materias clasificadas. Los tratamientos automatizados son precisamente su objeto, no una excepción."
+      "explanation": "El art. 2.2 de la LO 3/2018 excluye de su ámbito, entre otros, los tratamientos sometidos a la normativa sobre materias clasificadas. Los tratamientos automatizados son precisamente su objeto, no una excepción.",
+      "refs": [{ "law": "lo-3-2018", "art": "2", "apt": "2" }]
     },
     {
       "id": 179,
@@ -2399,7 +2643,8 @@
         "Los datos serán exactos, aunque nunca será necesario actualizarlos."
       ],
       "answer": 1,
-      "explanation": "El art. 4.1 de la LO 3/2018: los datos serán exactos y, si fuere necesario, actualizados."
+      "explanation": "El art. 4.1 de la LO 3/2018: los datos serán exactos y, si fuere necesario, actualizados.",
+      "refs": [{ "law": "lo-3-2018", "art": "4", "apt": "1" }]
     },
     {
       "id": 180,
@@ -2412,7 +2657,8 @@
         "Solo la confidencialidad de los encargados del tratamiento de datos se mantendrán aún cuando finalizase la relación del obligado con el responsable o encargado del tratamiento."
       ],
       "answer": 1,
-      "explanation": "El art. 5.3 de la LO 3/2018: la confidencialidad y el secreto profesional se mantienen aunque haya terminado la relación del obligado con el responsable o encargado del tratamiento."
+      "explanation": "El art. 5.3 de la LO 3/2018: la confidencialidad y el secreto profesional se mantienen aunque haya terminado la relación del obligado con el responsable o encargado del tratamiento.",
+      "refs": [{ "law": "lo-3-2018", "art": "5", "apt": "3" }]
     },
     {
       "id": 181,
@@ -2425,7 +2671,8 @@
         "Toda manifestación de voluntad libre y genérica por la que éste acepta el tratamiento de datos personales que le conciernen."
       ],
       "answer": 0,
-      "explanation": "El art. 6.1 de la LO 3/2018 define el consentimiento como toda manifestación de voluntad LIBRE, ESPECÍFICA, INFORMADA e INEQUÍVOCA. Faltan adjetivos en el resto de opciones."
+      "explanation": "El art. 6.1 de la LO 3/2018 define el consentimiento como toda manifestación de voluntad LIBRE, ESPECÍFICA, INFORMADA e INEQUÍVOCA. Faltan adjetivos en el resto de opciones.",
+      "refs": [{ "law": "lo-3-2018", "art": "6", "apt": "1" }]
     },
     {
       "id": 182,
@@ -2438,7 +2685,8 @@
         "Siempre que sea mayor de 12 años cuando conste su consentimiento."
       ],
       "answer": 1,
-      "explanation": "El art. 7 de la LO 3/2018: los mayores de 14 años consienten por sí mismos, salvo excepciones legales. Para los menores de 14, el tratamiento solo es lícito con el consentimiento del titular de la patria potestad o tutela."
+      "explanation": "El art. 7 de la LO 3/2018: los mayores de 14 años consienten por sí mismos, salvo excepciones legales. Para los menores de 14, el tratamiento solo es lícito con el consentimiento del titular de la patria potestad o tutela.",
+      "refs": [{ "law": "lo-3-2018", "art": "7" }]
     },
     {
       "id": 183,
@@ -2451,7 +2699,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 8.2 de la LO 3/2018: el tratamiento por interés público solo se considera fundado cuando deriva de una competencia atribuida por una norma con RANGO DE LEY."
+      "explanation": "El art. 8.2 de la LO 3/2018: el tratamiento por interés público solo se considera fundado cuando deriva de una competencia atribuida por una norma con RANGO DE LEY.",
+      "refs": [{ "law": "lo-3-2018", "art": "8", "apt": "2" }]
     },
     {
       "id": 184,
@@ -2464,7 +2713,8 @@
         "El solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su afiliación sindical y orientación política."
       ],
       "answer": 2,
-      "explanation": "El art. 9.1 de la LO 3/2018: el SOLO consentimiento NO basta para tratar datos cuya finalidad principal sea identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico."
+      "explanation": "El art. 9.1 de la LO 3/2018: el SOLO consentimiento NO basta para tratar datos cuya finalidad principal sea identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.",
+      "refs": [{ "law": "lo-3-2018", "art": "9", "apt": "1" }]
     },
     {
       "id": 185,
@@ -2477,7 +2727,8 @@
         "Podrá amparar el tratamiento de datos en el ámbito de la salud cuando así lo exija la gestión de los sistemas y servicios de asistencia sanitaria y social, sólo privada, o la ejecución de un contrato de seguro del que el afectado sea parte."
       ],
       "answer": 0,
-      "explanation": "El art. 9.2 de la LO 3/2018: una ley puede amparar el tratamiento de datos de salud cuando lo exija la gestión de los sistemas sanitarios y sociales, públicos Y privados, o un contrato de seguro del que el afectado sea parte."
+      "explanation": "El art. 9.2 de la LO 3/2018: una ley puede amparar el tratamiento de datos de salud cuando lo exija la gestión de los sistemas sanitarios y sociales, públicos Y privados, o un contrato de seguro del que el afectado sea parte.",
+      "refs": [{ "law": "lo-3-2018", "art": "9", "apt": "2" }]
     },
     {
       "id": 186,
@@ -2490,7 +2741,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 10.1 de la LO 3/2018: ese tratamiento solo cabe si lo ampara una norma de Derecho de la Unión, la propia LO 3/2018 u otras normas de rango legal. Todas son correctas."
+      "explanation": "El art. 10.1 de la LO 3/2018: ese tratamiento solo cabe si lo ampara una norma de Derecho de la Unión, la propia LO 3/2018 u otras normas de rango legal. Todas son correctas.",
+      "refs": [{ "law": "lo-3-2018", "art": "10", "apt": "1" }]
     },
     {
       "id": 187,
@@ -2503,7 +2755,8 @@
         "Los derechos reconocidos en los artículos 15 a 22 del Reglamento (UE) 2016/679 podrán ejercerse directamente o por medio de representante legal o voluntario."
       ],
       "answer": 3,
-      "explanation": "El art. 12.1 de la LO 3/2018: los derechos de los arts. 15 a 22 del RGPD pueden ejercerse directamente o por medio de representante legal o voluntario."
+      "explanation": "El art. 12.1 de la LO 3/2018: los derechos de los arts. 15 a 22 del RGPD pueden ejercerse directamente o por medio de representante legal o voluntario.",
+      "refs": [{ "law": "lo-3-2018", "art": "12", "apt": "1" }]
     },
     {
       "id": 188,
@@ -2516,7 +2769,8 @@
         "Podrá tramitar, por cuenta del responsable, las solicitudes de ejercicio formuladas por los afectados de sus derechos si así se estableciere en el contrato o acto jurídico que les vincule."
       ],
       "answer": 3,
-      "explanation": "El art. 12.3 de la LO 3/2018: el encargado puede tramitar las solicitudes por cuenta del responsable SI así se establece en el contrato o acto jurídico que los vincula."
+      "explanation": "El art. 12.3 de la LO 3/2018: el encargado puede tramitar las solicitudes por cuenta del responsable SI así se establece en el contrato o acto jurídico que los vincula.",
+      "refs": [{ "law": "lo-3-2018", "art": "12", "apt": "3" }]
     },
     {
       "id": 189,
@@ -2529,7 +2783,8 @@
         "No se podrá considerar nunca repetitivo el ejercicio del derecho de acceso."
       ],
       "answer": 1,
-      "explanation": "El art. 13.3 de la LO 3/2018: puede considerarse repetitivo ejercer el derecho de acceso más de una vez en SEIS MESES, salvo causa legítima."
+      "explanation": "El art. 13.3 de la LO 3/2018: puede considerarse repetitivo ejercer el derecho de acceso más de una vez en SEIS MESES, salvo causa legítima.",
+      "refs": [{ "law": "lo-3-2018", "art": "13", "apt": "3" }]
     },
     {
       "id": 190,
@@ -2542,7 +2797,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "El art. 13.4 de la LO 3/2018: si el afectado elige otro medio que supone un coste desproporcionado, la solicitud se considera excesiva y el afectado asume el exceso de coste."
+      "explanation": "El art. 13.4 de la LO 3/2018: si el afectado elige otro medio que supone un coste desproporcionado, la solicitud se considera excesiva y el afectado asume el exceso de coste.",
+      "refs": [{ "law": "lo-3-2018", "art": "13", "apt": "4" }]
     },
     {
       "id": 191,
@@ -2555,7 +2811,8 @@
         "La afiliación no podrá practicarse a petición de las personas y entidades obligadas a dicho acto, a instancia de los interesados o de oficio por la Administración de la Seguridad Social."
       ],
       "answer": 1,
-      "explanation": "El art. 139 del TRLGSS: la afiliación se practica a petición de los obligados, a instancia de los interesados o de oficio por la Administración de la SEGURIDAD SOCIAL."
+      "explanation": "El art. 139 del TRLGSS: la afiliación se practica a petición de los obligados, a instancia de los interesados o de oficio por la Administración de la SEGURIDAD SOCIAL.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "139" }]
     },
     {
       "id": 192,
@@ -2568,7 +2825,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Según el TRLGSS, el empresario debe solicitar la afiliación. Si no lo hace, puede pedirla el trabajador directamente, y la Administración de la Seguridad Social puede hacerla de oficio. Todas son correctas."
+      "explanation": "Según el TRLGSS, el empresario debe solicitar la afiliación. Si no lo hace, puede pedirla el trabajador directamente, y la Administración de la Seguridad Social puede hacerla de oficio. Todas son correctas.",
+      "refs": [{ "law": "rdleg-8-2015" }]
     },
     {
       "id": 193,
@@ -2581,7 +2839,8 @@
         "Todas son correctas."
       ],
       "answer": 0,
-      "explanation": "La A es correcta: los empresarios son los obligados a ingresar la totalidad de las cuotas. La B falla porque las cuotas fuera de plazo se ingresan con el tipo vigente cuando DEBIERON pagarse."
+      "explanation": "La A es correcta: los empresarios son los obligados a ingresar la totalidad de las cuotas. La B falla porque las cuotas fuera de plazo se ingresan con el tipo vigente cuando DEBIERON pagarse.",
+      "refs": [{ "law": "rdleg-8-2015" }]
     },
     {
       "id": 194,
@@ -2594,7 +2853,8 @@
         "Los trabajadores por cuenta propia y los asimilados a los que se refiere el artículo 8.1.a) de esta ley, salvo que por razón de su actividad deban quedar comprendidos en el campo de aplicación de algún régimen especial de la Seguridad Social."
       ],
       "answer": 0,
-      "explanation": "El art. 136.1 del TRLGSS: están en el Régimen General los trabajadores por cuenta AJENA y asimilados del art. 7.1.a), salvo que deban estar en un régimen ESPECIAL."
+      "explanation": "El art. 136.1 del TRLGSS: están en el Régimen General los trabajadores por cuenta AJENA y asimilados del art. 7.1.a), salvo que deban estar en un régimen ESPECIAL.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "136", "apt": "1" }]
     },
     {
       "id": 195,
@@ -2607,7 +2867,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 137 del TRLGSS excluye del Régimen General los trabajos amistosos o de buena vecindad, los que dan lugar a un régimen especial y los de profesores universitarios y personal sanitario eméritos. Todas son correctas."
+      "explanation": "El art. 137 del TRLGSS excluye del Régimen General los trabajos amistosos o de buena vecindad, los que dan lugar a un régimen especial y los de profesores universitarios y personal sanitario eméritos. Todas son correctas.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "137" }]
     },
     {
       "id": 196,
@@ -2620,7 +2881,8 @@
         "Ninguna de las respuestas son correctas."
       ],
       "answer": 0,
-      "explanation": "La afiliación es obligatoria y ÚNICA para toda la vida y para todo el sistema, sin perjuicio de las altas y bajas. Las opciones B y C fallan por decir «siempre»."
+      "explanation": "La afiliación es obligatoria y ÚNICA para toda la vida y para todo el sistema, sin perjuicio de las altas y bajas. Las opciones B y C fallan por decir «siempre».",
+      "refs": [{ "law": "rdleg-8-2015", "art": "15" }]
     },
     {
       "id": 197,
@@ -2633,7 +2895,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 166 del TRLGSS considera asimiladas al alta la excedencia forzosa, el desempleo total con prestación y las vacaciones retribuidas no disfrutadas antes de acabar el contrato. Todas son correctas."
+      "explanation": "El art. 166 del TRLGSS considera asimiladas al alta la excedencia forzosa, el desempleo total con prestación y las vacaciones retribuidas no disfrutadas antes de acabar el contrato. Todas son correctas.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "166" }]
     },
     {
       "id": 198,
@@ -2646,7 +2909,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "La obligación de cotizar nace con el inicio de la actividad, INCLUIDO el periodo de prueba. Además, la cotización es obligatoria en todos los regímenes, no solo en el General."
+      "explanation": "La obligación de cotizar nace con el inicio de la actividad, INCLUIDO el periodo de prueba. Además, la cotización es obligatoria en todos los regímenes, no solo en el General.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "18" }]
     },
     {
       "id": 199,
@@ -2659,7 +2923,8 @@
         "Todas son correctas"
       ],
       "answer": 3,
-      "explanation": "Según el TRLGSS, las bases y tipos los fija cada año la Ley de Presupuestos, el tipo es único para todo el Régimen General y se reduce por las contingencias no cubiertas. Todas son correctas."
+      "explanation": "Según el TRLGSS, las bases y tipos los fija cada año la Ley de Presupuestos, el tipo es único para todo el Régimen General y se reduce por las contingencias no cubiertas. Todas son correctas.",
+      "refs": [{ "law": "rdleg-8-2015" }]
     },
     {
       "id": 200,
@@ -2672,7 +2937,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 0,
-      "explanation": "El art. 156 del TRLGSS considera accidente de trabajo el «in itinere» (al ir o volver del trabajo). Los debidos a dolo o imprudencia temeraria del trabajador o a fuerza mayor extraña al trabajo NO lo son."
+      "explanation": "El art. 156 del TRLGSS considera accidente de trabajo el «in itinere» (al ir o volver del trabajo). Los debidos a dolo o imprudencia temeraria del trabajador o a fuerza mayor extraña al trabajo NO lo son.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "156" }]
     },
     {
       "id": 201,
@@ -2685,7 +2951,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 42 del TRLGSS incluye en la acción protectora la asistencia sanitaria, los servicios sociales y las prestaciones familiares contributivas y no contributivas, entre otras. Todas son correctas."
+      "explanation": "El art. 42 del TRLGSS incluye en la acción protectora la asistencia sanitaria, los servicios sociales y las prestaciones familiares contributivas y no contributivas, entre otras. Todas son correctas.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "42" }]
     },
     {
       "id": 202,
@@ -2698,7 +2965,8 @@
         "Todas son correctas."
       ],
       "answer": 0,
-      "explanation": "El art. 157 del TRLGSS: la enfermedad profesional es la contraída por el trabajo por cuenta ajena en las actividades del cuadro oficial y provocada por los elementos o sustancias que este indica. La B define el accidente de trabajo y la C la enfermedad común."
+      "explanation": "El art. 157 del TRLGSS: la enfermedad profesional es la contraída por el trabajo por cuenta ajena en las actividades del cuadro oficial y provocada por los elementos o sustancias que este indica. La B define el accidente de trabajo y la C la enfermedad común.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "157" }]
     },
     {
       "id": 203,
@@ -2711,7 +2979,8 @@
         "Todas son correctas"
       ],
       "answer": 3,
-      "explanation": "El art. 156.2 del TRLGSS considera accidentes de trabajo el «in itinere», los ocurridos en cargos sindicales electivos (y al ir o volver) y los de tareas distintas hechas por orden del empresario o en interés de la empresa. Todas son correctas."
+      "explanation": "El art. 156.2 del TRLGSS considera accidentes de trabajo el «in itinere», los ocurridos en cargos sindicales electivos (y al ir o volver) y los de tareas distintas hechas por orden del empresario o en interés de la empresa. Todas son correctas.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "156", "apt": "2" }]
     },
     {
       "id": 204,
@@ -2724,7 +2993,8 @@
         "En su modalidad contributiva, será única para cada beneficiario y consistirá en una pensión temporal que le será reconocida, en las condiciones, cuantía y forma que reglamentariamente se determinen, cuando, alcanzada la edad establecida, cese o haya cesado en el trabajo por cuenta ajena."
       ],
       "answer": 0,
-      "explanation": "El art. 204 del TRLGSS: la jubilación CONTRIBUTIVA es única por beneficiario y consiste en una pensión VITALICIA cuando, alcanzada la edad, se cesa en el trabajo por cuenta ajena."
+      "explanation": "El art. 204 del TRLGSS: la jubilación CONTRIBUTIVA es única por beneficiario y consiste en una pensión VITALICIA cuando, alcanzada la edad, se cesa en el trabajo por cuenta ajena.",
+      "refs": [{ "law": "rdleg-8-2015", "art": "204" }]
     },
     {
       "id": 205,
@@ -2750,7 +3020,8 @@
         "División de Gestión y Servicios Generales."
       ],
       "answer": 3,
-      "explanation": "El Real Decreto 521/1987 adscribe los suministros a la División de GESTIÓN Y SERVICIOS GENERALES del hospital."
+      "explanation": "El Real Decreto 521/1987 adscribe los suministros a la División de GESTIÓN Y SERVICIOS GENERALES del hospital.",
+      "refs": [{ "law": "rd-521-1987", "art": "15" }]
     },
     {
       "id": 207,
@@ -2906,7 +3177,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 16 de la LCSP: el contrato de suministro tiene por objeto adquirir o arrendar (con o sin opción de compra) productos o bienes MUEBLES. Los inmuebles no entran y la enajenación tampoco."
+      "explanation": "El art. 16 de la LCSP: el contrato de suministro tiene por objeto adquirir o arrendar (con o sin opción de compra) productos o bienes MUEBLES. Los inmuebles no entran y la enajenación tampoco.",
+      "refs": [{ "law": "ley-9-2017", "art": "16" }]
     },
     {
       "id": 219,
@@ -2919,7 +3191,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "Es la definición literal del contrato de SERVICIOS (art. 17 LCSP): prestaciones de hacer distintas de una obra o un suministro."
+      "explanation": "Es la definición literal del contrato de SERVICIOS (art. 17 LCSP): prestaciones de hacer distintas de una obra o un suministro.",
+      "refs": [{ "law": "ley-9-2017", "art": "17" }]
     },
     {
       "id": 220,
@@ -2932,7 +3205,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "La A reproduce el art. 13.1 de la LCSP: ejecución de obra (con o sin proyecto), trabajos del Anexo I o realización de una obra según los requisitos de la entidad contratante. La B define la concesión de servicios."
+      "explanation": "La A reproduce el art. 13.1 de la LCSP: ejecución de obra (con o sin proyecto), trabajos del Anexo I o realización de una obra según los requisitos de la entidad contratante. La B define la concesión de servicios.",
+      "refs": [{ "law": "ley-9-2017", "art": "13", "apt": "1" }]
     },
     {
       "id": 221,
@@ -2945,7 +3219,8 @@
         "Real Decreto Legislativo 3/2011, de 14 de diciembre, por el cual se aprueba el Texto Refundido de la Ley de Contratos del Sector Público."
       ],
       "answer": 1,
-      "explanation": "La Ley de Contratos del Sector Público vigente es la Ley 9/2017, de 8 de NOVIEMBRE, que transpone las Directivas 2014/23/UE y 2014/24/UE. Ojo con la fecha «8 de diciembre»."
+      "explanation": "La Ley de Contratos del Sector Público vigente es la Ley 9/2017, de 8 de NOVIEMBRE, que transpone las Directivas 2014/23/UE y 2014/24/UE. Ojo con la fecha «8 de diciembre».",
+      "refs": [{ "law": "ley-9-2017" }]
     },
     {
       "id": 222,
@@ -2958,7 +3233,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 1 de la LCSP: regula la contratación del sector PÚBLICO para garantizar la libertad de acceso, publicidad, transparencia, no discriminación e igualdad de trato, y para usar los fondos de forma eficiente. La C es la única completa."
+      "explanation": "El art. 1 de la LCSP: regula la contratación del sector PÚBLICO para garantizar la libertad de acceso, publicidad, transparencia, no discriminación e igualdad de trato, y para usar los fondos de forma eficiente. La C es la única completa.",
+      "refs": [{ "law": "ley-9-2017", "art": "1" }]
     },
     {
       "id": 223,
@@ -2971,7 +3247,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 3.3 de la LCSP considera poderes adjudicadores a las Administraciones Públicas, a las fundaciones públicas y a las Mutuas colaboradoras con la Seguridad Social, entre otros. Todas son correctas."
+      "explanation": "El art. 3.3 de la LCSP considera poderes adjudicadores a las Administraciones Públicas, a las fundaciones públicas y a las Mutuas colaboradoras con la Seguridad Social, entre otros. Todas son correctas.",
+      "refs": [{ "law": "ley-9-2017", "art": "3", "apt": "3" }]
     },
     {
       "id": 224,
@@ -2984,7 +3261,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "El art. 3.1 de la LCSP incluye en el sector público a los organismos autónomos, las universidades públicas y las autoridades administrativas independientes."
+      "explanation": "El art. 3.1 de la LCSP incluye en el sector público a los organismos autónomos, las universidades públicas y las autoridades administrativas independientes.",
+      "refs": [{ "law": "ley-9-2017", "art": "3", "apt": "1" }]
     },
     {
       "id": 225,
@@ -2997,7 +3275,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 2 de la LCSP: son contratos regulados los de obras, concesión de obras, concesión de servicios, suministro y servicios que celebran las entidades del SECTOR PÚBLICO. La B usa tipos de contrato de la ley anterior."
+      "explanation": "El art. 2 de la LCSP: son contratos regulados los de obras, concesión de obras, concesión de servicios, suministro y servicios que celebran las entidades del SECTOR PÚBLICO. La B usa tipos de contrato de la ley anterior.",
+      "refs": [{ "law": "ley-9-2017", "art": "2" }]
     },
     {
       "id": 226,
@@ -3010,7 +3289,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Según el art. 18 de la LCSP, el contrato mixto reúne prestaciones de distintos contratos, se califica por la prestación principal y, si incluye una obra de más de 50.000 €, exige proyecto. Todas son correctas."
+      "explanation": "Según el art. 18 de la LCSP, el contrato mixto reúne prestaciones de distintos contratos, se califica por la prestación principal y, si incluye una obra de más de 50.000 €, exige proyecto. Todas son correctas.",
+      "refs": [{ "law": "ley-9-2017", "art": "18" }]
     },
     {
       "id": 227,
@@ -3023,7 +3303,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 25.1 de la LCSP: son administrativos los contratos de obra, concesión de obra, concesión de servicios, suministro y servicios que celebra una Administración Pública. B y C son supuestos de contratos PRIVADOS (art. 26)."
+      "explanation": "El art. 25.1 de la LCSP: son administrativos los contratos de obra, concesión de obra, concesión de servicios, suministro y servicios que celebra una Administración Pública. B y C son supuestos de contratos PRIVADOS (art. 26).",
+      "refs": [{ "law": "ley-9-2017", "art": "25", "apt": "1" }, { "law": "ley-9-2017", "art": "26" }]
     },
     {
       "id": 228,
@@ -3036,7 +3317,8 @@
         "Ninguna es correcta."
       ],
       "answer": 1,
-      "explanation": "El art. 25.2 de la LCSP: los contratos administrativos se rigen por la LCSP y su desarrollo, supletoriamente por el resto del Derecho administrativo y, en su defecto, por el Derecho PRIVADO (no el penal)."
+      "explanation": "El art. 25.2 de la LCSP: los contratos administrativos se rigen por la LCSP y su desarrollo, supletoriamente por el resto del Derecho administrativo y, en su defecto, por el Derecho PRIVADO (no el penal).",
+      "refs": [{ "law": "ley-9-2017", "art": "25", "apt": "2" }]
     },
     {
       "id": 229,
@@ -3049,7 +3331,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El art. 26.1.b) de la LCSP: son privados los contratos de entidades del sector público que son poder adjudicador sin ser Administración Pública. La B describe contratos administrativos."
+      "explanation": "El art. 26.1.b) de la LCSP: son privados los contratos de entidades del sector público que son poder adjudicador sin ser Administración Pública. La B describe contratos administrativos.",
+      "refs": [{ "law": "ley-9-2017", "art": "26", "apt": "1.b)" }]
     },
     {
       "id": 230,
@@ -3062,7 +3345,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 26.1 de la LCSP recoge los tres supuestos de contrato privado: los de las Administraciones con objeto distinto de los administrativos, los de poderes adjudicadores que no son Administración y los de entidades que no son poder adjudicador. Todas son correctas."
+      "explanation": "El art. 26.1 de la LCSP recoge los tres supuestos de contrato privado: los de las Administraciones con objeto distinto de los administrativos, los de poderes adjudicadores que no son Administración y los de entidades que no son poder adjudicador. Todas son correctas.",
+      "refs": [{ "law": "ley-9-2017", "art": "26", "apt": "1" }]
     },
     {
       "id": 231,
@@ -3075,7 +3359,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 27.1 de la LCSP atribuye a lo contencioso-administrativo los contratos administrativos, la preparación y adjudicación de los privados de las Administraciones y los recursos contra las resoluciones de los arts. 44 y 321.5. Todas son correctas."
+      "explanation": "El art. 27.1 de la LCSP atribuye a lo contencioso-administrativo los contratos administrativos, la preparación y adjudicación de los privados de las Administraciones y los recursos contra las resoluciones de los arts. 44 y 321.5. Todas son correctas.",
+      "refs": [{ "law": "ley-9-2017", "art": "27", "apt": "1" }]
     },
     {
       "id": 232,
@@ -3101,7 +3386,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El art. 23 del TREBEP: el sueldo y los trienios de cada subgrupo se fijan en la Ley de Presupuestos Generales del Estado."
+      "explanation": "El art. 23 del TREBEP: el sueldo y los trienios de cada subgrupo se fijan en la Ley de Presupuestos Generales del Estado.",
+      "refs": [{ "law": "rdleg-5-2015", "art": "23" }]
     },
     {
       "id": 234,
@@ -3114,7 +3400,8 @@
         "Extraordinaria."
       ],
       "answer": 1,
-      "explanation": "La atención continuada (incluida la modalidad B) es una retribución COMPLEMENTARIA, igual que en el art. 43 del Estatuto Marco."
+      "explanation": "La atención continuada (incluida la modalidad B) es una retribución COMPLEMENTARIA, igual que en el art. 43 del Estatuto Marco.",
+      "refs": [{ "law": "ley-55-2003", "art": "43" }]
     },
     {
       "id": 235,
@@ -3257,7 +3544,8 @@
         "Decreto 1/2014, de 22 de enero."
       ],
       "answer": 1,
-      "explanation": "La expedición de certificados y copias en la Administración canaria se regula en el Decreto 1/2015, de 22 de enero."
+      "explanation": "La expedición de certificados y copias en la Administración canaria se regula en el Decreto 1/2015, de 22 de enero.",
+      "refs": [{ "law": "d-1-2015" }]
     },
     {
       "id": 246,
@@ -3270,7 +3558,8 @@
         "Copia auténtica."
       ],
       "answer": 1,
-      "explanation": "Esa es la definición de COPIA SELLADA del Decreto 1/2015: la reproducción que, previo cotejo, acredita que un documento se presentó en el registro."
+      "explanation": "Esa es la definición de COPIA SELLADA del Decreto 1/2015: la reproducción que, previo cotejo, acredita que un documento se presentó en el registro.",
+      "refs": [{ "law": "d-1-2015" }]
     },
     {
       "id": 247,
@@ -3283,7 +3572,8 @@
         "Cotejo."
       ],
       "answer": 2,
-      "explanation": "El Decreto 1/2015 no define el «cotejo sellado». Sus definiciones son copia auténtica, copia sellada, sellado simple, copia compulsada, compulsa, cotejo, certificado y certificación."
+      "explanation": "El Decreto 1/2015 no define el «cotejo sellado». Sus definiciones son copia auténtica, copia sellada, sellado simple, copia compulsada, compulsa, cotejo, certificado y certificación.",
+      "refs": [{ "law": "d-1-2015" }]
     },
     {
       "id": 248,
@@ -3296,7 +3586,8 @@
         "Reproducción exacta de un documento que acredita su autenticidad solo desde la perspectiva de la identidad de la copia con el original y que, además, tiene efectos certificantes en cuanto garantiza la autenticidad de los datos contenidos en este último, y tiene su misma validez y eficacia."
       ],
       "answer": 2,
-      "explanation": "La copia auténtica es la reproducción EXACTA que acredita la autenticidad NO SOLO por ser idéntica al original, sino que además tiene efectos certificantes y su misma validez y eficacia. Fíjate en «exacta» y en «no solo»."
+      "explanation": "La copia auténtica es la reproducción EXACTA que acredita la autenticidad NO SOLO por ser idéntica al original, sino que además tiene efectos certificantes y su misma validez y eficacia. Fíjate en «exacta» y en «no solo».",
+      "refs": [{ "law": "d-1-2015" }]
     },
     {
       "id": 249,
@@ -3309,7 +3600,8 @@
         "La normativa europea en cada caso."
       ],
       "answer": 0,
-      "explanation": "Según el Decreto 1/2015, el régimen de uso de los certificados y copias es el que exija la normativa SECTORIAL en cada caso."
+      "explanation": "Según el Decreto 1/2015, el régimen de uso de los certificados y copias es el que exija la normativa SECTORIAL en cada caso.",
+      "refs": [{ "law": "d-1-2015" }]
     },
     {
       "id": 250,
@@ -3361,7 +3653,8 @@
         "La Administración Pública de la Comunidad Autónoma de Canarias, sus organismos autónomos y entidades de derecho público y privado que de ella dependan."
       ],
       "answer": 2,
-      "explanation": "El Decreto 1/2015 se aplica a la Administración de la CAC, a sus organismos autónomos y a las entidades de derecho PÚBLICO que dependen de ella (no a las de derecho privado)."
+      "explanation": "El Decreto 1/2015 se aplica a la Administración de la CAC, a sus organismos autónomos y a las entidades de derecho PÚBLICO que dependen de ella (no a las de derecho privado).",
+      "refs": [{ "law": "d-1-2015" }]
     },
     {
       "id": 254,
@@ -3413,7 +3706,8 @@
         "Copia auténtica, copia sellada, copia original, sellado simple, copia compulsada, compulsa, cotejo, certificado y certificación."
       ],
       "answer": 0,
-      "explanation": "El art. 2 del Decreto 1/2015 define: copia auténtica, copia sellada, sellado simple, copia compulsada, compulsa, cotejo, certificado y certificación. Ni «copia simple», ni «copia original», ni «certificación autenticada»."
+      "explanation": "El art. 2 del Decreto 1/2015 define: copia auténtica, copia sellada, sellado simple, copia compulsada, compulsa, cotejo, certificado y certificación. Ni «copia simple», ni «copia original», ni «certificación autenticada».",
+      "refs": [{ "law": "d-1-2015", "art": "2" }]
     },
     {
       "id": 258,
@@ -3426,7 +3720,8 @@
         "Real Decreto 126/2006, de 1 de agosto"
       ],
       "answer": 2,
-      "explanation": "Las listas de espera sanitarias en Canarias se regulan en el DECRETO 116/2006, de 1 de agosto."
+      "explanation": "Las listas de espera sanitarias en Canarias se regulan en el DECRETO 116/2006, de 1 de agosto.",
+      "refs": [{ "law": "d-116-2006" }]
     },
     {
       "id": 259,
@@ -3439,7 +3734,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El Decreto 116/2006 abarca las listas de espera quirúrgica y las de consulta especializada y pruebas diagnósticas/terapéuticas."
+      "explanation": "El Decreto 116/2006 abarca las listas de espera quirúrgica y las de consulta especializada y pruebas diagnósticas/terapéuticas.",
+      "refs": [{ "law": "d-116-2006", "art": "1" }]
     },
     {
       "id": 260,
@@ -3452,7 +3748,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "La finalidad del Decreto 116/2006 es la REDUCCIÓN de las listas de espera."
+      "explanation": "La finalidad del Decreto 116/2006 es la REDUCCIÓN de las listas de espera.",
+      "refs": [{ "law": "d-116-2006", "art": "1" }]
     },
     {
       "id": 261,
@@ -3465,7 +3762,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El Decreto 116/2006 se aplica a los centros y servicios de la Red Hospitalaria de Utilización Pública del SCS y también a los centros y servicios CONCERTADOS."
+      "explanation": "El Decreto 116/2006 se aplica a los centros y servicios de la Red Hospitalaria de Utilización Pública del SCS y también a los centros y servicios CONCERTADOS.",
+      "refs": [{ "law": "d-116-2006", "art": "2" }]
     },
     {
       "id": 262,
@@ -3478,7 +3776,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "Desarrollar e implantar las medidas de reducción corresponde a la Dirección General competente en PROGRAMAS ASISTENCIALES del SCS."
+      "explanation": "Desarrollar e implantar las medidas de reducción corresponde a la Dirección General competente en PROGRAMAS ASISTENCIALES del SCS.",
+      "refs": [{ "law": "d-116-2006", "art": "3" }]
     },
     {
       "id": 263,
@@ -3504,7 +3803,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El seguimiento y la evaluación de las medidas corresponden a la DIRECCIÓN del Servicio Canario de la Salud."
+      "explanation": "El seguimiento y la evaluación de las medidas corresponden a la DIRECCIÓN del Servicio Canario de la Salud.",
+      "refs": [{ "law": "d-116-2006", "art": "5" }]
     },
     {
       "id": 265,
@@ -3517,7 +3817,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "El plazo MÁXIMO empieza a contar desde el DÍA SIGUIENTE a la indicación del médico de la red pública, teniendo DOCUMENTADA la petición. Las otras opciones cambian «máximo», «día siguiente» o «documentada»."
+      "explanation": "El plazo MÁXIMO empieza a contar desde el DÍA SIGUIENTE a la indicación del médico de la red pública, teniendo DOCUMENTADA la petición. Las otras opciones cambian «máximo», «día siguiente» o «documentada».",
+      "refs": [{ "law": "d-116-2006", "art": "9" }]
     },
     {
       "id": 266,
@@ -3530,7 +3831,8 @@
         "Todas son correctas."
       ],
       "answer": 0,
-      "explanation": "La A sí es causa de interrupción: causas clínicas que aconsejen retrasar la intervención, durante el tiempo necesario. El «mutuo acuerdo» no lo es y el matrimonio da 15 días, no 20."
+      "explanation": "La A sí es causa de interrupción: causas clínicas que aconsejen retrasar la intervención, durante el tiempo necesario. El «mutuo acuerdo» no lo es y el matrimonio da 15 días, no 20.",
+      "refs": [{ "law": "d-116-2006", "art": "10" }]
     },
     {
       "id": 267,
@@ -3543,7 +3845,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "La Consejería informa del estado de las listas de espera y de los tiempos máximos, y publica esa información en su web. Todas son correctas."
+      "explanation": "La Consejería informa del estado de las listas de espera y de los tiempos máximos, y publica esa información en su web. Todas son correctas.",
+      "refs": [{ "law": "d-116-2006", "art": "15" }]
     },
     {
       "id": 268,
@@ -3556,7 +3859,8 @@
         "Todas son ciertas."
       ],
       "answer": 3,
-      "explanation": "Según el art. 17 del Decreto 116/2006, el documento acreditativo incluye la fecha y motivo de inclusión con la fecha prevista, cómo informarse de su situación y cómo ejercer su derecho o presentar quejas. Todas son ciertas."
+      "explanation": "Según el art. 17 del Decreto 116/2006, el documento acreditativo incluye la fecha y motivo de inclusión con la fecha prevista, cómo informarse de su situación y cómo ejercer su derecho o presentar quejas. Todas son ciertas.",
+      "refs": [{ "law": "d-116-2006", "art": "17" }]
     },
     {
       "id": 269,
@@ -3569,7 +3873,8 @@
         "Ninguna es correcta."
       ],
       "answer": 2,
-      "explanation": "Si pasa el tiempo máximo sin cita, se puede derivar al paciente a otro centro de la red pública del SCS o, en su caso, a un centro CONCERTADO."
+      "explanation": "Si pasa el tiempo máximo sin cita, se puede derivar al paciente a otro centro de la red pública del SCS o, en su caso, a un centro CONCERTADO.",
+      "refs": [{ "law": "d-116-2006", "art": "12" }]
     },
     {
       "id": 270,
@@ -3582,7 +3887,8 @@
         "Todas son correctas."
       ],
       "answer": 3,
-      "explanation": "Según el Decreto 116/2006, el nacimiento o adopción, el fallecimiento o enfermedad grave de un familiar y los deberes inexcusables interrumpen el plazo. Todas son correctas."
+      "explanation": "Según el Decreto 116/2006, el nacimiento o adopción, el fallecimiento o enfermedad grave de un familiar y los deberes inexcusables interrumpen el plazo. Todas son correctas.",
+      "refs": [{ "law": "d-116-2006" }]
     },
     {
       "id": 271,
@@ -3595,7 +3901,8 @@
         "Ninguna es correcta."
       ],
       "answer": 0,
-      "explanation": "El Decreto 116/2006 afecta a los pacientes que esperan primeras consultas de atención ESPECIALIZADA o pruebas hospitalarias pedidas por un médico de la red PÚBLICA con la petición documentada. No incluye la atención primaria ni la red privada."
+      "explanation": "El Decreto 116/2006 afecta a los pacientes que esperan primeras consultas de atención ESPECIALIZADA o pruebas hospitalarias pedidas por un médico de la red PÚBLICA con la petición documentada. No incluye la atención primaria ni la red privada.",
+      "refs": [{ "law": "d-116-2006", "art": "2" }]
     },
     {
       "id": 272,
@@ -3920,7 +4227,8 @@
         "Todas las respuestas son correctas."
       ],
       "answer": 3,
-      "explanation": "El art. 10.2 de la Ley 39/2015 admite como firma la electrónica cualificada y avanzada, el sello electrónico cualificado y avanzado, y cualquier otro sistema que las Administraciones consideren válido con registro previo. Todas son correctas."
+      "explanation": "El art. 10.2 de la Ley 39/2015 admite como firma la electrónica cualificada y avanzada, el sello electrónico cualificado y avanzado, y cualquier otro sistema que las Administraciones consideren válido con registro previo. Todas son correctas.",
+      "refs": [{ "law": "ley-39-2015", "art": "10", "apt": "2" }]
     },
     {
       "id": 297,
@@ -3933,7 +4241,8 @@
         "Centro Nacional de Seguridad."
       ],
       "answer": 2,
-      "explanation": "El art. 17 de la Ley 39/2015: los soportes de documentos electrónicos deben cumplir las medidas del ESQUEMA NACIONAL DE SEGURIDAD (ENS)."
+      "explanation": "El art. 17 de la Ley 39/2015: los soportes de documentos electrónicos deben cumplir las medidas del ESQUEMA NACIONAL DE SEGURIDAD (ENS).",
+      "refs": [{ "law": "ley-39-2015", "art": "17" }]
     },
     {
       "id": 298,

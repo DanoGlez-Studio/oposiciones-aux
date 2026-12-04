@@ -1,0 +1,179 @@
+/* Vista «Leyes»: índice de normas y lectura de artículos. */
+
+.laws-back {
+  margin: 0;
+}
+
+.laws-back a {
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.laws-back a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.laws-title {
+  margin-top: -8px;
+}
+
+.laws-source {
+  margin: 0;
+}
+
+.laws-source a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.laws-source a:hover {
+  text-decoration: underline;
+}
+
+.laws-group {
+  display: grid;
+  gap: 10px;
+}
+
+.laws-group__title {
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.laws-list {
+  display: grid;
+  gap: 8px;
+}
+
+.laws-card {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+
+.laws-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.laws-card__short {
+  font-size: 16px;
+}
+
+.laws-card__title {
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.laws-card__meta {
+  font-size: 13px;
+}
+
+.laws-card__failed {
+  color: var(--ko);
+  font-weight: 600;
+}
+
+.laws-articles {
+  display: grid;
+  gap: 10px;
+}
+
+.laws-art {
+  scroll-margin-top: 72px;
+}
+
+.laws-art--dim {
+  opacity: 0.55;
+}
+
+.laws-art--dim[open] {
+  opacity: 1;
+}
+
+.laws-art__summary {
+  gap: 10px;
+}
+
+.laws-art__heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.laws-art__count {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.laws-art__body {
+  display: grid;
+  gap: 14px;
+  padding: 4px 16px 16px;
+}
+
+.laws-general {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.laws-card__repealed {
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--trap-soft);
+  color: var(--trap);
+  font-size: 12px;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.laws-group__intro {
+  margin-top: -4px;
+  font-size: 14px;
+}
+
+.laws-card--extra {
+  border-style: dashed;
+}
+
+.laws-card__extra {
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--law-soft);
+  color: var(--law);
+  font-size: 12px;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.laws-card__replaces {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--law);
+}
+
+.laws-extra-note {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--law-soft);
+  font-size: 14px;
+}
+
+.laws-extra-note strong {
+  color: var(--law);
+}

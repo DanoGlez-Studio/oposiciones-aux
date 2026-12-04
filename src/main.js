@@ -9,6 +9,7 @@ import { bankView } from "./views/bank.js";
 import { examView } from "./views/exam.js";
 import { failedView } from "./views/failed.js";
 import { homeView } from "./views/home.js";
+import { lawsView } from "./views/laws.js";
 import { learnView } from "./views/learn.js";
 
 const bank = getBank(import.meta.env.VITE_BANK);
@@ -37,6 +38,7 @@ const router = createRouter({
     exam: (ctx) => examView(ctx, app),
     failed: (ctx) => failedView(ctx, app),
     bank: (ctx) => bankView(ctx, app),
+    laws: (ctx) => lawsView(ctx, app),
   },
   onNavigate(name) {
     for (const link of $$(".nav [data-nav]")) link.classList.toggle("is-active", link.dataset.nav === name);
