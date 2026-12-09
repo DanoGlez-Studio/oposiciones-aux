@@ -99,14 +99,19 @@ export function topicChecklist(name, bank, selected) {
   </fieldset>`;
 }
 
-/** Devuelve [] si están todos marcados (equivale a "todos los temas"). */
+/** Marca guardada cuando no hay ningún tema elegido ([] significa "todos"). */
+export const NO_TOPIC = "__none__";
+
+/** Devuelve [] si están todos marcados (equivale a "todos los temas") y [NO_TOPIC] si no hay ninguno. */
 export function readTopics(form, name, bank) {
   const checked = [...form.querySelectorAll(`input[name="${name}"]:checked`)].map((i) => i.value);
+  if (checked.length === 0) return [NO_TOPIC];
   return checked.length === bank.topics.length ? [] : checked;
 }
 
 export function topicsLabel(bank, topics) {
   if (!topics.length) return "Todos los temas";
+  if (topics.includes(NO_TOPIC)) return "Ningún tema";
   if (topics.length === 1) return bank.topicName(topics[0]);
   return `${topics.length} temas`;
 }

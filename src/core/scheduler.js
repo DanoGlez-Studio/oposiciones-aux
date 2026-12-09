@@ -28,14 +28,18 @@ export function buildLearnQueue({ bank, progress, size, topics, order = "syllabu
     fresh: { available: fresh.length, share: 1 },
   });
 
-  const others = shuffle([
+  let others = shuffle([
     ...failed.slice(0, take.failed).map((q) => ({ id: q.id, kind: ItemKind.FAILED })),
     ...due.slice(0, take.review).map((q) => ({ id: q.id, kind: ItemKind.REVIEW })),
   ]);
   const news = fresh.slice(0, take.fresh).map((q) => ({ id: q.id, kind: ItemKind.NEW }));
 
-  if (others.length + news.length === 0) {
-    return weakestFirst(pool, progress, size);
+  // Si no hay bastantes nuevas, falladas ni repasos pendientes, se completa la
+  // sesión adelantando el repaso de las que ya se han visto (las más flojas antes).
+  const missing = size - others.length - news.length;
+  if (missing > 0) {
+    const used = new Set([...others, ...news].map((item) => item.id));
+    others = shuffle([...others, ...weakestFirst(pool.filter((q) => !used.has(q.id)), progress, missing)]);
   }
   return interleave(news, others);
 }
