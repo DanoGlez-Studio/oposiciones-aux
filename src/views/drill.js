@@ -18,7 +18,7 @@ const KIND_LABEL = {
  * Ejecuta una DrillSession en pantalla: pregunta, corrección inmediata con
  * explicación y resumen final. Compartido por Aprender y Falladas.
  */
-export function runDrill(ctx, app, session, { title, onRestart }) {
+export function runDrill(ctx, app, session, { title, onRestart, restartLabel = "Otra sesión", footnote = "" }) {
   const { outlet } = ctx;
   const { bank, progress } = app;
 
@@ -98,8 +98,9 @@ export function runDrill(ctx, app, session, { title, onRestart }) {
           <div><b>${s.missed.length}</b><span>falladas hoy</span></div>
           <div><b>${progress.failedIds().length}</b><span>pendientes</span></div>
         </div>
+        ${footnote && html`<p class="muted">${footnote()}</p>`}
         <div class="row row--center">
-          <button class="btn btn--primary" data-action="restart">Otra sesión</button>
+          <button class="btn btn--primary" data-action="restart">${restartLabel}</button>
           <button class="btn" data-nav="home">Inicio</button>
         </div>
         ${s.missed.length > 0 &&

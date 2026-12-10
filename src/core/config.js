@@ -22,6 +22,6 @@ export const WRONG_PENALTY = 1 / 3;
 export const PASS_MARK = 5;
 
 export const DEFAULT_SETTINGS = {
-  learn: { size: 20, order: "syllabus", topics: [] },
+  learn: { size: 20, order: "syllabus", topics: [], mode: "spaced" },
   exam: { size: 30, topics: [], instant: false, penalty: true, prioritizeFailed: false },
 };

@@ -6,8 +6,10 @@ import { ItemKind } from "./scheduler.js";
  * Las preguntas falladas se reinsertan más adelante en la cola.
  */
 export class DrillSession {
-  constructor({ mode, queue, progress, requireConfirmation = false }) {
+  constructor({ mode, queue, progress, requireConfirmation = false, round = false }) {
     this.mode = mode;
+    // En una vuelta "sin repetir" cada pregunta sale una sola vez: los fallos no se reinsertan.
+    this.round = round;
     this.queue = queue;
     this.progress = progress;
     this.requireConfirmation = requireConfirmation;
@@ -43,6 +45,10 @@ export class DrillSession {
     if (!this.firstAttempt.has(item.id)) this.firstAttempt.set(item.id, isCorrect);
     isCorrect ? this.correct++ : this.wrong++;
     this.progress.record(item.id, isCorrect);
+    if (this.round) {
+      this.progress.markInRound(item.id);
+      return isCorrect;
+    }
 
     if (!isCorrect) {
       this.#requeue(item.id, ItemKind.RETRY);

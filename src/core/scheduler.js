@@ -83,6 +83,23 @@ function weakestFirst(pool, progress, size) {
   ).map((q) => ({ id: q.id, kind: ItemKind.REVIEW }));
 }
 
+/**
+ * Modo "sin repetir": el siguiente bloque de preguntas que aún no han salido en
+ * la vuelta actual. Al acabar la vuelta, empieza otra desde el principio.
+ */
+export function buildRoundQueue({ bank, progress, size, topics, order = "syllabus" }) {
+  const pool = bank.questionsIn(topics);
+  let left = pool.filter((q) => !progress.inRound(q.id));
+  if (!left.length && pool.length) {
+    progress.resetRound(pool.map((q) => q.id));
+    left = pool;
+  }
+  if (order === "random") left = shuffle(left);
+  return left
+    .slice(0, size)
+    .map((q) => ({ id: q.id, kind: progress.card(q.id) ? ItemKind.REVIEW : ItemKind.NEW }));
+}
+
 export function buildExamQuestions({ bank, progress, size, topics, prioritizeFailed }) {
   const pool = bank.questionsIn(topics);
   const count = size === "all" ? pool.length : Math.min(size, pool.length);

@@ -1373,3 +1373,12 @@ details.explain[open] summary {
 .law-update--obsoleta strong {
   color: var(--ko);
 }
+
+.mode-switch {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.mode-switch .segmented span {
+  white-space: nowrap;
+}
