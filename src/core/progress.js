@@ -19,6 +19,7 @@ const emptyState = () => ({
   failed: {},
   exams: [],
   round: {},
+  examRound: {},
   settings: structuredClone(DEFAULT_SETTINGS),
 });
 
@@ -124,19 +125,22 @@ export class Progress extends EventTarget {
     return { ...counts, total: questions.length, seen: questions.length - counts.new };
   }
 
-  /** Vuelta completa al banco (modo "sin repetir"): preguntas ya mostradas en la vuelta actual. */
-  inRound(id) {
-    return id in this.state.round;
+  /**
+   * Vuelta completa al banco (modo "sin repetir"): preguntas ya mostradas en la vuelta actual.
+   * Aprender usa la vuelta "round" y Test la suya propia, "examRound".
+   */
+  inRound(id, key = "round") {
+    return id in this.state[key];
   }
 
-  markInRound(id) {
-    this.state.round[id] = 1;
+  markInRound(ids, key = "round") {
+    for (const id of [].concat(ids)) this.state[key][id] = 1;
     this.#commit();
   }
 
   /** Empieza otra vuelta para estas preguntas (las de otros temas conservan la suya). */
-  resetRound(ids) {
-    for (const id of ids) delete this.state.round[id];
+  resetRound(ids, key = "round") {
+    for (const id of ids) delete this.state[key][id];
     this.#commit();
   }
 

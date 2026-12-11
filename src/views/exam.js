@@ -14,30 +14,71 @@ import {
 import { $, html, onAction, render } from "../ui/dom.js";
 import { bindAnswerKeys } from "../ui/keyboard.js";
 
-const SIZES = [10, 20, 30, 50, 100, "all"].map((n) => ({ value: n, label: n === "all" ? "Todas" : String(n) }));
+const SIZES = [10, 20, 30, 50, 100].map((n) => ({ value: n, label: String(n) }));
+const MODES = [
+  { value: "normal", label: "Normal" },
+  { value: "full", label: "Completo" },
+  { value: "round", label: "Sin repetir" },
+];
+const MODE_HELP = {
+  normal: "Simulacro tipo examen con preguntas al azar, sin repetir ninguna dentro del test. Respondes todas y corriges al final.",
+  full: "Todas las preguntas de los temas elegidos en un solo test, sin repetir ninguna.",
+  round: "Recorre el banco en varios tests: ninguna pregunta se repite hasta que hayas hecho todas. Con tests de 50, las 300 preguntas salen en 6 tests.",
+};
 
 export function examView(ctx, app) {
   const { outlet } = ctx;
   const { bank, progress } = app;
   let session = null;
+  let roundTest = false;
   let timer = null;
   let showAll = false;
   let offKeys = () => {};
 
   /* ---------- Configuración ---------- */
+  function roundStats(topics) {
+    const pool = bank.questionsIn(topics);
+    const done = pool.filter((q) => progress.inRound(q.id, "examRound")).length;
+    return { total: pool.length, done, left: pool.length - done };
+  }
+
   function drawSetup() {
+    // Antes "Todas" era un tamaño más; ahora es el modo Completo.
+    if (progress.settings.exam.size === "all") progress.updateSettings("exam", { mode: "full", size: 50 });
     const s = progress.settings.exam;
+    const mode = MODES.some((m) => m.value === s.mode) ? s.mode : "normal";
     const last = progress.exams.at(-1);
+    const pool = bank.questionsIn(s.topics);
+    const r = roundStats(s.topics);
+    const tests = Math.ceil(r.total / s.size);
+    const testNumber = Math.floor(r.done / s.size) + 1;
+    const startLabel =
+      mode === "full"
+        ? `Empezar test · ${pool.length} preguntas`
+        : mode === "round"
+          ? r.left
+            ? `${r.done ? "Siguiente test" : "Empezar"} · ${Math.min(s.size, r.left)} preguntas`
+            : `Empezar otra vuelta · ${Math.min(s.size, r.total)} preguntas`
+          : `Empezar test · ${Math.min(s.size, pool.length)} preguntas`;
     render(
       outlet,
       html`<section class="launch">
         <h1>Test</h1>
-        <p class="muted">Simulacro tipo examen. Respondes todas y corriges al final.</p>
-        <div class="field">
-          <span class="field__label">Número de preguntas</span>
+        <div class="mode-switch" id="exam-mode">${segmented("mode", MODES, mode)}</div>
+        <p class="muted">${MODE_HELP[mode]}</p>
+        ${mode === "round" &&
+        html`<div class="kpis">
+          <div><b>${r.left ? Math.min(testNumber, tests) : tests}/${tests}</b><span>${r.left ? "test de la vuelta" : "vuelta completa"}</span></div>
+          <div><b>${r.done}</b><span>hechas</span></div>
+          <div><b>${r.left}</b><span>quedan</span></div>
+        </div>`}
+        ${mode !== "full" &&
+        html`<div class="field">
+          <span class="field__label">${mode === "round" ? "Preguntas por test" : "Número de preguntas"}</span>
           <form id="exam-size">${segmented("size", SIZES, s.size)}</form>
-        </div>
-        <button class="btn btn--primary btn--xl" data-action="start">Empezar test</button>
+        </div>`}
+        <button class="btn btn--primary btn--xl" data-action="start">${startLabel}</button>
+        ${mode === "round" && r.done > 0 && html`<button type="button" class="link" data-action="reset-round">Reiniciar la vuelta</button>`}
         ${last && html`<p class="muted center">Último: <b>${last.score.toFixed(2)}</b> · ${last.right}/${last.size} aciertos</p>`}
         <details class="settings">
           <summary>Personalizar <span class="muted">· ${topicsLabel(bank, s.topics)}</span></summary>
@@ -51,9 +92,15 @@ export function examView(ctx, app) {
       </section>`,
     );
 
-    $("#exam-size", outlet).addEventListener("change", (e) => {
-      const v = e.target.value;
-      progress.updateSettings("exam", { size: v === "all" ? "all" : Number(v) });
+    $("#exam-mode", outlet).addEventListener("change", (e) => {
+      const mode = e.target.value;
+      // Sin repetir: por defecto, tests de 50 (las 300 preguntas en 6 tests).
+      progress.updateSettings("exam", mode === "round" ? { mode, size: 50 } : { mode });
+      redrawSetup();
+    });
+    $("#exam-size", outlet)?.addEventListener("change", (e) => {
+      progress.updateSettings("exam", { size: Number(e.target.value) });
+      redrawSetup();
     });
     const form = $("#exam-settings", outlet);
     form.addEventListener("change", () => {
@@ -63,14 +110,22 @@ export function examView(ctx, app) {
         prioritizeFailed: form.prioritizeFailed.checked,
         topics: readTopics(form, "topics", bank),
       });
-      $("details.settings summary .muted", outlet).textContent = `· ${topicsLabel(bank, progress.settings.exam.topics)}`;
+      redrawSetup();
     });
+  }
+
+  /** Vuelve a pintar la configuración sin cerrar «Personalizar» si estaba abierto. */
+  function redrawSetup() {
+    const open = $("details.settings", outlet).open;
+    drawSetup();
+    $("details.settings", outlet).open = open;
   }
 
   function start(ids) {
     const s = progress.settings.exam;
     const questionIds = ids ?? buildExamQuestions({ bank, progress, ...s });
     if (!questionIds.length) return alert("No hay preguntas en los temas elegidos.");
+    roundTest = !ids && s.mode === "round";
     session = new ExamSession({ questionIds, progress, instant: s.instant, penalty: s.penalty });
     showAll = false;
     ctx.guard(() => !session || session.finished || confirm("¿Salir del test? Se perderán las respuestas."));
@@ -157,6 +212,7 @@ export function examView(ctx, app) {
     clearInterval(timer);
     offKeys();
     const result = session.finish(bank);
+    if (roundTest) progress.markInRound(session.ids, "examRound");
     ctx.release();
     drawResult(result);
   }
@@ -182,8 +238,9 @@ export function examView(ctx, app) {
         </div>
         <div class="row row--center">
           ${toRepeat.length > 0 && html`<button class="btn btn--primary" data-action="repeat">Repetir fallos (${toRepeat.length})</button>`}
-          <button class="btn" data-action="new">Nuevo test</button>
+          <button class="btn" data-action="new">${roundTest ? "Siguiente test" : "Nuevo test"}</button>
         </div>
+        ${roundTest && html`<p class="muted center">${roundNote()}</p>`}
         <div class="section-title row">
           <span>${onlyWrong ? "Fallos y en blanco" : "Todas las preguntas"}</span>
           <button class="link" data-action="toggle-review">${onlyWrong ? "Ver todas" : "Ver solo fallos"}</button>
@@ -196,6 +253,13 @@ export function examView(ctx, app) {
     reviewState = { result, onlyWrong, toRepeat };
   }
   let reviewState = null;
+
+  function roundNote() {
+    const r = roundStats(progress.settings.exam.topics);
+    return r.left
+      ? `Llevas ${r.done} de ${r.total} preguntas en esta vuelta · quedan ${r.left}`
+      : `¡Vuelta completa! Has hecho las ${r.total} preguntas. El siguiente test empieza otra vuelta.`;
+  }
 
   const offClick = onAction(outlet, {
     start: () => start(),
@@ -214,8 +278,14 @@ export function examView(ctx, app) {
     exit: () => ctx.navigate("home"),
     repeat: () => start(reviewState.toRepeat),
     new: () => {
+      if (roundTest) return start();
       session = null;
       drawSetup();
+    },
+    "reset-round": () => {
+      if (!confirm("¿Empezar la vuelta de tests desde el principio? Tu progreso y tus falladas no se tocan.")) return;
+      progress.resetRound(bank.questionsIn(progress.settings.exam.topics).map((q) => q.id), "examRound");
+      redrawSetup();
     },
     "toggle-review": () => drawResult(reviewState.result, !reviewState.onlyWrong),
     "topics-all": () => toggleTopics(true),

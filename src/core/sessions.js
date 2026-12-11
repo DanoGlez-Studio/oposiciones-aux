@@ -46,7 +46,7 @@ export class DrillSession {
     isCorrect ? this.correct++ : this.wrong++;
     this.progress.record(item.id, isCorrect);
     if (this.round) {
-      this.progress.markInRound(item.id);
+      this.progress.markInRound(item.id, "round");
       return isCorrect;
     }
 

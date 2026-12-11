@@ -100,12 +100,27 @@ export function buildRoundQueue({ bank, progress, size, topics, order = "syllabu
     .map((q) => ({ id: q.id, kind: progress.card(q.id) ? ItemKind.REVIEW : ItemKind.NEW }));
 }
 
-export function buildExamQuestions({ bank, progress, size, topics, prioritizeFailed }) {
-  const pool = bank.questionsIn(topics);
-  const count = size === "all" ? pool.length : Math.min(size, pool.length);
-  if (!prioritizeFailed) return shuffle(pool).slice(0, count).map((q) => q.id);
-
-  const failed = shuffle(pool.filter((q) => progress.isFailed(q.id)));
-  const rest = shuffle(pool.filter((q) => !progress.isFailed(q.id)));
-  return shuffle([...failed, ...rest].slice(0, count)).map((q) => q.id);
+/**
+ * Preguntas de un test. Nunca repite una pregunta dentro del mismo test.
+ * - normal: `size` preguntas al azar.
+ * - full: todas las preguntas de los temas elegidos.
+ * - round: las siguientes `size` que aún no han salido en la vuelta de tests;
+ *   al acabar la vuelta, empieza otra.
+ */
+export function buildExamQuestions({ bank, progress, mode = "normal", size, topics, prioritizeFailed }) {
+  const all = bank.questionsIn(topics);
+  let pool = all;
+  if (mode === "round") {
+    pool = all.filter((q) => !progress.inRound(q.id, "examRound"));
+    if (!pool.length && all.length) {
+      progress.resetRound(all.map((q) => q.id), "examRound");
+      pool = all;
+    }
+  }
+  const count = mode === "full" || size === "all" ? pool.length : Math.min(size, pool.length);
+  const ordered = prioritizeFailed
+    ? [...shuffle(pool.filter((q) => progress.isFailed(q.id))), ...shuffle(pool.filter((q) => !progress.isFailed(q.id)))]
+    : shuffle(pool);
+  const ids = [...new Set(ordered.map((q) => q.id))].slice(0, count);
+  return prioritizeFailed ? shuffle(ids) : ids;
 }

@@ -23,5 +23,5 @@ export const PASS_MARK = 5;
 
 export const DEFAULT_SETTINGS = {
   learn: { size: 20, order: "syllabus", topics: [], mode: "spaced" },
-  exam: { size: 30, topics: [], instant: false, penalty: true, prioritizeFailed: false },
+  exam: { mode: "normal", size: 30, topics: [], instant: false, penalty: true, prioritizeFailed: false },
 };
