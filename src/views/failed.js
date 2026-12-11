@@ -15,7 +15,7 @@ export function failedView(ctx, app) {
     if (!ids.length) return;
     const queue = shuffle(ids).map((id) => ({ id, kind: ItemKind.FAILED }));
     cleanup?.();
-    cleanup = runDrill(ctx, app, new DrillSession({ mode: "failed", queue, progress, requireConfirmation: true }), {
+    cleanup = runDrill(ctx, app, new DrillSession({ mode: "failed", queue, progress }), {
       title: "Repaso de falladas",
       onRestart: () => (progress.failedIds().length ? start() : drawList()),
     });

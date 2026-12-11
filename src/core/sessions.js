@@ -6,13 +6,12 @@ import { ItemKind } from "./scheduler.js";
  * Las preguntas falladas se reinsertan más adelante en la cola.
  */
 export class DrillSession {
-  constructor({ mode, queue, progress, requireConfirmation = false, round = false }) {
+  constructor({ mode, queue, progress, round = false }) {
     this.mode = mode;
     // En una vuelta "sin repetir" cada pregunta sale una sola vez: los fallos no se reinsertan.
     this.round = round;
     this.queue = queue;
     this.progress = progress;
-    this.requireConfirmation = requireConfirmation;
     this.index = 0;
     this.selected = null;
     this.firstAttempt = new Map();
@@ -50,21 +49,13 @@ export class DrillSession {
       return isCorrect;
     }
 
-    if (!isCorrect) {
-      this.#requeue(item.id, ItemKind.RETRY);
-    } else if (this.requireConfirmation && this.progress.isFailed(item.id) && !this.#pending(item.id)) {
-      this.queue.push({ id: item.id, kind: ItemKind.FAILED });
-    }
+    if (!isCorrect) this.#requeue(item.id, ItemKind.RETRY);
     return isCorrect;
   }
 
   next() {
     this.index += 1;
     this.selected = null;
-  }
-
-  #pending(id) {
-    return this.queue.slice(this.index + 1).some((item) => item.id === id);
   }
 
   #requeue(id, kind) {
