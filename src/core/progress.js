@@ -1,6 +1,5 @@
 import {
   DEFAULT_SETTINGS,
-  FAILED_STREAK_TO_CLEAR,
   MASTERED_BOX,
   MAX_BOX,
   REVIEW_INTERVALS,
@@ -81,10 +80,7 @@ export class Progress extends EventTarget {
     if (correct) {
       card.right += 1;
       card.box = Math.min(MAX_BOX, card.box + 1);
-      if (id in this.state.failed) {
-        this.state.failed[id] += 1;
-        if (this.state.failed[id] >= FAILED_STREAK_TO_CLEAR) delete this.state.failed[id];
-      }
+      delete this.state.failed[id];
     } else {
       card.wrong += 1;
       card.box = 1;
@@ -104,10 +100,6 @@ export class Progress extends EventTarget {
 
   isFailed(id) {
     return id in this.state.failed;
-  }
-
-  failedStreak(id) {
-    return this.state.failed[id] ?? 0;
   }
 
   failedIds() {

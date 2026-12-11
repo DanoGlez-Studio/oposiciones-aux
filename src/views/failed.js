@@ -1,4 +1,3 @@
-import { FAILED_STREAK_TO_CLEAR } from "../core/config.js";
 import { ItemKind } from "../core/scheduler.js";
 import { DrillSession } from "../core/sessions.js";
 import { shuffle } from "../core/utils.js";
@@ -30,7 +29,7 @@ export function failedView(ctx, app) {
         emptyState({
           icon: "✓",
           title: "Sin preguntas falladas",
-          text: "Cuando falles una pregunta en Aprender o en un Test, aparecerá aquí hasta que la aciertes dos veces seguidas.",
+          text: "Cuando falles una pregunta en Aprender o en un Test, aparecerá aquí hasta que la aciertes.",
           actions: html`<button class="btn btn--primary" data-nav="learn">Ir a Aprender</button>`,
         }),
       );
@@ -45,7 +44,7 @@ export function failedView(ctx, app) {
       outlet,
       html`<section class="launch">
         <h1>Falladas <span class="badge">${ids.length}</span></h1>
-        <p class="muted">Cada pregunta sale de la lista cuando la aciertas ${FAILED_STREAK_TO_CLEAR} veces seguidas.</p>
+        <p class="muted">Cada pregunta sale de la lista en cuanto la aciertas.</p>
         <button class="btn btn--primary btn--xl" data-action="start">Repasar las ${ids.length}</button>
         ${byTopic.length > 1 &&
         html`<div class="chips">

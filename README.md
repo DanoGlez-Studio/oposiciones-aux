@@ -10,7 +10,7 @@ repertorio definitivo, estabilización 2022) con una explicación para cada resp
 | --- | --- |
 | **Aprender** | Sesiones cortas que mezclan preguntas nuevas (en orden de temario) con falladas y repasos. Usa repetición espaciada (cajas de Leitner): lo que aciertas vuelve cada vez más tarde y lo que fallas vuelve en la misma sesión, junto con su explicación. |
 | **Test** | Simulacro de examen con corrección al final y nota con o sin penalización de −1/3. Tres modos: **Normal** (N preguntas al azar, sin repetir dentro del test), **Completo** (todas las preguntas de los temas elegidos) y **Sin repetir** (varios tests que recorren todo el banco sin repetir preguntas: con tests de 50, las 300 en 6 tests). |
-| **Falladas** | Solo las preguntas falladas. Salen de la lista al acertarlas dos veces seguidas. |
+| **Falladas** | Solo las preguntas falladas. Salen de la lista en cuanto las aciertas. |
 | **Preguntas** | Buscador del banco completo con respuesta y explicación. |
 | **Leyes** | Todas las normas que citan las preguntas, con el texto de cada artículo que se pregunta, sus preguntas y un botón para practicarlas. |
 

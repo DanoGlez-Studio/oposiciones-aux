@@ -1,4 +1,3 @@
-import { FAILED_STREAK_TO_CLEAR } from "../core/config.js";
 import { ItemKind } from "../core/scheduler.js";
 import { percent } from "../core/utils.js";
 import { readingFor, updateFor } from "../core/laws.js";
@@ -37,10 +36,6 @@ export function runDrill(ctx, app, session, { title, onRestart, restartLabel = "
 
   function feedbackText(question, correct) {
     if (!correct || session.mode !== "failed") return null;
-    if (progress.isFailed(question.id)) {
-      const left = FAILED_STREAK_TO_CLEAR - progress.failedStreak(question.id);
-      return `Aciértala ${left} vez más para quitarla de falladas.`;
-    }
     return "Quitada de tus falladas.";
   }
 

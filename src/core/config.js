@@ -8,9 +8,6 @@ export const MAX_BOX = REVIEW_INTERVALS.length - 1;
 /** Caja a partir de la cual una pregunta se considera dominada. */
 export const MASTERED_BOX = 3;
 
-/** Aciertos consecutivos necesarios para sacar una pregunta de "falladas". */
-export const FAILED_STREAK_TO_CLEAR = 2;
-
 /** Reparto de una sesión de aprendizaje. */
 export const LEARN_MIX = { failed: 0.3, review: 0.2 };
 
